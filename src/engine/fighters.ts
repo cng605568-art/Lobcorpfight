@@ -62,7 +62,7 @@ export const FIGHTERS: Fighter[] = [
     quote: "The hunt ends only when the contract is paid.",
     forms: [form('padlock-nine', 2000, 82, r(0.4, 1, 1.5, 1), [72, 235, 165], [
       { id: 'chain', name: 'Bloodhound Slash', kind: 'melee', clip: 'attack', type: 'crush', damage: [84, 104], range: [0, 215], cooldown: 0.9, cleave: true, knock: 50, sfx: 'chain' },
-      { id: 'shackle', name: 'Hunt's End', kind: 'melee', clip: 'special', type: 'crush', damage: [135, 165], range: [0, 190], cooldown: 6.5, stun: 0.9, cleave: true, heavy: true, sfx: 'slam', windupSfx: 'chain' },
+      { id: 'shackle', name: 'Hunt’s End', kind: 'melee', clip: 'special', type: 'crush', damage: [135, 165], range: [0, 190], cooldown: 6.5, stun: 0.9, cleave: true, heavy: true, sfx: 'slam', windupSfx: 'chain' },
     ])],
   },
   {
