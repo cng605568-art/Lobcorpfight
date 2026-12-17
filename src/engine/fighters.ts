@@ -85,7 +85,7 @@ export const FIGHTERS: Fighter[] = [
         { id: 'slide', name: 'Justice Beam', kind: 'bolt', clip: 'attack', type: 'static', damage: [78, 96], range: [0, 1100], cooldown: 0.7, sfx: 'click' },
       ]),
       form('last-slide-hot', 720, 46, r(0.8, 0.5, 0.8, 0.8), [66, 205, 520], [
-        { id: 'white', name: 'Magical Girl's Judgment', kind: 'beam', clip: 'attack', type: 'toll', damage: [23, 29], range: [0, 1600], cooldown: 1.5, heavy: true, sfx: 'beam' },
+        { id: 'white', name: 'Magical Girl’s Judgment', kind: 'beam', clip: 'attack', type: 'toll', damage: [23, 29], range: [0, 1600], cooldown: 1.5, heavy: true, sfx: 'beam' },
       ]),
     ],
   },
