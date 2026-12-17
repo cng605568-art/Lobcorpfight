@@ -65,7 +65,11 @@ export function App() {
   return (
     <div className={cinema ? 'cinema-root' : ''} data-awake={awake}>
       <header className="chrome mx-auto flex max-w-[1500px] items-center justify-between gap-4 px-4 py-2.5 sm:px-6">
-        <h1 className="wordmark">Unclaimed</h1>
+        <div className="facility-brand">
+          <p className="facility-kicker">LOBOTOMY CORPORATION // MANAGEMENT TERMINAL</p>
+          <h1 className="wordmark">ABNORMALITY BATTLE SIMULATOR</h1>
+          <p className="facility-subtitle">SEPHIRAH CONTAINMENT NETWORK · CENTRAL FACILITY</p>
+        </div>
         <div className="flex items-center gap-2">
           <button className="btn btn-quiet" aria-pressed={s.sfx} onClick={() => game.setSound('sfx', !s.sfx)}>{s.sfx ? 'Sound on' : 'Sound off'}</button>
           <button className="btn btn-quiet" aria-pressed={s.music} onClick={() => game.setSound('music', !s.music)}>{s.music ? 'Music on' : 'Music off'}</button>
@@ -73,7 +77,12 @@ export function App() {
       </header>
 
       <main>
-        <section className="stage-wrap" aria-label="Platform">
+        <section className="stage-wrap" aria-label="Containment arena">
+          <div className="containment-banner">
+            <span>MAIN CONTAINMENT CHAMBER</span>
+            <span>SEPHIRAH NETWORK // LIVE FEED</span>
+            <span>CAMERA 01 · 60 HZ</span>
+          </div>
           <div ref={stage} className="stage" data-alarm={s.alarm} />
           {!cinema && <Hud s={s} />}
           {cinema && (
@@ -101,8 +110,8 @@ export function App() {
       </main>
 
       <footer className="chrome footer">
-        <p>Unclaimed is an original game. The characters, animation, sound and music were all made for it.</p>
-        <p>Set in Big Shoulders and Overpass, both under the SIL Open Font License.</p>
+        <p>LOBOTOMY CORPORATION: ABNORMALITY BATTLE SIMULATOR is a free, non-commercial fan project.</p>
+        <p>All Lobotomy Corporation characters, Abnormalities, names, and concepts belong to Project Moon. This project is unofficial and not affiliated with Project Moon.</p>
       </footer>
       <p className="sr-only" role="status">{s.result ?? ''}</p>
     </div>
