@@ -198,69 +198,76 @@ def webp_bytes(frames: list[Image.Image], durations: list[int], animated: bool) 
             return payload
     raise ValueError(f"Could not compress animation below {MAX_BYTES} bytes")
 
+def import_one(sprite: str, clip: str, title: str):
+    """Resolve, download and optimize one clip; safe to run concurrently."""
+    resolved = resolve(title)
+    if not resolved:
+        return sprite, clip, None, f"{sprite}/{clip}: wiki file not found ({title})"
+    url, canonical_title = resolved
+    response = SESSION.get(url, timeout=(8, 120))
+    response.raise_for_status()
+    frames, durations = frame_set(response.content)
+    duration_ms = sum(durations)
+    payload = webp_bytes(frames, durations, True)
+    out_dir = SPRITES / sprite
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / (clip + ".webp")).write_bytes(payload)
+    if clip == "idle":
+        still = webp_bytes(frames, durations, False)
+        (out_dir / "still.webp").write_bytes(still)
+    metadata = {
+        "file": canonical_title,
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/" + quote(canonical_title.replace(" ", "_")),
+        "width": frames[0].width,
+        "height": frames[0].height,
+        "frames": len(frames),
+        "duration_ms": duration_ms,
+        "webp_bytes": len(payload),
+    }
+    print(f"OK {sprite}/{clip}: {canonical_title} -> {len(payload)} bytes, {len(frames)} frames, {duration_ms} ms", flush=True)
+    return sprite, clip, (metadata, frames[0].width, frames[0].height), None
+
 def main() -> int:
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+
     sizes = json.loads(SIZES_FILE.read_text(encoding="utf-8"))
     clips = json.loads(CLIPS_FILE.read_text(encoding="utf-8"))
+    tasks = [(sprite, clip, title) for sprite, entries in ASSETS.items()
+             for clip, title in entries.items()]
     imported = 0
     skipped = []
-    for sprite, entries in ASSETS.items():
-        for clip, title in entries.items():
+    # Wiki media downloads are slow when serialized. A small worker pool makes
+    # progress substantially faster while keeping requests bounded.
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        futures = [pool.submit(import_one, *task) for task in tasks]
+        for future in as_completed(futures):
             try:
-                resolved = resolve(title)
-                if not resolved:
-                    skipped.append(f"{sprite}/{clip}: wiki file not found ({title})")
+                sprite, clip, result, error = future.result()
+                if error:
+                    skipped.append(error)
                     continue
-                url, canonical_title = resolved
-                response = SESSION.get(url, timeout=(5, 45))
-                response.raise_for_status()
-                frames, durations = frame_set(response.content)
-                duration_ms = sum(durations)
-                animated = clip != "still"
-                payload = webp_bytes(frames, durations, animated)
-                out_dir = SPRITES / sprite
-                out_dir.mkdir(parents=True, exist_ok=True)
-                out_file = out_dir / (clip + ".webp")
-                out_file.write_bytes(payload)
-                # A still image is generated from the same source's first frame.
+                metadata, width, height = result
+                sizes.setdefault(sprite, {}).setdefault("wiki_import", {})[clip] = metadata
                 if clip == "idle":
-                    still = webp_bytes(frames, durations, False)
-                    (out_dir / "still.webp").write_bytes(still)
-                    sample = frames[0]
-                    sizes.setdefault(sprite, {})["w"] = sample.width
-                    sizes.setdefault(sprite, {})["h"] = sample.height
+                    sizes.setdefault(sprite, {})["w"] = width
+                    sizes[sprite]["h"] = height
                     sizes[sprite]["path"] = f"/sprites/{sprite}"
                     sizes[sprite].setdefault("files", {}).update({
                         "idle": f"/sprites/{sprite}/idle.webp",
                         "still": f"/sprites/{sprite}/still.webp",
                     })
-                # Store provenance and exact source animation metadata without
-                # changing combat hit-frame timing.
-                sizes.setdefault(sprite, {}).setdefault("wiki_import", {})[clip] = {
-                    "file": canonical_title,
-                    "source_page": "https://lobotomycorporation.wiki.gg/wiki/" + quote(canonical_title.replace(" ", "_")),
-                    "width": frames[0].width,
-                    "height": frames[0].height,
-                    "frames": len(frames),
-                    "duration_ms": duration_ms,
-                    "webp_bytes": len(payload),
-                }
                 clips.setdefault(sprite, {}).setdefault("_files", {})[clip] = f"/sprites/{sprite}/{clip}.webp"
                 imported += 1
-                print(f"OK {sprite}/{clip}: {canonical_title} -> {len(payload)} bytes, {len(frames)} frames, {duration_ms} ms", flush=True)
-                time.sleep(0.15)
             except Exception as exc:
-                skipped.append(f"{sprite}/{clip}: {type(exc).__name__}: {exc}")
-    SIZES_FILE.write_text(json.dumps(sizes, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    CLIPS_FILE.write_text(json.dumps(clips, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"\nImported {imported} animations.")
+                skipped.append(f"{type(exc).__name__}: {exc}")
+    SIZES_FILE.write_text(json.dumps(sizes, indent=2, ensure_ascii=False) + "\\n", encoding="utf-8")
+    CLIPS_FILE.write_text(json.dumps(clips, indent=2, ensure_ascii=False) + "\\n", encoding="utf-8")
+    print(f"\\nImported {imported} animations.")
     if skipped:
         print("Skipped (existing sprite/procedural fallback remains):")
         for item in skipped:
             print(" - " + item)
-    if imported == 0:
-        print("No assets were imported; leaving current sprites available.")
-        return 1
-    return 0
+    return 0 if imported else 1
 
 if __name__ == "__main__":
     raise SystemExit(main())
