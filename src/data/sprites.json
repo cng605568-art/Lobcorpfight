@@ -120,6 +120,15 @@
         "frames": 65,
         "duration_ms": 1320,
         "webp_bytes": 272402
+      },
+      "dead": {
+        "file": "File:The Queen of Hatred Defeat Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Defeat_Animation.gif",
+        "width": 623,
+        "height": 320,
+        "frames": 147,
+        "duration_ms": 7350,
+        "webp_bytes": 185334
       }
     }
   },
@@ -133,6 +142,17 @@
       "attack": "/sprites/last-slide-hot/attack.webp",
       "dead": "/sprites/last-slide-hot/dead.webp",
       "still": "/sprites/last-slide-hot/still.webp"
+    },
+    "wiki_import": {
+      "dead": {
+        "file": "File:The Queen of Hatred Breaching Defeat Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Breaching_Defeat_Animation.gif",
+        "width": 275,
+        "height": 320,
+        "frames": 887,
+        "duration_ms": 18380,
+        "webp_bytes": 264364
+      }
     }
   },
   "lullaby-box": {
