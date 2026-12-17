@@ -228,18 +228,34 @@ def import_one(sprite: str, clip: str, title: str):
     return sprite, clip, (metadata, frames[0].width, frames[0].height), None
 
 def main() -> int:
+    import argparse
     from concurrent.futures import ThreadPoolExecutor, as_completed
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--batch-index", type=int, required=True,
+                        help="Zero-based batch number; each batch is committed separately.")
+    parser.add_argument("--batch-size", type=int, default=6)
+    args = parser.parse_args()
+    if args.batch_index < 0 or args.batch_size < 1:
+        parser.error("batch-index must be non-negative and batch-size must be positive")
 
     sizes = json.loads(SIZES_FILE.read_text(encoding="utf-8"))
     clips = json.loads(CLIPS_FILE.read_text(encoding="utf-8"))
     tasks = [(sprite, clip, title) for sprite, entries in ASSETS.items()
              for clip, title in entries.items()]
+    start = args.batch_index * args.batch_size
+    end = min(start + args.batch_size, len(tasks))
+    batch_tasks = tasks[start:end]
+    if not batch_tasks:
+        print(f"Batch {args.batch_index + 1}: no tasks in this batch.")
+        return 0
+
+    print(f"Batch {args.batch_index + 1}: processing tasks {start + 1}-{end} of {len(tasks)}.", flush=True)
     imported = 0
     skipped = []
-    # Wiki media downloads are slow when serialized. A small worker pool makes
-    # progress substantially faster while keeping requests bounded.
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        futures = [pool.submit(import_one, *task) for task in tasks]
+    # Keep a small worker pool to limit load on the wiki and runner.
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        futures = [pool.submit(import_one, *task) for task in batch_tasks]
         for future in as_completed(futures):
             try:
                 sprite, clip, result, error = future.result()
