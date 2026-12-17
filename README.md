@@ -63,6 +63,8 @@ Keyboard shortcuts: **Space** starts, **R** replays, **C** toggles Cinema mode, 
 
 The existing simulation loop, replay behavior, Cinema mode, sprite renderer, and asset compression script are preserved. Local sprite locations are documented in `src/data/sprites.json`; each form uses its own `/sprites/<form-id>/` folder with idle, walk, attack, dead, and still WebP files. Existing animation hit-frame timings remain in `src/data/clips.json`. The original fighter IDs, form sprite keys, clip keys, and the combat engine's internal damage channel IDs remain stable for compatibility with existing placeholder assets. RED / WHITE / BLACK / PALE are presentation labels layered over the same four internal damage channels. The facility ledger converts engine events into themed alert text at display time without modifying the seeded event stream.
 
+The sprite path entries in `sprites.json` and `clips.json` document the local folder layout. Animated WebP files carry their own frame durations; `clips.json` keeps the simulation's action durations and hit-frame markers.
+
 ## Copyright and fan-project notice
 
 This is a free, non-commercial fan project made for entertainment. Lobotomy Corporation and all related characters, Abnormalities, names, artwork, music, worldbuilding, and concepts are the property of **Project Moon**. This project does not claim ownership of those properties and is not endorsed by or affiliated with Project Moon.
