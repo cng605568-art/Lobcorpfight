@@ -24,8 +24,8 @@ export function Hud({ s }: { s: Snapshot }) {
           {s.units.map((u) => <li key={u.uid} data-out={!u.alive} style={{ ['--c' as string]: byId(u.id).color }}><span>{u.name}</span><i style={{ transform: `scaleX(${u.hp / u.maxHp})` }} /></li>)}
         </ul>
       )}
-      {s.phase === 'loading' && <div className="notice">Fetching items, {Math.round(s.progress * 100)}%</div>}
-      {s.phase === 'failed' && <div className="notice">Some sprites did not load. Check your connection. <button className="btn" onClick={() => game.retryLoad()}>Try again</button></div>}
+      {s.phase === 'loading' && <div className="notice">Loading containment records, {Math.round(s.progress * 100)}%</div>}
+      {s.phase === 'failed' && <div className="notice">CONTAINMENT DATA ERROR: Some sprite files failed to load. <button className="btn" onClick={() => game.retryLoad()}>Retry loading</button></div>}
       {s.phase === 'over' && <div className="notice notice-result">{s.result}</div>}
     </div>
   )

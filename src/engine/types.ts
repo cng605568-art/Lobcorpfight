@@ -1,5 +1,5 @@
 export type DamageType = 'crush' | 'static' | 'damp' | 'toll'
-export type Grade = 'Minor' | 'Odd' | 'Grave' | 'Do Not Return'
+export type Grade = 'ZAYIN' | 'TETH' | 'HE' | 'WAW' | 'ALEPH'
 export type Clip = 'idle' | 'walk' | 'attack' | 'special' | 'dead'
 
 /** -1 soaks the damage up as health, 0 ignores it, 1 is normal, 2 is double. */
@@ -59,6 +59,8 @@ export interface Fighter {
   found: string
   /** What it does, in one line. */
   trick: string
+  /** Original fan-project line shown in the containment dossier. */
+  quote?: string
   color: string
   forms: Form[]
 }

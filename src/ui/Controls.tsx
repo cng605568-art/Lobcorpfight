@@ -16,23 +16,23 @@ function Switch({ on, onChange, children }: { on: boolean; onChange: (v: boolean
 export function Controls({ s, onCinema }: { s: Snapshot; onCinema: () => void }) {
   const busy = s.phase === 'fighting'
   return (
-    <section aria-label="Fight controls">
+    <section aria-label="Containment controls">
       <div className="flex flex-wrap items-center gap-3">
         {busy
-          ? <button className="btn btn-go" onClick={() => game.stop()}>Stop and reset</button>
-          : <button className="btn btn-go" disabled={s.phase === 'loading' || s.phase === 'failed'} onClick={() => game.start()}>{s.phase === 'over' ? 'Fight again' : 'Start fight'}</button>}
-        {s.canReplay && <button className="btn" onClick={() => game.replay()}>Replay this fight</button>}
-        <button className="btn" onClick={() => game.random()}>Random matchup</button>
+          ? <button className="btn btn-go" onClick={() => game.stop()}>Emergency reset</button>
+          : <button className="btn btn-go" disabled={s.phase === 'loading' || s.phase === 'failed'} onClick={() => game.start()}>{s.phase === 'over' ? 'Redeploy Abnormalities' : 'Initiate containment'}</button>}
+        {s.canReplay && <button className="btn" onClick={() => game.replay()}>Replay recorded simulation</button>}
+        <button className="btn" onClick={() => game.random()}>Random containment test</button>
         <button className="btn" onClick={onCinema}>Cinema mode</button>
       </div>
       <div className="mt-5 flex flex-wrap items-end gap-x-7 gap-y-4">
-        <Choice label="Fight type" value={s.mode} options={[['duel', 'One on one'], ['brawl', 'Free-for-all']]} onPick={(m) => game.setMode(m)} />
-        <Choice label="Speed" value={s.speed} options={[[1, '1x'], [2, '2x'], [4, '4x']]} onPick={(v) => game.setSpeed(v)} />
-        <Choice label="Alarm" value={s.alarm} options={[[0, 'Off'], [1, 'First bell'], [2, 'Evacuate']]} onPick={(v) => game.setAlarm(v)} />
-        <Switch on={s.mittens} onChange={(v) => game.setMittens(v)}>Stray mittens</Switch>
-        <Switch on={s.numbers} onChange={(v) => game.setNumbers(v)}>Damage numbers</Switch>
+        <Choice label="Simulation mode" value={s.mode} options={[['duel', 'Duel'], ['brawl', 'Mass breach']]} onPick={(m) => game.setMode(m)} />
+        <Choice label="Simulation speed" value={s.speed} options={[[1, '1x'], [2, '2x'], [4, '4x']]} onPick={(v) => game.setSpeed(v)} />
+        <Choice label="Second / Third Trumpet" value={s.alarm} options={[[0, 'Inactive'], [1, 'Second Trumpet'], [2, 'Third Trumpet']]} onPick={(v) => game.setAlarm(v)} />
+        <Switch on={s.mittens} onChange={(v) => game.setMittens(v)}>Spawn Clerks</Switch>
+        <Switch on={s.numbers} onChange={(v) => game.setNumbers(v)}>Damage readout</Switch>
       </div>
-      <p className="keys">Cinema mode hides everything except the fight, for recording. It works in wide and tall windows.<span className="keys-only"> Keys: <kbd>Space</kbd> start, <kbd>R</kbd> replay, <kbd>C</kbd> cinema, <kbd>1</kbd> <kbd>2</kbd> <kbd>4</kbd> speed.</span></p>
+      <p className="keys">Cinema mode isolates the live containment feed for recording. It supports wide and portrait framing.<span className="keys-only"> Keys: <kbd>Space</kbd> initiate, <kbd>R</kbd> replay, <kbd>C</kbd> cinema, <kbd>1</kbd> <kbd>2</kbd> <kbd>4</kbd> speed.</span></p>
     </section>
   )
 }
