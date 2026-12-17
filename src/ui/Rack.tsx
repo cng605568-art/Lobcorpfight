@@ -6,8 +6,8 @@ export function Rack({ s, slot, onChoose }: { s: Snapshot; slot: 'a' | 'b'; onCh
   const brawl = s.mode === 'brawl'
   return (
     <section className="mt-8" aria-labelledby="rack-title">
-      <h2 id="rack-title" className="rack-title">{brawl ? `${s.crowd.length} of 12 going in` : `Choose fighter ${slot.toUpperCase()}`}</h2>
-      {brawl && <p className="rack-note">Tap a tag to take it out or put it back. Three is the minimum.</p>}
+      <h2 id="rack-title" className="rack-title">{brawl ? `${s.crowd.length} / 12 Abnormalities deployed` : `Assign containment unit ${slot.toUpperCase()}`}</h2>
+      {brawl && <p className="rack-note">Select a containment record to deploy or recall it. A mass breach requires at least three Abnormalities.</p>}
       <ul className="rack">
         {FIGHTERS.map((f) => {
           const isA = !brawl && s.a === f.id, isB = !brawl && s.b === f.id, inCrowd = brawl && s.crowd.includes(f.id)
