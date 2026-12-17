@@ -123,7 +123,7 @@ export class Game {
     this.startedWith = { mittens: this.s.mittens, alarm: this.s.alarm }
     this.battle.mods = { mittens: this.s.mittens, alarm: this.s.alarm }
     this.hold = 0.75
-    this.set({ phase: 'fighting', log: [{ id: ++this.logId, t: 0, text: this.s.mode === 'duel' ? `${byId(this.s.a).name} against ${byId(this.s.b).name}.` : `${this.s.crowd.length} items, one shelf.`, tone: 'station' }] })
+    this.set({ phase: 'fighting', log: [{ id: ++this.logId, t: 0, text: this.s.mode === 'duel' ? `CONTAINMENT INITIATED: ${byId(this.s.a).name} vs ${byId(this.s.b).name}.` : `MASS BREACH INITIATED: ${this.s.crowd.length} Abnormalities released into the arena.`, tone: 'station' }] })
     audio.play('start'); audio.setAlarm(this.s.alarm); this.music(); this.boardText()
   }
   stop() { this.seed = randomSeed(); this.build() }
@@ -135,7 +135,7 @@ export class Game {
     audio.unlock()
     this.battle.mods.alarm = alarm; this.view?.setAlarm(alarm)
     this.set({ alarm })
-    if (this.s.phase === 'fighting') { audio.setAlarm(alarm); this.music(); this.addLog([{ t: this.battle.time, text: ['The alarm stops.', 'First bell. Everyone hits harder.', 'Evacuate. Everyone hits much harder, and faster.'][alarm], tone: 'station' }]) }
+    if (this.s.phase === 'fighting') { audio.setAlarm(alarm); this.music(); this.addLog([{ t: this.battle.time, text: ['Trumpet protocol inactive.', 'SECOND TRUMPET: damage output elevated.', 'THIRD TRUMPET: facility-wide combat escalation enabled.'][alarm], tone: 'station' }]) }
   }
   setNumbers(on: boolean) { if (this.view) this.view.showNumbers = on; this.set({ numbers: on }) }
   setSound(kind: 'sfx' | 'music', on: boolean) {
@@ -180,8 +180,8 @@ export class Game {
   }
   private boardText() {
     const { mode, a, b, phase, result } = this.s
-    if (mode === 'duel') this.view?.setBoard([byId(a).name, byId(b).name, phase === 'over' ? result ?? '' : phase === 'fighting' ? 'Now boarding' : 'Delayed'])
-    else { const left = this.battle.fighters().filter((u) => u.alive); this.view?.setBoard(['Free-for-all', phase === 'over' ? left[0]?.def.name ?? 'Nobody' : `${left.length} left`, phase === 'over' ? result ?? '' : phase === 'fighting' ? 'Now boarding' : 'Delayed']) }
+    if (mode === 'duel') this.view?.setBoard([byId(a).name, byId(b).name, phase === 'over' ? result ?? '' : phase === 'fighting' ? 'BREACH ACTIVE' : 'STANDBY'])
+    else { const left = this.battle.fighters().filter((u) => u.alive); this.view?.setBoard(['MASS BREACH', phase === 'over' ? left[0]?.def.name ?? 'Nobody' : `${left.length} left`, phase === 'over' ? result ?? '' : phase === 'fighting' ? 'BREACH ACTIVE' : 'STANDBY']) }
   }
 }
 export const game = new Game()
