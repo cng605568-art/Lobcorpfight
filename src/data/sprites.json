@@ -1,0 +1,70 @@
+{
+  "clasp": {
+    "w": 340,
+    "h": 230
+  },
+  "ten-past": {
+    "w": 260,
+    "h": 220
+  },
+  "ferrule": {
+    "w": 440,
+    "h": 310
+  },
+  "no-such-address": {
+    "w": 340,
+    "h": 290
+  },
+  "padlock-nine": {
+    "w": 560,
+    "h": 320
+  },
+  "spare-key": {
+    "w": 480,
+    "h": 320
+  },
+  "last-slide": {
+    "w": 320,
+    "h": 300
+  },
+  "last-slide-hot": {
+    "w": 360,
+    "h": 320
+  },
+  "lullaby-box": {
+    "w": 360,
+    "h": 320
+  },
+  "running-fare": {
+    "w": 420,
+    "h": 310
+  },
+  "overpacked-1": {
+    "w": 300,
+    "h": 220
+  },
+  "overpacked-2": {
+    "w": 400,
+    "h": 290
+  },
+  "overpacked-3": {
+    "w": 500,
+    "h": 320
+  },
+  "second-chair": {
+    "w": 340,
+    "h": 290
+  },
+  "second-chair-open": {
+    "w": 700,
+    "h": 320
+  },
+  "dead-air": {
+    "w": 440,
+    "h": 320
+  },
+  "stray-mitten": {
+    "w": 190,
+    "h": 124
+  }
+}

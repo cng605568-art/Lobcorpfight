@@ -1,0 +1,39 @@
+{
+  "name": "unclaimed",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "balance": "tsx tools/balance.ts",
+    "art": "node tools/art/build.mjs",
+    "art:stage": "node tools/art/stage.mjs",
+    "audio": "python3 tools/audio/build.py"
+  },
+  "dependencies": {
+    "@fontsource-variable/big-shoulders-display": "^5.3.1",
+    "@fontsource-variable/overpass": "^5.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}
