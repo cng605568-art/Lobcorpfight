@@ -165,11 +165,31 @@
       "attack": "/sprites/lullaby-box/attack.webp",
       "dead": "/sprites/lullaby-box/dead.webp",
       "still": "/sprites/lullaby-box/still.webp"
+    },
+    "wiki_import": {
+      "attack": {
+        "file": "File:Big Bird Attack Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_Bird_Attack_Animation.gif",
+        "width": 332,
+        "height": 320,
+        "frames": 140,
+        "duration_ms": 4200,
+        "webp_bytes": 275422
+      },
+      "dead": {
+        "file": "File:Big Bird Defeat Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_Bird_Defeat_Animation.gif",
+        "width": 330,
+        "height": 320,
+        "frames": 60,
+        "duration_ms": 1800,
+        "webp_bytes": 295630
+      }
     }
   },
   "running-fare": {
-    "w": 420,
-    "h": 310,
+    "w": 175,
+    "h": 320,
     "path": "/sprites/running-fare",
     "files": {
       "idle": "/sprites/running-fare/idle.webp",
@@ -177,6 +197,35 @@
       "attack": "/sprites/running-fare/attack.webp",
       "dead": "/sprites/running-fare/dead.webp",
       "still": "/sprites/running-fare/still.webp"
+    },
+    "wiki_import": {
+      "idle": {
+        "file": "File:Judgement Bird Idle Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AJudgement_Bird_Idle_Animation.gif",
+        "width": 175,
+        "height": 320,
+        "frames": 72,
+        "duration_ms": 2160,
+        "webp_bytes": 268664
+      },
+      "walk": {
+        "file": "File:Judgement Bird Moving Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AJudgement_Bird_Moving_Animation.gif",
+        "width": 185,
+        "height": 320,
+        "frames": 75,
+        "duration_ms": 2250,
+        "webp_bytes": 269780
+      },
+      "attack": {
+        "file": "File:Judgement Bird Attack Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AJudgement_Bird_Attack_Animation.gif",
+        "width": 353,
+        "height": 320,
+        "frames": 155,
+        "duration_ms": 4950,
+        "webp_bytes": 268608
+      }
     }
   },
   "overpacked-1": {
