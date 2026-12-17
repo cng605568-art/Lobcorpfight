@@ -1,87 +1,68 @@
-# Unclaimed
+# Lobotomy Corporation: Abnormality Battle Simulator
 
-Twelve things nobody came back for, fighting it out on platform zero. Pick two, or let them all go at once.
+A free, non-commercial fan-made battle simulator themed around the Abnormalities of **Lobotomy Corporation**. Select two Abnormalities for a duel or release three to twelve into a mass containment breach.
 
-A battle simulator that runs entirely in the browser: Vite, React, TypeScript and Tailwind, with no server. The characters, animation, sound effects and music are original and were made for this project.
+This project is an unofficial fan work and is not affiliated with Project Moon. All Lobotomy Corporation characters, Abnormalities, names, settings, and concepts belong to Project Moon. No commercial use is intended.
 
-## Run it
+## Run locally
 
 ```sh
 npm install
 npm run dev
 ```
 
-## Put it on Vercel
-
-Import this repository at vercel.com/new and press Deploy. The Vite preset is picked up from `vercel.json`, and there are no environment variables. Everything in `/public` comes to about 9 MB.
-
-## Controls
-
-| Key | Does |
-| --- | --- |
-| Space | Start, or fight again |
-| R | Replay the same fight, hit for hit |
-| C | Cinema mode on or off |
-| 1, 2, 4 | Speed |
-
-**Cinema mode** hides everything except the fight and goes full screen. Its buttons fade out after two seconds. It reframes for tall windows too, so 9:16 clips work. Turn off "Damage numbers" for a cleaner plate.
-
-**Replay** reuses the random seed along with the mitten and alarm settings the fight began with. If you flip those switches part-way through, the replay will not match.
-
-## Where things are
-
-| Path | What |
-| --- | --- |
-| `src/engine/fighters.ts` | The 12 fighters: health, speed, resistances, moves |
-| `src/engine/battle.ts` | The fight itself. No DOM, fixed 60 steps a second, seeded |
-| `src/game/stageView.ts` | Draws the fight with positioned `<img>` elements and CSS transforms. No canvas |
-| `src/game/sprites.ts` | Restarts one-shot WebPs and speeds them up for 2x and 4x |
-| `src/data/clips.json` | Clip lengths and hit times, shared by the art and the engine |
-| `tools/art`, `tools/audio` | Source for every sprite, the backdrop, the sounds and the music |
-| `scripts/prep-assets.py` | Compresses your own files to fit the limits |
-
-## Scripts
+## Verify
 
 ```sh
-npm test                  # engine rules, missing files, size limits
-npm run build             # type-check and build
-npm run balance -- 40     # win rate for every pairing, 40 fights each
-npm run balance -- 40 mittens
-npm run art               # redraw every sprite
-npm run art -- clasp      # redraw one
-npm run art:stage         # redraw the platform
-npm run audio             # re-render sound and music (needs numpy, scipy, ffmpeg)
+npm test
+npm run build
 ```
 
-## Use your own art or sound
+## Simulation controls
 
-`scripts/prep-assets.py` works on a local folder of files you made or have permission to use. It never downloads anything.
+| Control | Purpose |
+| --- | --- |
+| Initiate containment | Starts the current duel or mass breach |
+| Replay recorded simulation | Replays the same seeded fight with the same starting switches |
+| Cinema mode | Hides the manager terminal and frames the fight for recording |
+| Simulation speed | Runs at 1x, 2x, or 4x |
+| Second / Third Trumpet | Escalates combat damage and pace |
+| Spawn Clerks | Adds low-threat Clerk units to the arena |
+| Damage readout | Toggles floating damage numbers |
 
-```
-raw/
-  sprites/my-fighter/idle.gif
-  sprites/my-fighter/walk.gif
-  sprites/my-fighter/attack.gif
-  sprites/my-fighter/dead.gif
-  audio/thud.wav
-```
+Keyboard shortcuts: **Space** starts, **R** replays, **C** toggles Cinema mode, and **1 / 2 / 4** changes speed.
 
-```sh
-pip install pillow
-python scripts/prep-assets.py raw
-```
+## Abnormality roster
 
-GIFs become animated WebP at 320 px tall or less and under 300 KB. Audio becomes mp3 at 96 or 128 kbps. It fails if `/public` would go over 15 MB.
+| Slot | Abnormality | Risk |
+| --- | --- | --- |
+| 01 | Punishing Bird | TETH |
+| 02 | Scorched Girl | TETH |
+| 03 | Der Freischütz | HE |
+| 04 | Funeral of the Dead Butterflies | HE |
+| 05 | Little Red Riding Hooded Mercenary | WAW |
+| 06 | Big and Will be Bad Wolf | WAW |
+| 07 | Queen of Hatred | WAW |
+| 08 | Big Bird | WAW |
+| 09 | Judgement Bird | WAW |
+| 10 | Mountain of Smiling Bodies | ALEPH |
+| 11 | Nothing There | ALEPH |
+| 12 | Blue Star | ALEPH |
 
-To add a fighter:
+## Architecture and compatibility
 
-1. Keep every clip the same size, facing right, with the feet 22 px above the bottom edge.
-2. Add the printed size to `src/data/sprites.json`.
-3. Add the attack's length and hit times to `src/data/clips.json`.
-4. Add an entry to `src/engine/fighters.ts`, plus a `still.webp` for the menu.
+| Path | Responsibility |
+| --- | --- |
+| `src/engine/fighters.ts` | Abnormality definitions, forms, resistances, and moves |
+| `src/engine/battle.ts` | Seeded deterministic combat simulation at 60 steps per second |
+| `src/game/stageView.ts` | Stage renderer and animation playback |
+| `src/game/sprites.ts` | Sprite loading, replay-safe one-shot playback, and speed retiming |
+| `src/data/sprites.json` | Existing sprite form dimensions and keys |
+| `src/data/clips.json` | Animation clip timing and hit frames |
+| `scripts/prep-assets.py` | Local asset compression utility |
 
-`npm test` tells you if anything is missing.
+The existing simulation loop, replay behavior, Cinema mode, sprite renderer, and asset compression script are preserved. The original fighter IDs, form sprite keys, clip keys, and the combat engine's internal damage channel IDs remain stable for compatibility with existing placeholder assets. RED / WHITE / BLACK / PALE are presentation labels layered over the same four internal damage channels. The facility ledger converts engine events into themed alert text at display time without modifying the seeded event stream.
 
-## Fonts
+## Copyright and fan-project notice
 
-Big Shoulders Display and Overpass, both under the SIL Open Font License.
+This is a free, non-commercial fan project made for entertainment. Lobotomy Corporation and all related characters, Abnormalities, names, artwork, music, worldbuilding, and concepts are the property of **Project Moon**. This project does not claim ownership of those properties and is not endorsed by or affiliated with Project Moon.
