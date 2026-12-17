@@ -9,6 +9,7 @@ available as fallbacks. No audio is downloaded or modified.
 from __future__ import annotations
 
 import io
+from functools import lru_cache
 import json
 import re
 import sys
@@ -102,13 +103,14 @@ ASSETS = {
 # retained; no weapon-bearing character artwork is fetched by this importer.
 
 def api(params: dict) -> dict:
-    response = SESSION.get(API, params={**params, "format": "json"}, timeout=45)
+    response = SESSION.get(API, params={**params, "format": "json"}, timeout=(5, 15))
     response.raise_for_status()
     data = response.json()
     if "error" in data:
         raise RuntimeError(data["error"])
     return data
 
+@lru_cache(maxsize=None)
 def image_url(title: str) -> tuple[str, str] | None:
     data = api({"action": "query", "titles": "File:" + title, "prop": "imageinfo", "iiprop": "url"})
     pages = data.get("query", {}).get("pages", {})
@@ -118,6 +120,7 @@ def image_url(title: str) -> tuple[str, str] | None:
             return infos[0]["url"], page.get("title", "File:" + title)
     return None
 
+@lru_cache(maxsize=None)
 def search_image(query: str) -> tuple[str, str] | None:
     # Search only the wiki's File namespace and require the character name in the title.
     data = api({"action": "query", "list": "search", "srnamespace": 6,
@@ -208,7 +211,7 @@ def main() -> int:
                     skipped.append(f"{sprite}/{clip}: wiki file not found ({title})")
                     continue
                 url, canonical_title = resolved
-                response = SESSION.get(url, timeout=90)
+                response = SESSION.get(url, timeout=(5, 45))
                 response.raise_for_status()
                 frames, durations = frame_set(response.content)
                 duration_ms = sum(durations)
@@ -243,7 +246,7 @@ def main() -> int:
                 }
                 clips.setdefault(sprite, {}).setdefault("_files", {})[clip] = f"/sprites/{sprite}/{clip}.webp"
                 imported += 1
-                print(f"OK {sprite}/{clip}: {canonical_title} -> {len(payload)} bytes, {len(frames)} frames, {duration_ms} ms")
+                print(f"OK {sprite}/{clip}: {canonical_title} -> {len(payload)} bytes, {len(frames)} frames, {duration_ms} ms", flush=True)
                 time.sleep(0.15)
             except Exception as exc:
                 skipped.append(f"{sprite}/{clip}: {type(exc).__name__}: {exc}")
