@@ -6,18 +6,18 @@ const stamp = (t: number) => `${Math.floor(t / 60)}:${(t % 60).toFixed(1).padSta
 
 /** Presentation adapter: the seeded engine events remain untouched. */
 function facilityMessage(message: string) {
-  if (message === 'The station is closing. Everything hurts more from here.') return 'FACILITY ALERT: Closing protocol initiated. Damage output has been escalated.'
-  if (message === 'Stray mittens wander onto the platform.') return 'FACILITY NOTICE: Clerk units have entered the containment arena.'
-  if (message === 'Padlock Nine sees Spare Key. It has been waiting for this.') return 'BREACH WARNING: Little Red Riding Hooded Mercenary has acquired its prey — Big and Will be Bad Wolf detected.'
-  if (message.startsWith('Nobody came back for Second Chair.')) return "WARNING: Nothing There has entered Phase 3 — 'Goodbye'."
-  if (message.startsWith('Ten-Past goes off.')) return message.replace('Ten-Past goes off.', 'BREACH ALERT: Scorched Girl detonated.')
-  if (message.startsWith('Last Slide burns White screen down the whole platform.')) return 'BREACH ALERT: Queen of Hatred has unleashed a full-containment beam.'
-  if (message === 'Dead Air broadcasts. Everyone hears it.') return 'BREACH ALERT: Blue Star emitted a facility-wide pulse.'
-  if (message === 'Spare Key jingles and picks up speed.') return 'WARNING: Big and Will be Bad Wolf is enraged and accelerating.'
-  if (message === 'Clasp felt that.') return 'COUNTERMEASURE: Punishing Bird retaliated against the source of damage.'
-  if (message.includes('Overpacked swallows ')) return message.replace('Overpacked swallows', 'Mountain of Smiling Bodies consumed')
-  if (message.includes('falls asleep.')) return message.replace('falls asleep.', 'has been mesmerized by Big Bird.')
-  if (message.includes('The lid comes down on ')) return message.replace('The lid comes down on ', 'Big Bird has devoured ')
+  if (message === 'The station is closing. Everything hurts more from here.') return '[GEBURA / COMBAT] Closing protocol initiated. Damage output has been escalated.'
+  if (message === 'Stray mittens wander onto the platform.') return '[MALKUTH / SAFETY] Clerk units have entered the containment arena.'
+  if (message === 'Padlock Nine sees Spare Key. It has been waiting for this.') return '[GEBURA / BREACH RESPONSE] Little Red Riding Hooded Mercenary has acquired its prey — Big and Will be Bad Wolf detected.'
+  if (message.startsWith('Nobody came back for Second Chair.')) return "[BINAH / CONTAINMENT] Nothing There has entered Phase 3 — 'Goodbye'."
+  if (message.startsWith('Ten-Past goes off.')) return message.replace('Ten-Past goes off.', '[MALKUTH / SAFETY] Scorched Girl detonated.')
+  if (message.startsWith('Last Slide burns White screen down the whole platform.')) return '[TIPHERETH / CONTROL] Queen of Hatred has unleashed a full-containment beam.'
+  if (message === 'Dead Air broadcasts. Everyone hears it.') return '[HOKMA / MONITORING] Blue Star emitted a facility-wide pulse.'
+  if (message === 'Spare Key jingles and picks up speed.') return '[GEBURA / COMBAT] Big and Will be Bad Wolf is enraged and accelerating.'
+  if (message === 'Clasp felt that.') return '[NETZACH / INCIDENT REPORT] Punishing Bird retaliated against the source of damage.'
+  if (message.includes('Overpacked swallows ')) return '[HOD / FACILITY STATUS] ' + message.replace('Overpacked swallows', 'Mountain of Smiling Bodies consumed')
+  if (message.includes('falls asleep.')) return '[YESOD / SECURITY] ' + message.replace('falls asleep.', 'has been mesmerized by Big Bird.')
+  if (message.includes('The lid comes down on ')) return '[YESOD / SECURITY] ' + message.replace('The lid comes down on ', 'Big Bird has devoured ')
   if (message.includes('is claimed by')) return message.replace('is claimed by', 'was neutralized by')
   if (message.includes('has rung itself out.')) return message.replace('has rung itself out.', 'was lost during its own detonation.')
   if (message.includes('winds up ')) return message.replace('winds up', 'is preparing')
