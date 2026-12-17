@@ -208,3 +208,56 @@ body.cinema { overflow: hidden; }
   .stage[data-alarm] .alarm-light, .aura { animation: none !important; }
   .tag, .rack li::after, .hp-lag { transition: none; }
 }
+
+
+/* Lobotomy Corporation facility terminal theme */
+:root { color-scheme:dark; --color-tile:#171a1f; --color-tile-deep:#0d1014; --color-tile-lit:#282e35; --color-enamel:#e5e7eb; --color-manila:#f2c94c; --color-signal:#d83b3b; --color-rail:#76818d; --color-ink:#080a0d; }
+html { background:#0b0e12; color:#e5e7eb; }
+body { background:radial-gradient(ellipse at 50% -20%,#252b32 0,#11151a 48%,#090b0e 100%); color:#e5e7eb; }
+.chrome { color:#e5e7eb; }
+.wordmark { color:#f2c94c; font-size:clamp(27px,3.5vw,42px); letter-spacing:.045em; text-transform:uppercase; text-shadow:0 2px 0 #6b5215,0 0 22px rgb(242 201 76 / .12); }
+.facility-brand { min-width:0; }
+.facility-kicker,.facility-subtitle,.containment-banner,.field-label,.slot-unit-code { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; text-transform:uppercase; letter-spacing:.09em; }
+.facility-kicker { color:#e7c24e; font-size:11px; font-weight:800; margin:0 0 5px; }
+.facility-subtitle { color:#929ba5; font-size:10px; margin:4px 0 0; }
+.btn { background:#2a3038; color:#e9edf0; border:1px solid #505862; border-radius:2px; box-shadow:inset 0 -2px 0 rgb(0 0 0 / .35); }
+.btn:hover:not(:disabled) { background:#39424c; }
+.btn-quiet { border-color:transparent; color:#b6bec6; } .btn-quiet[aria-pressed='false'] { color:#737e88; }
+.btn-go { background:#a92f35; border-color:#e35b58; color:#fff; } .btn-go:hover:not(:disabled) { background:#c43a40; }
+.btn-go:disabled { background:#4d3034; color:#c5aeb0; border-color:#705155; }
+.field-label { font-size:11px; font-weight:800; color:#c8b35e; }
+.choice { background:#0c1014; border:1px solid #3b434d; border-radius:2px; }
+.choice button { color:#bac2ca; border-radius:1px; } .choice button[aria-pressed='true'] { background:#e6c34c; color:#17191d; }
+.switch { color:#d9dee3; } .switch i { border:1px solid #56616c; border-radius:2px; background:#101419; }
+.switch i::after { border-radius:1px; background:#727d87; } .switch[aria-checked='true'] i { background:#c9a638; border-color:#efd35d; }
+.switch[aria-checked='true'] i::after { background:#17191d; }
+.keys { color:#89939d; font:11px/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; } kbd { border-color:#737d87; border-radius:2px; color:#e5c64e; }
+.stage-wrap { background:#11151a; border-top:1px solid #525b65; border-bottom:1px solid #525b65; box-shadow:0 12px 34px rgb(0 0 0 / .34); }
+.containment-banner { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px 18px; padding:8px 16px; background:linear-gradient(90deg,#2a3037,#171b20 55%,#2a3037); border-bottom:1px solid #626b74; color:#e3c64f; font-size:10px; font-weight:800; }
+.slot { border-top-width:3px; border-top-style:solid; padding:14px 14px 16px; background:linear-gradient(180deg,#1d232a,#12161b); border-bottom:1px solid #424b55; }
+.slot-a { --side:#d94b4b; } .slot-b { --side:#e1bd4c; }
+.slot-head { border:1px solid #434c56; background:#0e1217; border-radius:2px; padding:8px; }
+.slot-name { color:#f0f1f2; font-size:clamp(24px,3vw,35px); text-transform:uppercase; }
+.slot-unit-code { color:#d4b64d; display:block; font-size:9px; font-weight:800; letter-spacing:.1em; margin-bottom:5px; }
+.slot-grade { color:#d5dbe0; font:700 11px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; letter-spacing:.04em; }
+.slot-hint { color:#87929c; } .slot-trick { color:#dce1e5; font-size:14px; }
+.slot-quote { color:#c7a951; font:italic 12px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; border-left:2px solid #ad9141; padding:4px 0 4px 10px; margin:9px 0 12px; }
+.resists { border-top:1px solid #3e4750; padding-top:12px; } .resists>div { border-left-width:3px; } .resists dd { color:#b8c0c8; }
+.rack-title { color:#f1ce55; font-size:26px; text-transform:uppercase; letter-spacing:.035em; }
+.rack-note { color:#929ca6; font-size:13px; } .rack { gap:22px 12px; } .rack li::before { background:#58626d; }
+.tag { border:1px solid #4a535d; border-radius:2px; background:linear-gradient(160deg,#2a3037,#171b20 75%); box-shadow:0 5px 14px rgb(0 0 0 / .28); }
+.tag:hover { border-color:#d7b647; } .tag[data-mark='a'],.tag[data-mark='b'],.tag[data-mark='ab'],.tag[data-mark='in'] { border-color:#dfbd4a; }
+.tag-name { color:#e8eaed; } .tag-grade { display:inline-block; padding:3px 6px 2px; border-radius:1px; font:800 10px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; letter-spacing:.09em; }
+.tag-grade[data-grade='ZAYIN'] { background:#7e858e; color:#fff; } .tag-grade[data-grade='TETH'] { background:#d78699; color:#1a1115; }
+.tag-grade[data-grade='HE'] { background:#e4bd4c; color:#211b0b; } .tag-grade[data-grade='WAW'] { background:#c94448; color:#fff; }
+.tag-grade[data-grade='ALEPH'] { background:#8557b4; color:#fff; }
+.ledger { background:#101419; border:1px solid #46505a; border-radius:2px; box-shadow:inset 0 0 24px rgb(0 0 0 / .26); }
+.ledger h2 { color:#f0cd53; background:#262c33; border-bottom:1px solid #58626c; font:800 12px/1.2 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; letter-spacing:.12em; }
+.ledger ol { background:#0d1115; } .ledger li { color:#c9d0d6; border-bottom-color:#252c33; font:11px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+.ledger li time { color:#7e8993; } .ledger li[data-tone='bad'] { color:#ff8985; } .ledger li[data-tone='good'] { color:#9ac9aa; }
+.ledger li[data-tone='station'] { color:#e8c64e; } .ledger-empty { color:#838e98; }
+.footer { color:#929ca5; border-top:1px solid #303841; font:10px/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; letter-spacing:.025em; text-transform:uppercase; }
+.notice { border:1px solid #5e6872; border-radius:2px; background:#11161b; color:#e8edf1; } .notice-result { color:#151719; background:#e5c34c; border-color:#ffdc62; }
+.roll li { border:1px solid #4b555f; border-radius:2px; } .hp-track { border-radius:1px; border-color:#111; }
+.hp-fill { background:#c84248; } .hp-b .hp-fill { background:#d5b744; }
+@media(max-width:639px) { .facility-kicker{font-size:9px}.facility-subtitle{font-size:8px}.containment-banner{font-size:8px;padding:7px 10px}.slot{padding-inline:9px} }
