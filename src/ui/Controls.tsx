@@ -28,7 +28,7 @@ export function Controls({ s, onCinema }: { s: Snapshot; onCinema: () => void })
       <div className="mt-5 flex flex-wrap items-end gap-x-7 gap-y-4">
         <Choice label="Simulation mode" value={s.mode} options={[['duel', 'Duel'], ['brawl', 'Mass breach']]} onPick={(m) => game.setMode(m)} />
         <Choice label="Simulation speed" value={s.speed} options={[[1, '1x'], [2, '2x'], [4, '4x']]} onPick={(v) => game.setSpeed(v)} />
-        <Choice label="Trumpet protocol" value={s.alarm} options={[[0, 'Inactive'], [1, 'Second Trumpet'], [2, 'Third Trumpet']]} onPick={(v) => game.setAlarm(v)} />
+        <Choice label="Second / Third Trumpet" value={s.alarm} options={[[0, 'Inactive'], [1, 'Second Trumpet'], [2, 'Third Trumpet']]} onPick={(v) => game.setAlarm(v)} />
         <Switch on={s.mittens} onChange={(v) => game.setMittens(v)}>Spawn Clerks</Switch>
         <Switch on={s.numbers} onChange={(v) => game.setNumbers(v)}>Damage readout</Switch>
       </div>
