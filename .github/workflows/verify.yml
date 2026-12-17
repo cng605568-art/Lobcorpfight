@@ -1,6 +1,7 @@
 name: Verify simulator
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - feat/lobotomy-facility-retheme
