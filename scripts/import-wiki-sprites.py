@@ -276,9 +276,9 @@ def main() -> int:
                 imported += 1
             except Exception as exc:
                 skipped.append(f"{type(exc).__name__}: {exc}")
-    SIZES_FILE.write_text(json.dumps(sizes, indent=2, ensure_ascii=False) + "\\n", encoding="utf-8")
-    CLIPS_FILE.write_text(json.dumps(clips, indent=2, ensure_ascii=False) + "\\n", encoding="utf-8")
-    print(f"\\nImported {imported} animations.")
+    SIZES_FILE.write_text(json.dumps(sizes, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    CLIPS_FILE.write_text(json.dumps(clips, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"\nImported {imported} animations.")
     if skipped:
         print("Skipped (existing sprite/procedural fallback remains):")
         for item in skipped:
