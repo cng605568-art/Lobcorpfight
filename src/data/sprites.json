@@ -229,8 +229,8 @@
     }
   },
   "overpacked-1": {
-    "w": 300,
-    "h": 220,
+    "w": 313,
+    "h": 289,
     "path": "/sprites/overpacked-1",
     "files": {
       "idle": "/sprites/overpacked-1/idle.webp",
@@ -238,11 +238,22 @@
       "attack": "/sprites/overpacked-1/attack.webp",
       "dead": "/sprites/overpacked-1/dead.webp",
       "still": "/sprites/overpacked-1/still.webp"
+    },
+    "wiki_import": {
+      "idle": {
+        "file": "File:Mountain of Smiling Bodies Idle Sprite Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMountain_of_Smiling_Bodies_Idle_Sprite_Animation.gif",
+        "width": 313,
+        "height": 289,
+        "frames": 65,
+        "duration_ms": 1950,
+        "webp_bytes": 230910
+      }
     }
   },
   "overpacked-2": {
-    "w": 400,
-    "h": 290,
+    "w": 313,
+    "h": 289,
     "path": "/sprites/overpacked-2",
     "files": {
       "idle": "/sprites/overpacked-2/idle.webp",
@@ -250,11 +261,22 @@
       "attack": "/sprites/overpacked-2/attack.webp",
       "dead": "/sprites/overpacked-2/dead.webp",
       "still": "/sprites/overpacked-2/still.webp"
+    },
+    "wiki_import": {
+      "idle": {
+        "file": "File:Mountain of Smiling Bodies Idle Sprite Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMountain_of_Smiling_Bodies_Idle_Sprite_Animation.gif",
+        "width": 313,
+        "height": 289,
+        "frames": 65,
+        "duration_ms": 1950,
+        "webp_bytes": 230910
+      }
     }
   },
   "overpacked-3": {
-    "w": 500,
-    "h": 320,
+    "w": 313,
+    "h": 289,
     "path": "/sprites/overpacked-3",
     "files": {
       "idle": "/sprites/overpacked-3/idle.webp",
@@ -262,6 +284,17 @@
       "attack": "/sprites/overpacked-3/attack.webp",
       "dead": "/sprites/overpacked-3/dead.webp",
       "still": "/sprites/overpacked-3/still.webp"
+    },
+    "wiki_import": {
+      "idle": {
+        "file": "File:Mountain of Smiling Bodies Idle Sprite Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMountain_of_Smiling_Bodies_Idle_Sprite_Animation.gif",
+        "width": 313,
+        "height": 289,
+        "frames": 65,
+        "duration_ms": 1950,
+        "webp_bytes": 230910
+      }
     }
   },
   "second-chair": {
