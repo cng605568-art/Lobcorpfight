@@ -1,0 +1,5413 @@
+{
+ "files": {
+  "clasp": [
+   {
+    "n": 1,
+    "title": "Punishing Bird Attack.png",
+    "w": 290,
+    "h": 269,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 84563,
+    "bbox_all": [
+     0,
+     0,
+     290,
+     269
+    ],
+    "bbox_first": [
+     0,
+     0,
+     290,
+     269
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3APunishing_Bird_Attack.png"
+   },
+   {
+    "n": 2,
+    "title": "Punishing Bird Escape.png",
+    "w": 347,
+    "h": 353,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 217385,
+    "bbox_all": [
+     0,
+     0,
+     347,
+     353
+    ],
+    "bbox_first": [
+     0,
+     0,
+     347,
+     353
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3APunishing_Bird_Escape.png"
+   },
+   {
+    "n": 3,
+    "title": "Punishing Bird Idle Sprite.png",
+    "w": 700,
+    "h": 617,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 105605,
+    "bbox_all": [
+     0,
+     49,
+     697,
+     616
+    ],
+    "bbox_first": [
+     0,
+     49,
+     697,
+     616
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3APunishing_Bird_Idle_Sprite.png"
+   },
+   {
+    "n": 4,
+    "title": "Punishing Bird Idle.png",
+    "w": 700,
+    "h": 617,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 105605,
+    "bbox_all": [
+     0,
+     49,
+     697,
+     616
+    ],
+    "bbox_first": [
+     0,
+     49,
+     697,
+     616
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3APunishing_Bird_Idle.png"
+   },
+   {
+    "n": 5,
+    "title": "Punishing Bird Second Form Attack.png",
+    "w": 268,
+    "h": 252,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 69511,
+    "bbox_all": [
+     0,
+     0,
+     268,
+     252
+    ],
+    "bbox_first": [
+     0,
+     0,
+     268,
+     252
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3APunishing_Bird_Second_Form_Attack.png"
+   },
+   {
+    "n": 6,
+    "title": "Punishing Bird Second Form.png",
+    "w": 248,
+    "h": 247,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 105560,
+    "bbox_all": [
+     0,
+     0,
+     248,
+     247
+    ],
+    "bbox_first": [
+     0,
+     0,
+     248,
+     247
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3APunishing_Bird_Second_Form.png"
+   },
+   {
+    "n": 7,
+    "title": "PunishingBirdAttacking.png",
+    "w": 510,
+    "h": 459,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 236864,
+    "bbox_all": [
+     0,
+     0,
+     510,
+     459
+    ],
+    "bbox_first": [
+     0,
+     0,
+     510,
+     459
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3APunishingBirdAttacking.png"
+   },
+   {
+    "n": 8,
+    "title": "PunishingBirdBreaching.png",
+    "w": 590,
+    "h": 600,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 169791,
+    "bbox_all": [
+     0,
+     0,
+     590,
+     600
+    ],
+    "bbox_first": [
+     0,
+     0,
+     590,
+     600
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3APunishingBirdBreaching.png"
+   },
+   {
+    "n": 9,
+    "title": "PunishingBirdSecondForm.png",
+    "w": 412,
+    "h": 431,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 119781,
+    "bbox_all": [
+     0,
+     0,
+     412,
+     431
+    ],
+    "bbox_first": [
+     0,
+     0,
+     412,
+     431
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3APunishingBirdSecondForm.png"
+   },
+   {
+    "n": 10,
+    "title": "PunishingBirdSecondFormAttack.png",
+    "w": 466,
+    "h": 459,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 184253,
+    "bbox_all": [
+     0,
+     0,
+     466,
+     459
+    ],
+    "bbox_first": [
+     0,
+     0,
+     466,
+     459
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3APunishingBirdSecondFormAttack.png"
+   }
+  ],
+  "ten-past": [
+   {
+    "n": 1,
+    "title": "Scorched Girl Idle Sprite.png",
+    "w": 332,
+    "h": 562,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 172969,
+    "bbox_all": [
+     11,
+     4,
+     329,
+     551
+    ],
+    "bbox_first": [
+     11,
+     4,
+     329,
+     551
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AScorched_Girl_Idle_Sprite.png"
+   },
+   {
+    "n": 2,
+    "title": "ScorchedGirlArtAnimation.gif",
+    "w": 565,
+    "h": 800,
+    "frames": 3,
+    "ms": 1500,
+    "bytes": 454413,
+    "bbox_all": [
+     0,
+     0,
+     565,
+     800
+    ],
+    "bbox_first": [
+     0,
+     0,
+     565,
+     800
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AScorchedGirlArtAnimation.gif"
+   },
+   {
+    "n": 3,
+    "title": "ScorchedGirlBreaching.png",
+    "w": 357,
+    "h": 359,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 157364,
+    "bbox_all": [
+     0,
+     0,
+     357,
+     359
+    ],
+    "bbox_first": [
+     0,
+     0,
+     357,
+     359
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AScorchedGirlBreaching.png"
+   },
+   {
+    "n": 4,
+    "title": "ScorchedGirlExplosion.png",
+    "w": 882,
+    "h": 618,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 939355,
+    "bbox_all": [
+     0,
+     0,
+     882,
+     618
+    ],
+    "bbox_first": [
+     0,
+     0,
+     882,
+     618
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AScorchedGirlExplosion.png"
+   },
+   {
+    "n": 5,
+    "title": "ScorchedGirlScrappedMatchLight.gif",
+    "w": 164,
+    "h": 99,
+    "frames": 52,
+    "ms": 5200,
+    "bytes": 142953,
+    "bbox_all": [
+     0,
+     0,
+     164,
+     99
+    ],
+    "bbox_first": [
+     0,
+     0,
+     164,
+     99
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AScorchedGirlScrappedMatchLight.gif"
+   },
+   {
+    "n": 6,
+    "title": "ScorchedGirlScreenshotBreach.png",
+    "w": 536,
+    "h": 467,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 274505,
+    "bbox_all": [
+     0,
+     0,
+     536,
+     467
+    ],
+    "bbox_first": [
+     0,
+     0,
+     536,
+     467
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AScorchedGirlScreenshotBreach.png"
+   },
+   {
+    "n": 7,
+    "title": "ScorchedGirlScreenshotCloseup.png",
+    "w": 400,
+    "h": 392,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 202700,
+    "bbox_all": [
+     0,
+     0,
+     400,
+     392
+    ],
+    "bbox_first": [
+     0,
+     0,
+     400,
+     392
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AScorchedGirlScreenshotCloseup.png"
+   },
+   {
+    "n": 8,
+    "title": "ScorchedGirlScreenshotMatchLight.png",
+    "w": 532,
+    "h": 315,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 344206,
+    "bbox_all": [
+     0,
+     0,
+     532,
+     315
+    ],
+    "bbox_first": [
+     0,
+     0,
+     532,
+     315
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AScorchedGirlScreenshotMatchLight.png"
+   },
+   {
+    "n": 9,
+    "title": "ScorchedGirlScreenshotSelfDestruct.png",
+    "w": 777,
+    "h": 568,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 660731,
+    "bbox_all": [
+     0,
+     0,
+     777,
+     568
+    ],
+    "bbox_first": [
+     0,
+     0,
+     777,
+     568
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AScorchedGirlScreenshotSelfDestruct.png"
+   },
+   {
+    "n": 10,
+    "title": "ScorchedGirlSpriteEscape.gif",
+    "w": 554,
+    "h": 342,
+    "frames": 304,
+    "ms": 12050,
+    "bytes": 2647489,
+    "bbox_all": [
+     0,
+     0,
+     554,
+     342
+    ],
+    "bbox_first": [
+     0,
+     0,
+     554,
+     342
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AScorchedGirlSpriteEscape.gif"
+   },
+   {
+    "n": 11,
+    "title": "Scorchedgirldeath.gif",
+    "w": 426,
+    "h": 240,
+    "frames": 28,
+    "ms": 1870,
+    "bytes": 1255459,
+    "bbox_all": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "bbox_first": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AScorchedgirldeath.gif"
+   }
+  ],
+  "ferrule": [
+   {
+    "n": 1,
+    "title": "Der Freischütz Idle Animation.gif",
+    "w": 656,
+    "h": 1268,
+    "frames": 60,
+    "ms": 3000,
+    "bytes": 7261077,
+    "bbox_all": [
+     58,
+     71,
+     609,
+     1245
+    ],
+    "bbox_first": [
+     59,
+     71,
+     606,
+     1245
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ADer_Freisch%C3%BCtz_Idle_Animation.gif"
+   },
+   {
+    "n": 2,
+    "title": "Der Freischütz Idle Sprite.png",
+    "w": 551,
+    "h": 1175,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 293253,
+    "bbox_all": [
+     2,
+     1,
+     549,
+     1175
+    ],
+    "bbox_first": [
+     2,
+     1,
+     549,
+     1175
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ADer_Freisch%C3%BCtz_Idle_Sprite.png"
+   },
+   {
+    "n": 3,
+    "title": "Der Freischütz bullet leaving right side -Pehpeh.png",
+    "w": 1920,
+    "h": 1080,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 1635590,
+    "bbox_all": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "bbox_first": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ADer_Freisch%C3%BCtz_bullet_leaving_right_side_-Pehpeh.png"
+   },
+   {
+    "n": 4,
+    "title": "Der Freischütz bullet travelling -Pehpeh.png",
+    "w": 1920,
+    "h": 1080,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 1965525,
+    "bbox_all": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "bbox_first": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ADer_Freisch%C3%BCtz_bullet_travelling_-Pehpeh.png"
+   },
+   {
+    "n": 5,
+    "title": "DerFreischutzFiring.gif",
+    "w": 426,
+    "h": 240,
+    "frames": 42,
+    "ms": 2790,
+    "bytes": 2130207,
+    "bbox_all": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "bbox_first": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ADerFreischutzFiring.gif"
+   },
+   {
+    "n": 6,
+    "title": "DerFreischutzPortal.gif",
+    "w": 426,
+    "h": 240,
+    "frames": 28,
+    "ms": 1870,
+    "bytes": 1041573,
+    "bbox_all": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "bbox_first": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ADerFreischutzPortal.gif"
+   },
+   {
+    "n": 7,
+    "title": "DerFreischutzwhathaveyoudone.gif",
+    "w": 426,
+    "h": 240,
+    "frames": 34,
+    "ms": 2270,
+    "bytes": 1673752,
+    "bbox_all": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "bbox_first": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ADerFreischutzwhathaveyoudone.gif"
+   },
+   {
+    "n": 8,
+    "title": "DerFreischützBullet.png",
+    "w": 1082,
+    "h": 535,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 874867,
+    "bbox_all": [
+     0,
+     0,
+     1082,
+     535
+    ],
+    "bbox_first": [
+     0,
+     0,
+     1082,
+     535
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ADerFreisch%C3%BCtzBullet.png"
+   },
+   {
+    "n": 9,
+    "title": "DerFreischützFiring2.gif",
+    "w": 857,
+    "h": 899,
+    "frames": 43,
+    "ms": 3360,
+    "bytes": 1826062,
+    "bbox_all": [
+     0,
+     0,
+     857,
+     899
+    ],
+    "bbox_first": [
+     0,
+     0,
+     857,
+     899
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ADerFreisch%C3%BCtzFiring2.gif"
+   }
+  ],
+  "no-such-address": [
+   {
+    "n": 1,
+    "title": "Funeral of Dead Butterflies Attack.gif",
+    "w": 426,
+    "h": 240,
+    "frames": 142,
+    "ms": 9470,
+    "bytes": 8469587,
+    "bbox_all": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "bbox_first": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AFuneral_of_Dead_Butterflies_Attack.gif"
+   },
+   {
+    "n": 2,
+    "title": "Funeral of Dead Butterflies Suppressed.gif",
+    "w": 426,
+    "h": 240,
+    "frames": 100,
+    "ms": 6670,
+    "bytes": 6065307,
+    "bbox_all": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "bbox_first": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AFuneral_of_Dead_Butterflies_Suppressed.gif"
+   },
+   {
+    "n": 3,
+    "title": "FuneraloftheDeadButterfliesBreaching.png",
+    "w": 683,
+    "h": 679,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 534967,
+    "bbox_all": [
+     0,
+     0,
+     683,
+     679
+    ],
+    "bbox_first": [
+     0,
+     0,
+     683,
+     679
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AFuneraloftheDeadButterfliesBreaching.png"
+   },
+   {
+    "n": 4,
+    "title": "FuneraloftheDeadButterfliesCloseUp.png",
+    "w": 229,
+    "h": 283,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 140253,
+    "bbox_all": [
+     0,
+     0,
+     229,
+     283
+    ],
+    "bbox_first": [
+     0,
+     0,
+     229,
+     283
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AFuneraloftheDeadButterfliesCloseUp.png"
+   },
+   {
+    "n": 5,
+    "title": "FuneraloftheDeadButterfliesContainment.png",
+    "w": 817,
+    "h": 571,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 537117,
+    "bbox_all": [
+     0,
+     0,
+     817,
+     571
+    ],
+    "bbox_first": [
+     0,
+     0,
+     817,
+     571
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AFuneraloftheDeadButterfliesContainment.png"
+   },
+   {
+    "n": 6,
+    "title": "FuneraloftheDeadButterfliesDeadEmployee.png",
+    "w": 317,
+    "h": 286,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 99946,
+    "bbox_all": [
+     0,
+     0,
+     317,
+     286
+    ],
+    "bbox_first": [
+     0,
+     0,
+     317,
+     286
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AFuneraloftheDeadButterfliesDeadEmployee.png"
+   },
+   {
+    "n": 7,
+    "title": "FuneraloftheDeadButterfliesDefeated.png",
+    "w": 444,
+    "h": 302,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 185328,
+    "bbox_all": [
+     0,
+     0,
+     444,
+     302
+    ],
+    "bbox_first": [
+     0,
+     0,
+     444,
+     302
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AFuneraloftheDeadButterfliesDefeated.png"
+   },
+   {
+    "n": 8,
+    "title": "FuneraloftheDeadButterfliesFirstAttack.png",
+    "w": 238,
+    "h": 262,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 86481,
+    "bbox_all": [
+     0,
+     0,
+     238,
+     262
+    ],
+    "bbox_first": [
+     0,
+     0,
+     238,
+     262
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AFuneraloftheDeadButterfliesFirstAttack.png"
+   },
+   {
+    "n": 9,
+    "title": "FuneraloftheDeadButterfliesSwarmAttack.png",
+    "w": 1243,
+    "h": 223,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 408025,
+    "bbox_all": [
+     0,
+     0,
+     1243,
+     223
+    ],
+    "bbox_first": [
+     0,
+     0,
+     1243,
+     223
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AFuneraloftheDeadButterfliesSwarmAttack.png"
+   },
+   {
+    "n": 10,
+    "title": "FuneraloftheDeadButterfliesSwarmAttackCloseUp.png",
+    "w": 1426,
+    "h": 426,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 945466,
+    "bbox_all": [
+     0,
+     0,
+     1426,
+     426
+    ],
+    "bbox_first": [
+     0,
+     0,
+     1426,
+     426
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AFuneraloftheDeadButterfliesSwarmAttackCloseUp.png"
+   },
+   {
+    "n": 11,
+    "title": "The Funeral of the Dead Butterflies Defeat Animation.gif",
+    "w": 668,
+    "h": 652,
+    "frames": 120,
+    "ms": 6000,
+    "bytes": 6399599,
+    "bbox_all": [
+     35,
+     1,
+     633,
+     645
+    ],
+    "bbox_first": [
+     35,
+     104,
+     632,
+     596
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Funeral_of_the_Dead_Butterflies_Defeat_Animation.gif"
+   },
+   {
+    "n": 12,
+    "title": "The Funeral of the Dead Butterflies Idle Animation.gif",
+    "w": 388,
+    "h": 497,
+    "frames": 40,
+    "ms": 2000,
+    "bytes": 2144434,
+    "bbox_all": [
+     1,
+     1,
+     386,
+     496
+    ],
+    "bbox_first": [
+     1,
+     1,
+     386,
+     496
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Funeral_of_the_Dead_Butterflies_Idle_Animation.gif"
+   },
+   {
+    "n": 13,
+    "title": "The Funeral of the Dead Butterflies Idle Sprite.png",
+    "w": 388,
+    "h": 497,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 96007,
+    "bbox_all": [
+     1,
+     1,
+     387,
+     496
+    ],
+    "bbox_first": [
+     1,
+     1,
+     387,
+     496
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Funeral_of_the_Dead_Butterflies_Idle_Sprite.png"
+   },
+   {
+    "n": 14,
+    "title": "The Funeral of the Dead Butterflies Walking Animation.gif",
+    "w": 312,
+    "h": 521,
+    "frames": 27,
+    "ms": 1350,
+    "bytes": 1095012,
+    "bbox_all": [
+     3,
+     2,
+     310,
+     518
+    ],
+    "bbox_first": [
+     3,
+     25,
+     310,
+     509
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Funeral_of_the_Dead_Butterflies_Walking_Animation.gif"
+   }
+  ],
+  "padlock-nine": [
+   {
+    "n": 1,
+    "title": "Apostle Attacking Little Red.png",
+    "w": 545,
+    "h": 380,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 391955,
+    "bbox_all": [
+     0,
+     0,
+     545,
+     380
+    ],
+    "bbox_first": [
+     0,
+     0,
+     545,
+     380
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AApostle_Attacking_Little_Red.png"
+   },
+   {
+    "n": 2,
+    "title": "LRRHM out idle.gif",
+    "w": 340,
+    "h": 658,
+    "frames": 60,
+    "ms": 1800,
+    "bytes": 3157566,
+    "bbox_all": [
+     2,
+     2,
+     336,
+     655
+    ],
+    "bbox_first": [
+     9,
+     2,
+     336,
+     655
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ALRRHM_out_idle.gif"
+   },
+   {
+    "n": 3,
+    "title": "Little Red Riding Hooded Mercenary Breaching Idle Sprite Animation.gif",
+    "w": 340,
+    "h": 658,
+    "frames": 60,
+    "ms": 1800,
+    "bytes": 3157566,
+    "bbox_all": [
+     2,
+     2,
+     336,
+     655
+    ],
+    "bbox_first": [
+     9,
+     2,
+     336,
+     655
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ALittle_Red_Riding_Hooded_Mercenary_Breaching_Idle_Sprite_Animation.gif"
+   },
+   {
+    "n": 4,
+    "title": "Little Red Riding Hooded Mercenary Breaching Idle Sprite.png",
+    "w": 338,
+    "h": 681,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 176921,
+    "bbox_all": [
+     6,
+     17,
+     332,
+     673
+    ],
+    "bbox_first": [
+     6,
+     17,
+     332,
+     673
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ALittle_Red_Riding_Hooded_Mercenary_Breaching_Idle_Sprite.png"
+   },
+   {
+    "n": 5,
+    "title": "Little Red Riding Hooded Mercenary Idle Sprite Animation.gif",
+    "w": 261,
+    "h": 689,
+    "frames": 90,
+    "ms": 2700,
+    "bytes": 4064669,
+    "bbox_all": [
+     3,
+     0,
+     259,
+     685
+    ],
+    "bbox_first": [
+     6,
+     8,
+     259,
+     685
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ALittle_Red_Riding_Hooded_Mercenary_Idle_Sprite_Animation.gif"
+   },
+   {
+    "n": 6,
+    "title": "Little Red Riding Hooded Mercenary Idle Sprite.png",
+    "w": 314,
+    "h": 770,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 181698,
+    "bbox_all": [
+     26,
+     13,
+     302,
+     759
+    ],
+    "bbox_first": [
+     26,
+     13,
+     302,
+     759
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ALittle_Red_Riding_Hooded_Mercenary_Idle_Sprite.png"
+   },
+   {
+    "n": 7,
+    "title": "LittleRedAbouttoBreach.png",
+    "w": 548,
+    "h": 344,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 229521,
+    "bbox_all": [
+     0,
+     0,
+     548,
+     344
+    ],
+    "bbox_first": [
+     0,
+     0,
+     548,
+     344
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ALittleRedAbouttoBreach.png"
+   },
+   {
+    "n": 8,
+    "title": "LittleRedBerserkDefeated.png",
+    "w": 376,
+    "h": 396,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 177591,
+    "bbox_all": [
+     0,
+     0,
+     376,
+     396
+    ],
+    "bbox_first": [
+     0,
+     0,
+     376,
+     396
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ALittleRedBerserkDefeated.png"
+   },
+   {
+    "n": 9,
+    "title": "LittleRedBreaching.png",
+    "w": 451,
+    "h": 477,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 88740,
+    "bbox_all": [
+     0,
+     0,
+     451,
+     477
+    ],
+    "bbox_first": [
+     0,
+     0,
+     451,
+     477
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ALittleRedBreaching.png"
+   },
+   {
+    "n": 10,
+    "title": "LittleRedDefeated.png",
+    "w": 291,
+    "h": 280,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 92085,
+    "bbox_all": [
+     0,
+     0,
+     291,
+     280
+    ],
+    "bbox_first": [
+     0,
+     0,
+     291,
+     280
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ALittleRedDefeated.png"
+   },
+   {
+    "n": 11,
+    "title": "LittleRedIdle.gif",
+    "w": 261,
+    "h": 689,
+    "frames": 90,
+    "ms": 2700,
+    "bytes": 4064669,
+    "bbox_all": [
+     3,
+     0,
+     259,
+     685
+    ],
+    "bbox_first": [
+     6,
+     8,
+     259,
+     685
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ALittleRedIdle.gif"
+   },
+   {
+    "n": 12,
+    "title": "LittleRedScreenshotCloseup.png",
+    "w": 200,
+    "h": 220,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 97415,
+    "bbox_all": [
+     0,
+     0,
+     200,
+     220
+    ],
+    "bbox_first": [
+     0,
+     0,
+     200,
+     220
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ALittleRedScreenshotCloseup.png"
+   },
+   {
+    "n": 13,
+    "title": "LittleRedShoot.png",
+    "w": 549,
+    "h": 510,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 311778,
+    "bbox_all": [
+     0,
+     0,
+     549,
+     510
+    ],
+    "bbox_first": [
+     0,
+     0,
+     549,
+     510
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ALittleRedShoot.png"
+   },
+   {
+    "n": 14,
+    "title": "Red-Dash.gif",
+    "w": 717,
+    "h": 811,
+    "frames": 20,
+    "ms": 600,
+    "bytes": 1310282,
+    "bbox_all": [
+     3,
+     2,
+     711,
+     809
+    ],
+    "bbox_first": [
+     3,
+     80,
+     606,
+     778
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ARed-Dash.gif"
+   },
+   {
+    "n": 15,
+    "title": "Skeleton-Attack axe 00.png",
+    "w": 340,
+    "h": 658,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 158864,
+    "bbox_all": [
+     9,
+     2,
+     336,
+     655
+    ],
+    "bbox_first": [
+     9,
+     2,
+     336,
+     655
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ASkeleton-Attack_axe_00.png"
+   },
+   {
+    "n": 16,
+    "title": "Skeleton-Attack axe power.gif",
+    "w": 967,
+    "h": 870,
+    "frames": 78,
+    "ms": 2340,
+    "bytes": 5122609,
+    "bbox_all": [
+     3,
+     2,
+     966,
+     866
+    ],
+    "bbox_first": [
+     348,
+     98,
+     676,
+     751
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ASkeleton-Attack_axe_power.gif"
+   },
+   {
+    "n": 17,
+    "title": "Skeleton-Attack axe throw.gif",
+    "w": 917,
+    "h": 926,
+    "frames": 70,
+    "ms": 2100,
+    "bytes": 3663602,
+    "bbox_all": [
+     3,
+     3,
+     911,
+     924
+    ],
+    "bbox_first": [
+     265,
+     228,
+     592,
+     881
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ASkeleton-Attack_axe_throw.gif"
+   },
+   {
+    "n": 18,
+    "title": "Skeleton-Attack axe.gif",
+    "w": 720,
+    "h": 871,
+    "frames": 37,
+    "ms": 1110,
+    "bytes": 2127134,
+    "bbox_all": [
+     3,
+     2,
+     718,
+     867
+    ],
+    "bbox_first": [
+     113,
+     209,
+     494,
+     862
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ASkeleton-Attack_axe.gif"
+   },
+   {
+    "n": 19,
+    "title": "Skeleton-Attack gun move.gif",
+    "w": 714,
+    "h": 846,
+    "frames": 40,
+    "ms": 1200,
+    "bytes": 2243203,
+    "bbox_all": [
+     3,
+     7,
+     702,
+     845
+    ],
+    "bbox_first": [
+     19,
+     156,
+     702,
+     830
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ASkeleton-Attack_gun_move.gif"
+   },
+   {
+    "n": 20,
+    "title": "Skeleton-Attack gun.gif",
+    "w": 745,
+    "h": 838,
+    "frames": 63,
+    "ms": 1890,
+    "bytes": 3854260,
+    "bbox_all": [
+     3,
+     8,
+     740,
+     835
+    ],
+    "bbox_first": [
+     90,
+     180,
+     418,
+     833
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ASkeleton-Attack_gun.gif"
+   },
+   {
+    "n": 21,
+    "title": "Skeleton-Dash attack.gif",
+    "w": 961,
+    "h": 846,
+    "frames": 30,
+    "ms": 900,
+    "bytes": 1886944,
+    "bbox_all": [
+     3,
+     10,
+     956,
+     841
+    ],
+    "bbox_first": [
+     81,
+     106,
+     718,
+     601
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ASkeleton-Dash_attack.gif"
+   },
+   {
+    "n": 22,
+    "title": "Skeleton-Dead.gif",
+    "w": 906,
+    "h": 891,
+    "frames": 30,
+    "ms": 900,
+    "bytes": 1715428,
+    "bbox_all": [
+     1,
+     11,
+     874,
+     841
+    ],
+    "bbox_first": [
+     49,
+     246,
+     577,
+     765
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ASkeleton-Dead.gif"
+   },
+   {
+    "n": 23,
+    "title": "Skeleton-Default inside ready out.gif",
+    "w": 423,
+    "h": 698,
+    "frames": 49,
+    "ms": 1470,
+    "bytes": 2250117,
+    "bbox_all": [
+     3,
+     1,
+     416,
+     696
+    ],
+    "bbox_first": [
+     139,
+     9,
+     392,
+     686
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ASkeleton-Default_inside_ready_out.gif"
+   }
+  ],
+  "spare-key": [
+   {
+    "n": 1,
+    "title": "Bad Wolf-Attack bite.gif",
+    "w": 1449,
+    "h": 999,
+    "frames": 50,
+    "ms": 1500,
+    "bytes": 9751269,
+    "bbox_all": [
+     17,
+     12,
+     1446,
+     985
+    ],
+    "bbox_first": [
+     191,
+     411,
+     1312,
+     898
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABad_Wolf-Attack_bite.gif"
+   },
+   {
+    "n": 2,
+    "title": "Bad Wolf-Attack scratch.gif",
+    "w": 1706,
+    "h": 1250,
+    "frames": 45,
+    "ms": 1350,
+    "bytes": 9431409,
+    "bbox_all": [
+     15,
+     3,
+     1704,
+     1242
+    ],
+    "bbox_first": [
+     399,
+     647,
+     1522,
+     1137
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABad_Wolf-Attack_scratch.gif"
+   },
+   {
+    "n": 3,
+    "title": "Bad Wolf-Dead.gif",
+    "w": 1484,
+    "h": 785,
+    "frames": 29,
+    "ms": 870,
+    "bytes": 5530448,
+    "bbox_all": [
+     7,
+     1,
+     1483,
+     777
+    ],
+    "bbox_first": [
+     255,
+     234,
+     1410,
+     740
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABad_Wolf-Dead.gif"
+   },
+   {
+    "n": 4,
+    "title": "Bad Wolf-Default.gif",
+    "w": 1213,
+    "h": 531,
+    "frames": 60,
+    "ms": 1800,
+    "bytes": 6351588,
+    "bbox_all": [
+     15,
+     5,
+     1212,
+     521
+    ],
+    "bbox_first": [
+     15,
+     14,
+     1212,
+     487
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABad_Wolf-Default.gif"
+   },
+   {
+    "n": 5,
+    "title": "Bad Wolf-Howl.gif",
+    "w": 1193,
+    "h": 713,
+    "frames": 120,
+    "ms": 3600,
+    "bytes": 10059224,
+    "bbox_all": [
+     13,
+     1,
+     1191,
+     706
+    ],
+    "bbox_first": [
+     182,
+     192,
+     1191,
+     631
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABad_Wolf-Howl.gif"
+   },
+   {
+    "n": 6,
+    "title": "Bad Wolf-Move.gif",
+    "w": 1457,
+    "h": 1010,
+    "frames": 15,
+    "ms": 450,
+    "bytes": 2902526,
+    "bbox_all": [
+     7,
+     11,
+     1456,
+     1010
+    ],
+    "bbox_first": [
+     75,
+     120,
+     1368,
+     974
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABad_Wolf-Move.gif"
+   },
+   {
+    "n": 7,
+    "title": "Bad Wolf-casting attack.gif",
+    "w": 1610,
+    "h": 1113,
+    "frames": 70,
+    "ms": 2100,
+    "bytes": 8022026,
+    "bbox_all": [
+     15,
+     1,
+     1609,
+     1109
+    ],
+    "bbox_first": [
+     75,
+     167,
+     1466,
+     961
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABad_Wolf-casting_attack.gif"
+   },
+   {
+    "n": 8,
+    "title": "Bad Wolf-casting between attack.gif",
+    "w": 1434,
+    "h": 860,
+    "frames": 15,
+    "ms": 450,
+    "bytes": 2963216,
+    "bbox_all": [
+     11,
+     53,
+     1408,
+     849
+    ],
+    "bbox_first": [
+     151,
+     318,
+     1350,
+     793
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABad_Wolf-casting_between_attack.gif"
+   },
+   {
+    "n": 9,
+    "title": "Bad Wolf-casting delay to default.gif",
+    "w": 1213,
+    "h": 575,
+    "frames": 15,
+    "ms": 450,
+    "bytes": 2891493,
+    "bbox_all": [
+     39,
+     7,
+     1210,
+     561
+    ],
+    "bbox_first": [
+     180,
+     76,
+     1168,
+     522
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABad_Wolf-casting_delay_to_default.gif"
+   },
+   {
+    "n": 10,
+    "title": "Bad Wolf-casting.gif",
+    "w": 1264,
+    "h": 572,
+    "frames": 60,
+    "ms": 1800,
+    "bytes": 6385658,
+    "bbox_all": [
+     15,
+     3,
+     1264,
+     561
+    ],
+    "bbox_first": [
+     63,
+     50,
+     1264,
+     524
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABad_Wolf-casting.gif"
+   },
+   {
+    "n": 11,
+    "title": "Bad Wolf-castingattack between delay.gif",
+    "w": 1419,
+    "h": 939,
+    "frames": 10,
+    "ms": 300,
+    "bytes": 2068362,
+    "bbox_all": [
+     11,
+     1,
+     1416,
+     929
+    ],
+    "bbox_first": [
+     25,
+     1,
+     1416,
+     795
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABad_Wolf-castingattack_between_delay.gif"
+   },
+   {
+    "n": 12,
+    "title": "Big and Might be Bad Wolf Breaching.png",
+    "w": 995,
+    "h": 589,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 806769,
+    "bbox_all": [
+     0,
+     0,
+     995,
+     589
+    ],
+    "bbox_first": [
+     0,
+     0,
+     995,
+     589
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_and_Might_be_Bad_Wolf_Breaching.png"
+   },
+   {
+    "n": 13,
+    "title": "Big and Might be Bad Wolf Escaping.gif",
+    "w": 426,
+    "h": 240,
+    "frames": 52,
+    "ms": 3470,
+    "bytes": 2403738,
+    "bbox_all": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "bbox_first": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_and_Might_be_Bad_Wolf_Escaping.gif"
+   },
+   {
+    "n": 14,
+    "title": "Big and Might be Bad Wolf Eyes 1.png",
+    "w": 554,
+    "h": 324,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 252459,
+    "bbox_all": [
+     0,
+     0,
+     554,
+     324
+    ],
+    "bbox_first": [
+     0,
+     0,
+     554,
+     324
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_and_Might_be_Bad_Wolf_Eyes_1.png"
+   },
+   {
+    "n": 15,
+    "title": "Big and Might be Bad Wolf Eyes 2.png",
+    "w": 553,
+    "h": 325,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 244580,
+    "bbox_all": [
+     0,
+     0,
+     553,
+     325
+    ],
+    "bbox_first": [
+     0,
+     0,
+     553,
+     325
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_and_Might_be_Bad_Wolf_Eyes_2.png"
+   },
+   {
+    "n": 16,
+    "title": "Big and Might be Bad Wolf Room Attack.png",
+    "w": 1074,
+    "h": 313,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 338213,
+    "bbox_all": [
+     0,
+     0,
+     1074,
+     313
+    ],
+    "bbox_first": [
+     0,
+     0,
+     1074,
+     313
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_and_Might_be_Bad_Wolf_Room_Attack.png"
+   },
+   {
+    "n": 17,
+    "title": "Big and Will be Bad Wolf Breaching Idle Sprite Animation.gif",
+    "w": 1213,
+    "h": 531,
+    "frames": 60,
+    "ms": 1800,
+    "bytes": 6351588,
+    "bbox_all": [
+     15,
+     5,
+     1212,
+     521
+    ],
+    "bbox_first": [
+     15,
+     14,
+     1212,
+     487
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_and_Will_be_Bad_Wolf_Breaching_Idle_Sprite_Animation.gif"
+   },
+   {
+    "n": 18,
+    "title": "Big and Will be Bad Wolf Breaching Idle Sprite.png",
+    "w": 1535,
+    "h": 677,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 1024842,
+    "bbox_all": [
+     124,
+     8,
+     1523,
+     668
+    ],
+    "bbox_first": [
+     124,
+     8,
+     1523,
+     668
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_and_Will_be_Bad_Wolf_Breaching_Idle_Sprite.png"
+   },
+   {
+    "n": 19,
+    "title": "Big and Will be Bad Wolf Idle Sprite.png",
+    "w": 475,
+    "h": 635,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 88892,
+    "bbox_all": [
+     9,
+     11,
+     463,
+     622
+    ],
+    "bbox_first": [
+     9,
+     11,
+     463,
+     622
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_and_Will_be_Bad_Wolf_Idle_Sprite.png"
+   },
+   {
+    "n": 20,
+    "title": "Breaching Wolf.png",
+    "w": 1535,
+    "h": 677,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 1024842,
+    "bbox_all": [
+     124,
+     8,
+     1523,
+     668
+    ],
+    "bbox_first": [
+     124,
+     8,
+     1523,
+     668
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABreaching_Wolf.png"
+   },
+   {
+    "n": 21,
+    "title": "WolfHowling.png",
+    "w": 306,
+    "h": 314,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 153227,
+    "bbox_all": [
+     0,
+     0,
+     306,
+     314
+    ],
+    "bbox_first": [
+     0,
+     0,
+     306,
+     314
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AWolfHowling.png"
+   },
+   {
+    "n": 22,
+    "title": "WolfMunching.gif",
+    "w": 426,
+    "h": 240,
+    "frames": 73,
+    "ms": 4870,
+    "bytes": 4959447,
+    "bbox_all": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "bbox_first": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AWolfMunching.gif"
+   },
+   {
+    "n": 23,
+    "title": "WolfSpittingOut.gif",
+    "w": 426,
+    "h": 240,
+    "frames": 91,
+    "ms": 6070,
+    "bytes": 5447539,
+    "bbox_all": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "bbox_first": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AWolfSpittingOut.gif"
+   }
+  ],
+  "last-slide": [
+   {
+    "n": 1,
+    "title": "The Queen of Hatred Arcana Beats Animation.gif",
+    "w": 506,
+    "h": 525,
+    "frames": 350,
+    "ms": 7000,
+    "bytes": 14066911,
+    "bbox_all": [
+     0,
+     0,
+     504,
+     525
+    ],
+    "bbox_first": [
+     6,
+     176,
+     229,
+     412
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Arcana_Beats_Animation.gif"
+   },
+   {
+    "n": 2,
+    "title": "The Queen of Hatred Arcana Slave Animation.gif",
+    "w": 762,
+    "h": 826,
+    "frames": 360,
+    "ms": 14400,
+    "bytes": 15207564,
+    "bbox_all": [
+     7,
+     0,
+     762,
+     826
+    ],
+    "bbox_first": [
+     242,
+     490,
+     357,
+     632
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Arcana_Slave_Animation.gif"
+   },
+   {
+    "n": 3,
+    "title": "The Queen of Hatred Attack 1 Animation.gif",
+    "w": 892,
+    "h": 884,
+    "frames": 65,
+    "ms": 1320,
+    "bytes": 4565306,
+    "bbox_all": [
+     197,
+     36,
+     886,
+     828
+    ],
+    "bbox_first": [
+     261,
+     178,
+     716,
+     656
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Attack_1_Animation.gif"
+   },
+   {
+    "n": 4,
+    "title": "The Queen of Hatred Attack 2 Animation.gif",
+    "w": 899,
+    "h": 870,
+    "frames": 65,
+    "ms": 1320,
+    "bytes": 4536827,
+    "bbox_all": [
+     108,
+     36,
+     886,
+     814
+    ],
+    "bbox_first": [
+     261,
+     163,
+     696,
+     642
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Attack_2_Animation.gif"
+   },
+   {
+    "n": 5,
+    "title": "The Queen of Hatred Breaching Attack Animation.gif",
+    "w": 461,
+    "h": 354,
+    "frames": 670,
+    "ms": 13460,
+    "bytes": 15158294,
+    "bbox_all": [
+     1,
+     4,
+     461,
+     354
+    ],
+    "bbox_first": [
+     136,
+     138,
+     330,
+     283
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Breaching_Attack_Animation.gif"
+   },
+   {
+    "n": 6,
+    "title": "The Queen of Hatred Breaching Defeat Animation.gif",
+    "w": 515,
+    "h": 599,
+    "frames": 887,
+    "ms": 18380,
+    "bytes": 14111666,
+    "bbox_all": [
+     0,
+     0,
+     514,
+     599
+    ],
+    "bbox_first": [
+     220,
+     419,
+     357,
+     522
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Breaching_Defeat_Animation.gif"
+   },
+   {
+    "n": 7,
+    "title": "The Queen of Hatred Breaching Idle Animation.gif",
+    "w": 807,
+    "h": 505,
+    "frames": 101,
+    "ms": 2020,
+    "bytes": 11612408,
+    "bbox_all": [
+     4,
+     4,
+     806,
+     502
+    ],
+    "bbox_first": [
+     39,
+     88,
+     593,
+     502
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Breaching_Idle_Animation.gif"
+   },
+   {
+    "n": 8,
+    "title": "The Queen of Hatred Breaching Idle Sprite.png",
+    "w": 739,
+    "h": 500,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 434856,
+    "bbox_all": [
+     6,
+     2,
+     737,
+     496
+    ],
+    "bbox_first": [
+     6,
+     2,
+     737,
+     496
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Breaching_Idle_Sprite.png"
+   },
+   {
+    "n": 9,
+    "title": "The Queen of Hatred Breaching Moving Animation.gif",
+    "w": 759,
+    "h": 566,
+    "frames": 67,
+    "ms": 1340,
+    "bytes": 7349579,
+    "bbox_all": [
+     3,
+     3,
+     752,
+     556
+    ],
+    "bbox_first": [
+     131,
+     67,
+     707,
+     487
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Breaching_Moving_Animation.gif"
+   },
+   {
+    "n": 10,
+    "title": "The Queen of Hatred Defeat Animation.gif",
+    "w": 3677,
+    "h": 1889,
+    "frames": 147,
+    "ms": 7350,
+    "bytes": 9313344,
+    "bbox_all": [
+     0,
+     0,
+     3677,
+     1889
+    ],
+    "bbox_first": [
+     1757,
+     1413,
+     2037,
+     1669
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Defeat_Animation.gif"
+   },
+   {
+    "n": 11,
+    "title": "The Queen of Hatred Defeat Sprite.png",
+    "w": 331,
+    "h": 139,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 59054,
+    "bbox_all": [
+     2,
+     1,
+     331,
+     139
+    ],
+    "bbox_first": [
+     2,
+     1,
+     331,
+     139
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Defeat_Sprite.png"
+   },
+   {
+    "n": 12,
+    "title": "The Queen of Hatred Hysteria Animation.gif",
+    "w": 646,
+    "h": 548,
+    "frames": 301,
+    "ms": 6020,
+    "bytes": 13330033,
+    "bbox_all": [
+     3,
+     20,
+     642,
+     546
+    ],
+    "bbox_first": [
+     31,
+     104,
+     469,
+     491
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Hysteria_Animation.gif"
+   },
+   {
+    "n": 13,
+    "title": "The Queen of Hatred Hysteric Idle Animation.gif",
+    "w": 677,
+    "h": 566,
+    "frames": 101,
+    "ms": 2020,
+    "bytes": 5854433,
+    "bbox_all": [
+     16,
+     9,
+     628,
+     483
+    ],
+    "bbox_first": [
+     48,
+     57,
+     558,
+     467
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Hysteric_Idle_Animation.gif"
+   },
+   {
+    "n": 14,
+    "title": "The Queen of Hatred Idle Animation 2.gif",
+    "w": 850,
+    "h": 741,
+    "frames": 154,
+    "ms": 7700,
+    "bytes": 12790085,
+    "bbox_all": [
+     21,
+     19,
+     768,
+     726
+    ],
+    "bbox_first": [
+     69,
+     145,
+     565,
+     655
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Idle_Animation_2.gif"
+   },
+   {
+    "n": 15,
+    "title": "The Queen of Hatred Idle Animation.gif",
+    "w": 740,
+    "h": 536,
+    "frames": 101,
+    "ms": 2020,
+    "bytes": 7837623,
+    "bbox_all": [
+     31,
+     3,
+     714,
+     534
+    ],
+    "bbox_first": [
+     87,
+     22,
+     583,
+     532
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Idle_Animation.gif"
+   },
+   {
+    "n": 16,
+    "title": "The Queen of Hatred Idle Sprite.png",
+    "w": 282,
+    "h": 500,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 145807,
+    "bbox_all": [
+     5,
+     16,
+     280,
+     496
+    ],
+    "bbox_first": [
+     5,
+     16,
+     280,
+     496
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Idle_Sprite.png"
+   },
+   {
+    "n": 17,
+    "title": "The Queen of Hatred Kiss Animation.gif",
+    "w": 530,
+    "h": 437,
+    "frames": 350,
+    "ms": 7000,
+    "bytes": 14153369,
+    "bbox_all": [
+     17,
+     15,
+     521,
+     435
+    ],
+    "bbox_first": [
+     48,
+     99,
+     371,
+     431
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Kiss_Animation.gif"
+   },
+   {
+    "n": 18,
+    "title": "The Queen of Hatred Moving Animation.gif",
+    "w": 1148,
+    "h": 715,
+    "frames": 67,
+    "ms": 1340,
+    "bytes": 6779465,
+    "bbox_all": [
+     87,
+     14,
+     912,
+     662
+    ],
+    "bbox_first": [
+     254,
+     14,
+     892,
+     658
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Moving_Animation.gif"
+   },
+   {
+    "n": 19,
+    "title": "The Queen of Hatred Tired Animation.gif",
+    "w": 850,
+    "h": 723,
+    "frames": 176,
+    "ms": 7040,
+    "bytes": 12875783,
+    "bbox_all": [
+     40,
+     11,
+     848,
+     703
+    ],
+    "bbox_first": [
+     287,
+     65,
+     813,
+     652
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Tired_Animation.gif"
+   },
+   {
+    "n": 20,
+    "title": "The Queen of Hatred Transformation Animation.gif",
+    "w": 2432,
+    "h": 2432,
+    "frames": 154,
+    "ms": 7700,
+    "bytes": 14871195,
+    "bbox_all": [
+     147,
+     352,
+     2072,
+     2073
+    ],
+    "bbox_first": [
+     1089,
+     1154,
+     1420,
+     1420
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Transformation_Animation.gif"
+   },
+   {
+    "n": 21,
+    "title": "TheQueenOfHatredBreachingAlternativeForm.png",
+    "w": 538,
+    "h": 527,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 393998,
+    "bbox_all": [
+     0,
+     0,
+     538,
+     527
+    ],
+    "bbox_first": [
+     0,
+     0,
+     538,
+     527
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredBreachingAlternativeForm.png"
+   },
+   {
+    "n": 22,
+    "title": "TheQueenOfHatredBreachingLaser1.png",
+    "w": 1284,
+    "h": 465,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 674374,
+    "bbox_all": [
+     0,
+     0,
+     1284,
+     465
+    ],
+    "bbox_first": [
+     0,
+     0,
+     1284,
+     465
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredBreachingLaser1.png"
+   },
+   {
+    "n": 23,
+    "title": "TheQueenOfHatredBreachingLaser2.png",
+    "w": 1234,
+    "h": 450,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 638399,
+    "bbox_all": [
+     0,
+     0,
+     1234,
+     450
+    ],
+    "bbox_first": [
+     0,
+     0,
+     1234,
+     450
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredBreachingLaser2.png"
+   },
+   {
+    "n": 24,
+    "title": "TheQueenOfHatredBreachingLaser3.png",
+    "w": 1363,
+    "h": 501,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 808984,
+    "bbox_all": [
+     0,
+     0,
+     1363,
+     501
+    ],
+    "bbox_first": [
+     0,
+     0,
+     1363,
+     501
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredBreachingLaser3.png"
+   },
+   {
+    "n": 25,
+    "title": "TheQueenOfHatredBreachingLaserPreparation.png",
+    "w": 857,
+    "h": 526,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 525528,
+    "bbox_all": [
+     0,
+     0,
+     857,
+     526
+    ],
+    "bbox_first": [
+     0,
+     0,
+     857,
+     526
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredBreachingLaserPreparation.png"
+   },
+   {
+    "n": 26,
+    "title": "TheQueenOfHatredBreachingLaserShot.png",
+    "w": 1247,
+    "h": 615,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 920642,
+    "bbox_all": [
+     0,
+     0,
+     1247,
+     615
+    ],
+    "bbox_first": [
+     0,
+     0,
+     1247,
+     615
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredBreachingLaserShot.png"
+   },
+   {
+    "n": 27,
+    "title": "TheQueenOfHatredBreachingTeleportLanding.png",
+    "w": 594,
+    "h": 549,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 488158,
+    "bbox_all": [
+     0,
+     0,
+     594,
+     549
+    ],
+    "bbox_first": [
+     0,
+     0,
+     594,
+     549
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredBreachingTeleportLanding.png"
+   },
+   {
+    "n": 28,
+    "title": "TheQueenOfHatredBreachingTired.png",
+    "w": 567,
+    "h": 337,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 263736,
+    "bbox_all": [
+     0,
+     0,
+     567,
+     337
+    ],
+    "bbox_first": [
+     0,
+     0,
+     567,
+     337
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredBreachingTired.png"
+   },
+   {
+    "n": 29,
+    "title": "TheQueenOfHatredDefeated1.png",
+    "w": 595,
+    "h": 451,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 359699,
+    "bbox_all": [
+     0,
+     0,
+     595,
+     451
+    ],
+    "bbox_first": [
+     0,
+     0,
+     595,
+     451
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredDefeated1.png"
+   },
+   {
+    "n": 30,
+    "title": "TheQueenOfHatredDefeated2.png",
+    "w": 904,
+    "h": 615,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 557540,
+    "bbox_all": [
+     0,
+     0,
+     904,
+     615
+    ],
+    "bbox_first": [
+     0,
+     0,
+     904,
+     615
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredDefeated2.png"
+   },
+   {
+    "n": 31,
+    "title": "TheQueenOfHatredDefeated3.png",
+    "w": 1064,
+    "h": 467,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 694122,
+    "bbox_all": [
+     0,
+     0,
+     1064,
+     467
+    ],
+    "bbox_first": [
+     0,
+     0,
+     1064,
+     467
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredDefeated3.png"
+   },
+   {
+    "n": 32,
+    "title": "TheQueenOfHatredDefeated4.png",
+    "w": 327,
+    "h": 510,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 278667,
+    "bbox_all": [
+     0,
+     0,
+     327,
+     510
+    ],
+    "bbox_first": [
+     0,
+     0,
+     327,
+     510
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredDefeated4.png"
+   },
+   {
+    "n": 33,
+    "title": "TheQueenOfHatredDefeated5.png",
+    "w": 327,
+    "h": 213,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 107233,
+    "bbox_all": [
+     0,
+     0,
+     327,
+     213
+    ],
+    "bbox_first": [
+     0,
+     0,
+     327,
+     213
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredDefeated5.png"
+   },
+   {
+    "n": 34,
+    "title": "TheQueenOfHatredIdle1.png",
+    "w": 216,
+    "h": 201,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 93013,
+    "bbox_all": [
+     0,
+     0,
+     216,
+     201
+    ],
+    "bbox_first": [
+     0,
+     0,
+     216,
+     201
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredIdle1.png"
+   },
+   {
+    "n": 35,
+    "title": "TheQueenOfHatredPassiveBreachingLaser1.png",
+    "w": 1281,
+    "h": 299,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 311137,
+    "bbox_all": [
+     0,
+     0,
+     1281,
+     299
+    ],
+    "bbox_first": [
+     0,
+     0,
+     1281,
+     299
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredPassiveBreachingLaser1.png"
+   },
+   {
+    "n": 36,
+    "title": "TheQueenOfHatredPassiveBreachingLaser3.png",
+    "w": 1337,
+    "h": 275,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 267903,
+    "bbox_all": [
+     0,
+     0,
+     1337,
+     275
+    ],
+    "bbox_first": [
+     0,
+     0,
+     1337,
+     275
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredPassiveBreachingLaser3.png"
+   },
+   {
+    "n": 37,
+    "title": "TheQueenOfHatredPassiveBreachingLaserPreparation2.png",
+    "w": 344,
+    "h": 284,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 95967,
+    "bbox_all": [
+     0,
+     0,
+     344,
+     284
+    ],
+    "bbox_first": [
+     0,
+     0,
+     344,
+     284
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredPassiveBreachingLaserPreparation2.png"
+   },
+   {
+    "n": 38,
+    "title": "TheQueenOfHatredPassiveBreachingLaserPreparation3.png",
+    "w": 425,
+    "h": 285,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 132006,
+    "bbox_all": [
+     0,
+     0,
+     425,
+     285
+    ],
+    "bbox_first": [
+     0,
+     0,
+     425,
+     285
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredPassiveBreachingLaserPreparation3.png"
+   },
+   {
+    "n": 39,
+    "title": "TheQueenOfHatredPassiveBreachingStarAttack.png",
+    "w": 405,
+    "h": 281,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 98513,
+    "bbox_all": [
+     0,
+     0,
+     405,
+     281
+    ],
+    "bbox_first": [
+     0,
+     0,
+     405,
+     281
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredPassiveBreachingStarAttack.png"
+   },
+   {
+    "n": 40,
+    "title": "TheQueenOfHatredPassiveBreachingTired.png",
+    "w": 244,
+    "h": 238,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 38680,
+    "bbox_all": [
+     0,
+     0,
+     244,
+     238
+    ],
+    "bbox_first": [
+     0,
+     0,
+     244,
+     238
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredPassiveBreachingTired.png"
+   },
+   {
+    "n": 41,
+    "title": "TheQueenOfHatredTransformation1.png",
+    "w": 178,
+    "h": 219,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 66474,
+    "bbox_all": [
+     0,
+     0,
+     178,
+     219
+    ],
+    "bbox_first": [
+     0,
+     0,
+     178,
+     219
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredTransformation1.png"
+   },
+   {
+    "n": 42,
+    "title": "TheQueenOfHatredTransformation2.png",
+    "w": 304,
+    "h": 349,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 151823,
+    "bbox_all": [
+     0,
+     0,
+     304,
+     349
+    ],
+    "bbox_first": [
+     0,
+     0,
+     304,
+     349
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredTransformation2.png"
+   },
+   {
+    "n": 43,
+    "title": "TheQueenOfHatredTransformation3.png",
+    "w": 332,
+    "h": 249,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 119494,
+    "bbox_all": [
+     0,
+     0,
+     332,
+     249
+    ],
+    "bbox_first": [
+     0,
+     0,
+     332,
+     249
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredTransformation3.png"
+   },
+   {
+    "n": 44,
+    "title": "TheQueenOfHatredTransformation4.png",
+    "w": 420,
+    "h": 295,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 73776,
+    "bbox_all": [
+     0,
+     0,
+     420,
+     295
+    ],
+    "bbox_first": [
+     0,
+     0,
+     420,
+     295
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheQueenOfHatredTransformation4.png"
+   }
+  ],
+  "lullaby-box": [
+   {
+    "n": 1,
+    "title": "Big Bird Attack Animation.gif",
+    "w": 899,
+    "h": 866,
+    "frames": 140,
+    "ms": 4200,
+    "bytes": 6787306,
+    "bbox_all": [
+     7,
+     48,
+     802,
+     713
+    ],
+    "bbox_first": [
+     7,
+     66,
+     628,
+     537
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_Bird_Attack_Animation.gif"
+   },
+   {
+    "n": 2,
+    "title": "Big Bird Breaching Idle Animation.gif",
+    "w": 645,
+    "h": 589,
+    "frames": 30,
+    "ms": 900,
+    "bytes": 1145581,
+    "bbox_all": [
+     7,
+     11,
+     584,
+     529
+    ],
+    "bbox_first": [
+     21,
+     13,
+     568,
+     493
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_Bird_Breaching_Idle_Animation.gif"
+   },
+   {
+    "n": 3,
+    "title": "Big Bird Defeat Animation.gif",
+    "w": 683,
+    "h": 663,
+    "frames": 60,
+    "ms": 1800,
+    "bytes": 2177734,
+    "bbox_all": [
+     8,
+     34,
+     616,
+     585
+    ],
+    "bbox_first": [
+     47,
+     43,
+     596,
+     521
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_Bird_Defeat_Animation.gif"
+   },
+   {
+    "n": 4,
+    "title": "Big Bird Enchant Animation.gif",
+    "w": 1046,
+    "h": 884,
+    "frames": 30,
+    "ms": 900,
+    "bytes": 2363528,
+    "bbox_all": [
+     5,
+     125,
+     880,
+     697
+    ],
+    "bbox_first": [
+     27,
+     127,
+     856,
+     649
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_Bird_Enchant_Animation.gif"
+   },
+   {
+    "n": 5,
+    "title": "Big Bird Escape Effect.png",
+    "w": 555,
+    "h": 357,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 78981,
+    "bbox_all": [
+     0,
+     0,
+     555,
+     357
+    ],
+    "bbox_first": [
+     0,
+     0,
+     555,
+     357
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_Bird_Escape_Effect.png"
+   },
+   {
+    "n": 6,
+    "title": "Big Bird Escape Room Effect.png",
+    "w": 536,
+    "h": 310,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 387234,
+    "bbox_all": [
+     0,
+     0,
+     536,
+     310
+    ],
+    "bbox_first": [
+     0,
+     0,
+     536,
+     310
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_Bird_Escape_Room_Effect.png"
+   },
+   {
+    "n": 7,
+    "title": "Big Bird Idle Animation.gif",
+    "w": 625,
+    "h": 530,
+    "frames": 60,
+    "ms": 3000,
+    "bytes": 2122501,
+    "bbox_all": [
+     5,
+     10,
+     584,
+     493
+    ],
+    "bbox_first": [
+     30,
+     13,
+     576,
+     493
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_Bird_Idle_Animation.gif"
+   },
+   {
+    "n": 8,
+    "title": "Big Bird Idle Sprite.png",
+    "w": 625,
+    "h": 530,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 141342,
+    "bbox_all": [
+     30,
+     13,
+     571,
+     485
+    ],
+    "bbox_first": [
+     30,
+     13,
+     571,
+     485
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_Bird_Idle_Sprite.png"
+   },
+   {
+    "n": 9,
+    "title": "Big Bird Kill Animation.gif",
+    "w": 923,
+    "h": 551,
+    "frames": 499,
+    "ms": 10040,
+    "bytes": 9484498,
+    "bbox_all": [
+     0,
+     7,
+     923,
+     551
+    ],
+    "bbox_first": [
+     58,
+     26,
+     525,
+     436
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_Bird_Kill_Animation.gif"
+   },
+   {
+    "n": 10,
+    "title": "Big Bird Moving Animation.gif",
+    "w": 694,
+    "h": 587,
+    "frames": 60,
+    "ms": 1800,
+    "bytes": 2130834,
+    "bbox_all": [
+     9,
+     14,
+     624,
+     529
+    ],
+    "bbox_first": [
+     18,
+     50,
+     552,
+     502
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_Bird_Moving_Animation.gif"
+   },
+   {
+    "n": 11,
+    "title": "BigBirdBreaching.png",
+    "w": 516,
+    "h": 529,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 240388,
+    "bbox_all": [
+     0,
+     0,
+     516,
+     529
+    ],
+    "bbox_first": [
+     0,
+     0,
+     516,
+     529
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABigBirdBreaching.png"
+   },
+   {
+    "n": 12,
+    "title": "BigBirdDeadEmployee.png",
+    "w": 182,
+    "h": 179,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 37987,
+    "bbox_all": [
+     0,
+     0,
+     182,
+     179
+    ],
+    "bbox_first": [
+     0,
+     0,
+     182,
+     179
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABigBirdDeadEmployee.png"
+   },
+   {
+    "n": 13,
+    "title": "BigBirdDefeated.png",
+    "w": 305,
+    "h": 240,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 43760,
+    "bbox_all": [
+     0,
+     0,
+     305,
+     240
+    ],
+    "bbox_first": [
+     0,
+     0,
+     305,
+     240
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABigBirdDefeated.png"
+   },
+   {
+    "n": 14,
+    "title": "Enchanted Employee Moving Animation.gif",
+    "w": 371,
+    "h": 562,
+    "frames": 30,
+    "ms": 900,
+    "bytes": 1402099,
+    "bbox_all": [
+     18,
+     43,
+     348,
+     530
+    ],
+    "bbox_first": [
+     23,
+     58,
+     319,
+     530
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AEnchanted_Employee_Moving_Animation.gif"
+   },
+   {
+    "n": 15,
+    "title": "The Black Forest Big Bird Defeated.png",
+    "w": 1366,
+    "h": 768,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 936217,
+    "bbox_all": [
+     0,
+     0,
+     1366,
+     768
+    ],
+    "bbox_first": [
+     0,
+     0,
+     1366,
+     768
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Black_Forest_Big_Bird_Defeated.png"
+   }
+  ],
+  "running-fare": [
+   {
+    "n": 1,
+    "title": "Hanginthere compressed.gif",
+    "w": 779,
+    "h": 989,
+    "frames": 175,
+    "ms": 5250,
+    "bytes": 6642196,
+    "bbox_all": [
+     70,
+     6,
+     770,
+     965
+    ],
+    "bbox_first": [
+     117,
+     484,
+     617,
+     949
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AHanginthere_compressed.gif"
+   },
+   {
+    "n": 2,
+    "title": "Judgement Bird Attack Animation.gif",
+    "w": 1070,
+    "h": 971,
+    "frames": 155,
+    "ms": 4950,
+    "bytes": 8346987,
+    "bbox_all": [
+     1,
+     1,
+     1069,
+     970
+    ],
+    "bbox_first": [
+     230,
+     25,
+     720,
+     970
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AJudgement_Bird_Attack_Animation.gif"
+   },
+   {
+    "n": 3,
+    "title": "Judgement Bird Breaching.png",
+    "w": 451,
+    "h": 495,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 267112,
+    "bbox_all": [
+     0,
+     0,
+     451,
+     495
+    ],
+    "bbox_first": [
+     0,
+     0,
+     451,
+     495
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AJudgement_Bird_Breaching.png"
+   },
+   {
+    "n": 4,
+    "title": "Judgement Bird Idle Animation.gif",
+    "w": 648,
+    "h": 1182,
+    "frames": 72,
+    "ms": 2160,
+    "bytes": 9027195,
+    "bbox_all": [
+     1,
+     0,
+     648,
+     1181
+    ],
+    "bbox_first": [
+     1,
+     0,
+     612,
+     1181
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AJudgement_Bird_Idle_Animation.gif"
+   },
+   {
+    "n": 5,
+    "title": "Judgement Bird Idle Sprite.png",
+    "w": 532,
+    "h": 1284,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 289683,
+    "bbox_all": [
+     18,
+     9,
+     521,
+     1276
+    ],
+    "bbox_first": [
+     18,
+     9,
+     521,
+     1276
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AJudgement_Bird_Idle_Sprite.png"
+   },
+   {
+    "n": 6,
+    "title": "Judgement Bird Kill Animation.gif",
+    "w": 824,
+    "h": 451,
+    "frames": 470,
+    "ms": 9440,
+    "bytes": 7489947,
+    "bbox_all": [
+     4,
+     1,
+     816,
+     451
+    ],
+    "bbox_first": [
+     101,
+     49,
+     657,
+     450
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AJudgement_Bird_Kill_Animation.gif"
+   },
+   {
+    "n": 7,
+    "title": "Judgement Bird Moving Animation.gif",
+    "w": 697,
+    "h": 1207,
+    "frames": 75,
+    "ms": 2250,
+    "bytes": 9484308,
+    "bbox_all": [
+     4,
+     1,
+     696,
+     1206
+    ],
+    "bbox_first": [
+     72,
+     115,
+     696,
+     1161
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AJudgement_Bird_Moving_Animation.gif"
+   },
+   {
+    "n": 8,
+    "title": "LongBirdAgentDead-Dead LongBird 02.gif",
+    "w": 778,
+    "h": 986,
+    "frames": 95,
+    "ms": 2850,
+    "bytes": 7191092,
+    "bbox_all": [
+     69,
+     5,
+     770,
+     962
+    ],
+    "bbox_first": [
+     135,
+     5,
+     770,
+     962
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ALongBirdAgentDead-Dead_LongBird_02.gif"
+   }
+  ],
+  "overpacked": [
+   {
+    "n": 1,
+    "title": "Breaching Mountain 2.png",
+    "w": 520,
+    "h": 310,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 186567,
+    "bbox_all": [
+     9,
+     14,
+     463,
+     308
+    ],
+    "bbox_first": [
+     9,
+     14,
+     463,
+     308
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABreaching_Mountain_2.png"
+   },
+   {
+    "n": 2,
+    "title": "Breaching Mountain 3.png",
+    "w": 666,
+    "h": 310,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 255283,
+    "bbox_all": [
+     9,
+     0,
+     658,
+     308
+    ],
+    "bbox_first": [
+     9,
+     0,
+     658,
+     308
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABreaching_Mountain_3.png"
+   },
+   {
+    "n": 3,
+    "title": "Breaching Mountain crop.png",
+    "w": 300,
+    "h": 300,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 102052,
+    "bbox_all": [
+     8,
+     9,
+     290,
+     300
+    ],
+    "bbox_first": [
+     8,
+     9,
+     290,
+     300
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABreaching_Mountain_crop.png"
+   },
+   {
+    "n": 4,
+    "title": "Mountain of Smiling Bodies Idle Sprite Animation.gif",
+    "w": 313,
+    "h": 289,
+    "frames": 65,
+    "ms": 1950,
+    "bytes": 1688201,
+    "bbox_all": [
+     9,
+     8,
+     282,
+     284
+    ],
+    "bbox_first": [
+     11,
+     19,
+     275,
+     284
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMountain_of_Smiling_Bodies_Idle_Sprite_Animation.gif"
+   },
+   {
+    "n": 5,
+    "title": "Mountain of Smiling Bodies Idle Sprite.png",
+    "w": 280,
+    "h": 280,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 102988,
+    "bbox_all": [
+     9,
+     26,
+     274,
+     277
+    ],
+    "bbox_first": [
+     9,
+     26,
+     274,
+     277
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMountain_of_Smiling_Bodies_Idle_Sprite.png"
+   },
+   {
+    "n": 6,
+    "title": "Mountain of Smiling Bodies Stage 1 Breaching Idle Sprite Animation.gif",
+    "w": 294,
+    "h": 313,
+    "frames": 60,
+    "ms": 1800,
+    "bytes": 1630638,
+    "bbox_all": [
+     9,
+     14,
+     292,
+     306
+    ],
+    "bbox_first": [
+     11,
+     14,
+     292,
+     303
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMountain_of_Smiling_Bodies_Stage_1_Breaching_Idle_Sprite_Animation.gif"
+   },
+   {
+    "n": 7,
+    "title": "Mountain of Smiling Bodies Stage 1 Breaching Idle Sprite.png",
+    "w": 294,
+    "h": 313,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 86590,
+    "bbox_all": [
+     11,
+     14,
+     292,
+     303
+    ],
+    "bbox_first": [
+     11,
+     14,
+     292,
+     303
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMountain_of_Smiling_Bodies_Stage_1_Breaching_Idle_Sprite.png"
+   },
+   {
+    "n": 8,
+    "title": "Mountain of Smiling Bodies Stage 2 Breaching Idle Sprite.png",
+    "w": 589,
+    "h": 344,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 160284,
+    "bbox_all": [
+     45,
+     19,
+     508,
+     303
+    ],
+    "bbox_first": [
+     45,
+     19,
+     508,
+     303
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMountain_of_Smiling_Bodies_Stage_2_Breaching_Idle_Sprite.png"
+   },
+   {
+    "n": 9,
+    "title": "Mountain of Smiling Bodies Stage 3 Breaching Idle Sprite.png",
+    "w": 733,
+    "h": 370,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 223270,
+    "bbox_all": [
+     44,
+     13,
+     698,
+     324
+    ],
+    "bbox_first": [
+     44,
+     13,
+     698,
+     324
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMountain_of_Smiling_Bodies_Stage_3_Breaching_Idle_Sprite.png"
+   },
+   {
+    "n": 10,
+    "title": "Mouth monster-Level0 Default.gif",
+    "w": 313,
+    "h": 289,
+    "frames": 65,
+    "ms": 1950,
+    "bytes": 1688201,
+    "bbox_all": [
+     9,
+     8,
+     282,
+     284
+    ],
+    "bbox_first": [
+     11,
+     19,
+     275,
+     284
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level0_Default.gif"
+   },
+   {
+    "n": 11,
+    "title": "Mouth monster-Level1 Attack.gif",
+    "w": 354,
+    "h": 368,
+    "frames": 30,
+    "ms": 900,
+    "bytes": 915240,
+    "bbox_all": [
+     27,
+     25,
+     347,
+     360
+    ],
+    "bbox_first": [
+     31,
+     44,
+     311,
+     333
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level1_Attack.gif"
+   },
+   {
+    "n": 12,
+    "title": "Mouth monster-Level1 Default.gif",
+    "w": 294,
+    "h": 313,
+    "frames": 60,
+    "ms": 1800,
+    "bytes": 1630638,
+    "bbox_all": [
+     9,
+     14,
+     292,
+     306
+    ],
+    "bbox_first": [
+     11,
+     14,
+     292,
+     303
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level1_Default.gif"
+   },
+   {
+    "n": 13,
+    "title": "Mouth monster-Level1 Walk.gif",
+    "w": 330,
+    "h": 337,
+    "frames": 30,
+    "ms": 900,
+    "bytes": 765331,
+    "bbox_all": [
+     11,
+     29,
+     327,
+     329
+    ],
+    "bbox_first": [
+     48,
+     35,
+     327,
+     309
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level1_Walk.gif"
+   },
+   {
+    "n": 14,
+    "title": "Mouth monster-Level2 Attack.gif",
+    "w": 503,
+    "h": 433,
+    "frames": 80,
+    "ms": 2400,
+    "bytes": 3900754,
+    "bbox_all": [
+     22,
+     29,
+     486,
+     424
+    ],
+    "bbox_first": [
+     23,
+     120,
+     484,
+     410
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level2_Attack.gif"
+   },
+   {
+    "n": 15,
+    "title": "Mouth monster-Level2 Walk 00.png",
+    "w": 589,
+    "h": 344,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 160284,
+    "bbox_all": [
+     45,
+     19,
+     508,
+     303
+    ],
+    "bbox_first": [
+     45,
+     19,
+     508,
+     303
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level2_Walk_00.png"
+   },
+   {
+    "n": 16,
+    "title": "Mouth monster-Level2 Walk.gif",
+    "w": 589,
+    "h": 344,
+    "frames": 30,
+    "ms": 900,
+    "bytes": 1432000,
+    "bbox_all": [
+     13,
+     17,
+     542,
+     336
+    ],
+    "bbox_first": [
+     45,
+     19,
+     508,
+     303
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level2_Walk.gif"
+   },
+   {
+    "n": 17,
+    "title": "Mouth monster-Level3 Attack 01.gif",
+    "w": 751,
+    "h": 549,
+    "frames": 35,
+    "ms": 1050,
+    "bytes": 2327534,
+    "bbox_all": [
+     23,
+     30,
+     745,
+     546
+    ],
+    "bbox_first": [
+     89,
+     183,
+     745,
+     489
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level3_Attack_01.gif"
+   },
+   {
+    "n": 18,
+    "title": "Mouth monster-Level3 Attack 02.gif",
+    "w": 779,
+    "h": 630,
+    "frames": 65,
+    "ms": 1950,
+    "bytes": 4634457,
+    "bbox_all": [
+     9,
+     16,
+     768,
+     622
+    ],
+    "bbox_first": [
+     111,
+     293,
+     768,
+     600
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level3_Attack_02.gif"
+   },
+   {
+    "n": 19,
+    "title": "Mouth monster-Level3 Attack 03.gif",
+    "w": 784,
+    "h": 681,
+    "frames": 40,
+    "ms": 1200,
+    "bytes": 2676250,
+    "bbox_all": [
+     19,
+     21,
+     774,
+     675
+    ],
+    "bbox_first": [
+     19,
+     254,
+     676,
+     561
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level3_Attack_03.gif"
+   },
+   {
+    "n": 20,
+    "title": "Mouth monster-Level3 Walk.gif",
+    "w": 733,
+    "h": 370,
+    "frames": 24,
+    "ms": 720,
+    "bytes": 1642970,
+    "bbox_all": [
+     12,
+     13,
+     714,
+     365
+    ],
+    "bbox_first": [
+     45,
+     13,
+     698,
+     324
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level3_Walk.gif"
+   },
+   {
+    "n": 21,
+    "title": "TheMountainofSmilingBodiesBreaching.png",
+    "w": 562,
+    "h": 512,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 478460,
+    "bbox_all": [
+     0,
+     0,
+     562,
+     512
+    ],
+    "bbox_first": [
+     0,
+     0,
+     562,
+     512
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ATheMountainofSmilingBodiesBreaching.png"
+   }
+  ],
+  "second-chair": [
+   {
+    "n": 1,
+    "title": "Nothing There Egg Form Crop.png",
+    "w": 461,
+    "h": 585,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 134665,
+    "bbox_all": [
+     8,
+     12,
+     450,
+     578
+    ],
+    "bbox_first": [
+     8,
+     12,
+     450,
+     578
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Egg_Form_Crop.png"
+   },
+   {
+    "n": 2,
+    "title": "Nothing There Employee Form.png",
+    "w": 523,
+    "h": 313,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 336515,
+    "bbox_all": [
+     0,
+     0,
+     523,
+     313
+    ],
+    "bbox_first": [
+     0,
+     0,
+     523,
+     313
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Employee_Form.png"
+   },
+   {
+    "n": 3,
+    "title": "Nothing There Escape 1.png",
+    "w": 467,
+    "h": 366,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 128520,
+    "bbox_all": [
+     0,
+     0,
+     467,
+     366
+    ],
+    "bbox_first": [
+     0,
+     0,
+     467,
+     366
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Escape_1.png"
+   },
+   {
+    "n": 4,
+    "title": "Nothing There Escape 2.png",
+    "w": 419,
+    "h": 377,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 97645,
+    "bbox_all": [
+     0,
+     0,
+     419,
+     377
+    ],
+    "bbox_first": [
+     0,
+     0,
+     419,
+     377
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Escape_2.png"
+   },
+   {
+    "n": 5,
+    "title": "Nothing There Idle Sprite.png",
+    "w": 195,
+    "h": 181,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 41137,
+    "bbox_all": [
+     1,
+     0,
+     194,
+     181
+    ],
+    "bbox_first": [
+     1,
+     0,
+     194,
+     181
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Idle_Sprite.png"
+   },
+   {
+    "n": 6,
+    "title": "Nothing There Stage 2 Breaching Idle Sprite.png",
+    "w": 461,
+    "h": 585,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 134665,
+    "bbox_all": [
+     8,
+     12,
+     450,
+     578
+    ],
+    "bbox_first": [
+     8,
+     12,
+     450,
+     578
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Stage_2_Breaching_Idle_Sprite.png"
+   },
+   {
+    "n": 7,
+    "title": "Nothing There Stage 3 Breaching Idle Sprite.png",
+    "w": 627,
+    "h": 1199,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 243483,
+    "bbox_all": [
+     19,
+     9,
+     589,
+     1179
+    ],
+    "bbox_first": [
+     19,
+     9,
+     589,
+     1179
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Stage_3_Breaching_Idle_Sprite.png"
+   },
+   {
+    "n": 8,
+    "title": "Nothing There form 2 crop.png",
+    "w": 627,
+    "h": 1199,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 243483,
+    "bbox_all": [
+     19,
+     9,
+     589,
+     1179
+    ],
+    "bbox_first": [
+     19,
+     9,
+     589,
+     1179
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_form_2_crop.png"
+   },
+   {
+    "n": 9,
+    "title": "Nothing there.gif",
+    "w": 154,
+    "h": 128,
+    "frames": 13,
+    "ms": 1300,
+    "bytes": 47467,
+    "bbox_all": [
+     0,
+     0,
+     154,
+     128
+    ],
+    "bbox_first": [
+     0,
+     0,
+     154,
+     128
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_there.gif"
+   },
+   {
+    "n": 10,
+    "title": "NothingThereBladeAttack.png",
+    "w": 485,
+    "h": 626,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 289551,
+    "bbox_all": [
+     0,
+     0,
+     485,
+     626
+    ],
+    "bbox_first": [
+     0,
+     0,
+     485,
+     626
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothingThereBladeAttack.png"
+   },
+   {
+    "n": 11,
+    "title": "NothingThereBreaching.png",
+    "w": 466,
+    "h": 407,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 203616,
+    "bbox_all": [
+     0,
+     0,
+     466,
+     407
+    ],
+    "bbox_first": [
+     0,
+     0,
+     466,
+     407
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothingThereBreaching.png"
+   },
+   {
+    "n": 12,
+    "title": "NothingThereBursting.gif",
+    "w": 426,
+    "h": 240,
+    "frames": 21,
+    "ms": 1390,
+    "bytes": 833028,
+    "bbox_all": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "bbox_first": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothingThereBursting.gif"
+   },
+   {
+    "n": 13,
+    "title": "NothingThereDisposalMode.gif",
+    "w": 426,
+    "h": 240,
+    "frames": 169,
+    "ms": 11270,
+    "bytes": 9146486,
+    "bbox_all": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "bbox_first": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothingThereDisposalMode.gif"
+   },
+   {
+    "n": 14,
+    "title": "NothingThereLineAttack.png",
+    "w": 516,
+    "h": 555,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 245438,
+    "bbox_all": [
+     0,
+     0,
+     516,
+     555
+    ],
+    "bbox_first": [
+     0,
+     0,
+     516,
+     555
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothingThereLineAttack.png"
+   },
+   {
+    "n": 15,
+    "title": "NothingThereSecondForm.png",
+    "w": 327,
+    "h": 415,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 124151,
+    "bbox_all": [
+     0,
+     0,
+     327,
+     415
+    ],
+    "bbox_first": [
+     0,
+     0,
+     327,
+     415
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothingThereSecondForm.png"
+   },
+   {
+    "n": 16,
+    "title": "NothingThereThirdForm.png",
+    "w": 403,
+    "h": 499,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 151695,
+    "bbox_all": [
+     0,
+     0,
+     403,
+     499
+    ],
+    "bbox_first": [
+     0,
+     0,
+     403,
+     499
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothingThereThirdForm.png"
+   },
+   {
+    "n": 17,
+    "title": "NothingThereTransforming.gif",
+    "w": 426,
+    "h": 240,
+    "frames": 73,
+    "ms": 4870,
+    "bytes": 4023146,
+    "bbox_all": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "bbox_first": [
+     0,
+     0,
+     426,
+     240
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothingThereTransforming.gif"
+   },
+   {
+    "n": 18,
+    "title": "Nullthingdeadfirstform.png",
+    "w": 347,
+    "h": 188,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 83461,
+    "bbox_all": [
+     0,
+     0,
+     347,
+     188
+    ],
+    "bbox_first": [
+     0,
+     0,
+     347,
+     188
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANullthingdeadfirstform.png"
+   },
+   {
+    "n": 19,
+    "title": "Special Execution Bullet.png",
+    "w": 64,
+    "h": 64,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 5637,
+    "bbox_all": [
+     0,
+     0,
+     64,
+     64
+    ],
+    "bbox_first": [
+     0,
+     0,
+     64,
+     64
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ASpecial_Execution_Bullet.png"
+   }
+  ],
+  "dead-air": [
+   {
+    "n": 1,
+    "title": "Blue Star Breaching Idle Sprite Animation.gif",
+    "w": 482,
+    "h": 545,
+    "frames": 140,
+    "ms": 4200,
+    "bytes": 7986015,
+    "bbox_all": [
+     27,
+     3,
+     462,
+     544
+    ],
+    "bbox_first": [
+     36,
+     27,
+     447,
+     521
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABlue_Star_Breaching_Idle_Sprite_Animation.gif"
+   },
+   {
+    "n": 2,
+    "title": "Blue Star Idle Sprite Animation.gif",
+    "w": 449,
+    "h": 522,
+    "frames": 140,
+    "ms": 4200,
+    "bytes": 7895359,
+    "bbox_all": [
+     20,
+     3,
+     445,
+     511
+    ],
+    "bbox_first": [
+     20,
+     32,
+     432,
+     511
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABlue_Star_Idle_Sprite_Animation.gif"
+   },
+   {
+    "n": 3,
+    "title": "Blue Star Idle Sprite.png",
+    "w": 1036,
+    "h": 1157,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 837101,
+    "bbox_all": [
+     49,
+     34,
+     995,
+     1134
+    ],
+    "bbox_first": [
+     49,
+     34,
+     995,
+     1134
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABlue_Star_Idle_Sprite.png"
+   },
+   {
+    "n": 4,
+    "title": "Blue Star skeleton-Casting.gif",
+    "w": 567,
+    "h": 561,
+    "frames": 60,
+    "ms": 1800,
+    "bytes": 5662475,
+    "bbox_all": [
+     39,
+     16,
+     559,
+     553
+    ],
+    "bbox_first": [
+     74,
+     47,
+     485,
+     541
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABlue_Star_skeleton-Casting.gif"
+   },
+   {
+    "n": 5,
+    "title": "Blue Star skeleton-Cating attack.gif",
+    "w": 1345,
+    "h": 1218,
+    "frames": 30,
+    "ms": 900,
+    "bytes": 8984436,
+    "bbox_all": [
+     2,
+     1,
+     1345,
+     1146
+    ],
+    "bbox_first": [
+     499,
+     420,
+     910,
+     914
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABlue_Star_skeleton-Cating_attack.gif"
+   },
+   {
+    "n": 6,
+    "title": "Blue Star skeleton-Dead 1.gif",
+    "w": 1663,
+    "h": 1000,
+    "frames": 75,
+    "ms": 2250,
+    "bytes": 7680515,
+    "bbox_all": [
+     0,
+     0,
+     1663,
+     1000
+    ],
+    "bbox_first": [
+     645,
+     363,
+     974,
+     759
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABlue_Star_skeleton-Dead_1.gif"
+   },
+   {
+    "n": 7,
+    "title": "Blue Star skeleton-Dead less .gif",
+    "w": 854,
+    "h": 1000,
+    "frames": 75,
+    "ms": 2250,
+    "bytes": 7584081,
+    "bbox_all": [
+     0,
+     0,
+     854,
+     1000
+    ],
+    "bbox_first": [
+     293,
+     363,
+     622,
+     759
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABlue_Star_skeleton-Dead_less_.gif"
+   },
+   {
+    "n": 8,
+    "title": "Blue Star skeleton-Default inside compressed.gif",
+    "w": 449,
+    "h": 522,
+    "frames": 140,
+    "ms": 4200,
+    "bytes": 7895359,
+    "bbox_all": [
+     20,
+     3,
+     445,
+     511
+    ],
+    "bbox_first": [
+     20,
+     32,
+     432,
+     511
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABlue_Star_skeleton-Default_inside_compressed.gif"
+   },
+   {
+    "n": 9,
+    "title": "Blue Star skeleton-Default out compress.gif",
+    "w": 482,
+    "h": 545,
+    "frames": 140,
+    "ms": 4200,
+    "bytes": 7986015,
+    "bbox_all": [
+     27,
+     3,
+     462,
+     544
+    ],
+    "bbox_first": [
+     36,
+     27,
+     447,
+     521
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABlue_Star_skeleton-Default_out_compress.gif"
+   },
+   {
+    "n": 10,
+    "title": "Blue Star skeleton-Escape inside.gif",
+    "w": 533,
+    "h": 567,
+    "frames": 42,
+    "ms": 1800,
+    "bytes": 1083074,
+    "bbox_all": [
+     9,
+     6,
+     527,
+     556
+    ],
+    "bbox_first": [
+     66,
+     77,
+     478,
+     556
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABlue_Star_skeleton-Escape_inside.gif"
+   },
+   {
+    "n": 11,
+    "title": "Blue Star skeleton-Escape out.gif",
+    "w": 854,
+    "h": 777,
+    "frames": 70,
+    "ms": 2100,
+    "bytes": 4770929,
+    "bbox_all": [
+     15,
+     0,
+     851,
+     777
+    ],
+    "bbox_first": null,
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABlue_Star_skeleton-Escape_out.gif"
+   },
+   {
+    "n": 12,
+    "title": "BlueStarBreaching.png",
+    "w": 614,
+    "h": 662,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 558015,
+    "bbox_all": [
+     0,
+     0,
+     614,
+     662
+    ],
+    "bbox_first": [
+     0,
+     0,
+     614,
+     662
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABlueStarBreaching.png"
+   },
+   {
+    "n": 13,
+    "title": "BlueStarDeath.gif",
+    "w": 326,
+    "h": 287,
+    "frames": 137,
+    "ms": 7130,
+    "bytes": 7090008,
+    "bbox_all": [
+     0,
+     0,
+     326,
+     287
+    ],
+    "bbox_first": [
+     0,
+     0,
+     326,
+     287
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABlueStarDeath.gif"
+   },
+   {
+    "n": 14,
+    "title": "BlueStarDefeated.png",
+    "w": 251,
+    "h": 244,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 72021,
+    "bbox_all": [
+     0,
+     0,
+     251,
+     244
+    ],
+    "bbox_first": [
+     0,
+     0,
+     251,
+     244
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABlueStarDefeated.png"
+   },
+   {
+    "n": 15,
+    "title": "BlueStarExplosion.png",
+    "w": 1366,
+    "h": 768,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 945318,
+    "bbox_all": [
+     0,
+     0,
+     1366,
+     768
+    ],
+    "bbox_first": [
+     0,
+     0,
+     1366,
+     768
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABlueStarExplosion.png"
+   },
+   {
+    "n": 16,
+    "title": "Bluestaragentdead-Azure dead.gif",
+    "w": 689,
+    "h": 710,
+    "frames": 82,
+    "ms": 2460,
+    "bytes": 2751426,
+    "bbox_all": [
+     71,
+     57,
+     606,
+     678
+    ],
+    "bbox_first": [
+     71,
+     97,
+     484,
+     532
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABluestaragentdead-Azure_dead.gif"
+   }
+  ],
+  "stray-mitten": [
+   {
+    "n": 1,
+    "title": "Clerk dead Scythe.gif",
+    "w": 600,
+    "h": 665,
+    "frames": 123,
+    "ms": 6150,
+    "bytes": 3178220,
+    "bbox_all": [
+     10,
+     22,
+     584,
+     665
+    ],
+    "bbox_first": [
+     75,
+     286,
+     511,
+     600
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AClerk_dead_Scythe.gif"
+   },
+   {
+    "n": 2,
+    "title": "Employee Information Team.png",
+    "w": 229,
+    "h": 251,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 87319,
+    "bbox_all": [
+     0,
+     0,
+     229,
+     251
+    ],
+    "bbox_first": [
+     0,
+     0,
+     229,
+     251
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AEmployee_Information_Team.png"
+   },
+   {
+    "n": 3,
+    "title": "Enchanted Employee Moving Animation.gif",
+    "w": 371,
+    "h": 562,
+    "frames": 30,
+    "ms": 900,
+    "bytes": 1402099,
+    "bbox_all": [
+     18,
+     43,
+     348,
+     530
+    ],
+    "bbox_first": [
+     23,
+     58,
+     319,
+     530
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3AEnchanted_Employee_Moving_Animation.gif"
+   },
+   {
+    "n": 4,
+    "title": "Level 5 employee using Backward Clock.PNG",
+    "w": 521,
+    "h": 278,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 360124,
+    "bbox_all": [
+     0,
+     0,
+     521,
+     278
+    ],
+    "bbox_first": [
+     0,
+     0,
+     521,
+     278
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ALevel_5_employee_using_Backward_Clock.PNG"
+   },
+   {
+    "n": 5,
+    "title": "Nothing There Employee Form.png",
+    "w": 523,
+    "h": 313,
+    "frames": 1,
+    "ms": 100,
+    "bytes": 336515,
+    "bbox_all": [
+     0,
+     0,
+     523,
+     313
+    ],
+    "bbox_first": [
+     0,
+     0,
+     523,
+     313
+    ],
+    "page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Employee_Form.png"
+   }
+  ]
+ },
+ "not_previewed": {
+  "clasp": [
+   "Attachment.png",
+   "BadResult.png",
+   "BlackDamageTypeIcon.png",
+   "Containment Unit.png",
+   "EBoxIcon.png",
+   "EGOGiftBeak.png",
+   "EGOSuitBeak.png",
+   "EGOWeaponBeak.png",
+   "GoodResult.png",
+   "HPIcon.png",
+   "Insight.png",
+   "Instinct.png",
+   "Little Red Punishing Bird Contract.png",
+   "MovementSpeedIcon.png",
+   "NormalResult.png",
+   "PaleDamageTypeIcon.png",
+   "Punishing Bird Close-Up.png",
+   "Punishing Bird Elevator.png",
+   "PunishingBirdCloseUp.png",
+   "PunishingBirdContainment.png",
+   "PunishingBirdDetailsUnlocked.png",
+   "PunishingBirdPortrait.png",
+   "PunishingBirdPreferencesChart.png",
+   "Punishingbird.png",
+   "QliphothCounterIcon.png",
+   "RedDamageTypeIcon.png",
+   "Repression.png",
+   "Risk Aleph.png",
+   "Risk He.png",
+   "Risk Teth.png",
+   "Risk Waw.png",
+   "Risk Zayin.png",
+   "SPHealing.png",
+   "SPIcon.png",
+   "WhiteDamageTypeIcon.png",
+   "WorkSpeedIcon.png",
+   "WorkSuccessIcon.png"
+  ],
+  "ten-past": [
+   "Attachment.png",
+   "BadResult.png",
+   "BlackDamageTypeIcon.png",
+   "Containment Unit.png",
+   "EBoxIcon.png",
+   "EGOGiftFourthMatchFlame.png",
+   "EGOSuitFourthMatchFlame.png",
+   "EGOWeaponFourthMatchFlame.png",
+   "GoodResult.png",
+   "HPIcon.png",
+   "Insight.png",
+   "Instinct.png",
+   "MovementSpeedIcon.png",
+   "NormalResult.png",
+   "PaleDamageTypeIcon.png",
+   "QliphothCounterIcon.png",
+   "QliphothMeltdownIcon.png",
+   "RedDamageTypeIcon.png",
+   "Repression.png",
+   "Risk Aleph.png",
+   "Risk He.png",
+   "Risk Teth.png",
+   "Risk Waw.png",
+   "Risk Zayin.png",
+   "Scorched Girl Explode Big.ogg",
+   "Scorched Girl Explosion Small.ogg",
+   "Scorched Girl Neutral Mood.png",
+   "Scorched Girl Step.ogg",
+   "Scorched Girl Unused Core.png",
+   "Scorched Girl Weep.ogg",
+   "ScorchedGirlCloseUp.png",
+   "ScorchedGirlContainment.png",
+   "ScorchedGirlDetailsUnlocked.png",
+   "ScorchedGirlMark.png",
+   "ScorchedGirlPortrait.png",
+   "ScorchedGirlProbabilitiesChart.png",
+   "ScorchedGirlsMark.png",
+   "WhiteDamageTypeIcon.png",
+   "WorkSpeedIcon.png",
+   "WorkSuccessIcon.png"
+  ],
+  "ferrule": [
+   "Attachment.png",
+   "BadResult.png",
+   "BlackDamageTypeIcon.png",
+   "Containment Unit.png",
+   "Der Freischütz in room -Pehpeh.png",
+   "DerFreischutzCursor.png",
+   "DerFreischutzPortalAssets.png",
+   "DerFreischützAiming.png",
+   "DerFreischützCloseUp.png",
+   "DerFreischützCommission.png",
+   "DerFreischützContainment.png",
+   "DerFreischützDetailsUnlocked.png",
+   "DerFreischützPortal.png",
+   "DerFreischützPortrait.png",
+   "DerFreischützPreparation.png",
+   "DerFreischützWorks.png",
+   "EBoxIcon.png",
+   "EGOGiftMagicBullet.png",
+   "EGOSuitMagicBullet.png",
+   "EGOWeaponMagicBullet.png",
+   "FortitudeIcon.png",
+   "GoodResult.png",
+   "HPIcon.png",
+   "Insight.png",
+   "Instinct.png",
+   "JusticeIcon.png",
+   "Lobotomy corporation der freischütz 7.png",
+   "MovementSpeedIcon.png",
+   "Nai-ga-artstation-fullbody-der-freischutz.jpg",
+   "NormalResult.png",
+   "PaleDamageTypeIcon.png",
+   "QliphothCounterIcon.png",
+   "RedDamageTypeIcon.png",
+   "Repression.png",
+   "RequestWork.png",
+   "Risk Aleph.png",
+   "Risk He.png",
+   "Risk Teth.png",
+   "Risk Waw.png",
+   "Risk Zayin.png",
+   "SPIcon.png",
+   "TemperanceIcon.png",
+   "WhiteDamageTypeIcon.png",
+   "WorkSpeedIcon.png",
+   "WorkSuccessIcon.png"
+  ],
+  "no-such-address": [
+   "Attachment.png",
+   "BadResult.png",
+   "BlackDamageTypeIcon.png",
+   "Containment Unit.png",
+   "EBoxIcon.png",
+   "EGOGiftSolemnVow.png",
+   "EGOSuitSolemnVow.png",
+   "EGOWeaponSolemnVow.png",
+   "FortitudeIcon.png",
+   "FuneraloftheDeadButterfliesConcept.jpg",
+   "FuneraloftheDeadButterfliesDetailsUnlocked.png",
+   "FuneraloftheDeadButterfliesPortrait.png",
+   "GoodResult.png",
+   "HPIcon.png",
+   "Insight.png",
+   "Instinct.png",
+   "JusticeIcon.png",
+   "MovementSpeedIcon.png",
+   "NormalResult.png",
+   "PaleDamageTypeIcon.png",
+   "QliphothCounterIcon.png",
+   "RedDamageTypeIcon.png",
+   "Repression.png",
+   "Risk Aleph.png",
+   "Risk He.png",
+   "Risk Teth.png",
+   "Risk Waw.png",
+   "Risk Zayin.png",
+   "SPIcon.png",
+   "WhiteDamageTypeIcon.png",
+   "WorkSpeedIcon.png",
+   "WorkSuccessIcon.png"
+  ],
+  "padlock-nine": [
+   "Attachment.png",
+   "BadResult.png",
+   "BlackDamageTypeIcon.png",
+   "Containment Little Red crop.png",
+   "Containment Unit.png",
+   "EBoxIcon.png",
+   "EGOGiftCrimsonScar.png",
+   "EGOGiftSheepskin.png",
+   "EGOSuitCrimsonScar.png",
+   "EGOWeaponCrimsonScar.png",
+   "FortitudeIcon.png",
+   "GoodResult.png",
+   "HPIcon.png",
+   "Insight.png",
+   "Instinct.png",
+   "JusticeIcon.png",
+   "Little Red Hunting Wolf.png",
+   "Little Red Preferences Chart.png",
+   "Little Red Punishing Bird Contract.png",
+   "Little Red Resting.png",
+   "Little Red Under Contract.png",
+   "LittleRedBerserk.png",
+   "LittleRedCloseUp.png",
+   "LittleRedContainment.png",
+   "LittleRedCursor.png",
+   "LittleRedDetailsUnlocked.png",
+   "LittleRedDualPistols.png",
+   "LittleRedMark.png",
+   "LittleRedPortrait.png",
+   "LittleRedPortraitLegacy.png",
+   "LittleRedPosterAleph.png",
+   "LittleRedSlice.png",
+   "LittleRedTarget.png",
+   "LittleRedThrow.png",
+   "LittleRedWanted.png",
+   "LittleRedWorks.png",
+   "MovementSpeedIcon.png",
+   "NormalResult.png",
+   "PaleDamageTypeIcon.png",
+   "QliphothCounterIcon.png",
+   "QliphothMeltdownIcon.png",
+   "Red Hood mask off.png",
+   "Red Hood mask on.png",
+   "RedDamageTypeIcon.png",
+   "Repression.png",
+   "RequestWork.png",
+   "Risk Aleph.png",
+   "Risk He.png",
+   "Risk Teth.png",
+   "Risk Waw.png",
+   "Risk Zayin.png",
+   "SPIcon.png",
+   "WhiteDamageTypeIcon.png",
+   "WorkSpeedIcon.png",
+   "WorkSuccessIcon.png"
+  ],
+  "spare-key": [
+   "Attachment.png",
+   "BadResult.png",
+   "Bald Test.png",
+   "Big Bad Wolf Crop.png",
+   "Big and Might be Bad Wolf Bad State.png",
+   "Big and Might be Bad Wolf Chase.png",
+   "Big and Might be Bad Wolf Darkness.png",
+   "Big and Might be Bad Wolf Eating 1.png",
+   "Big and Might be Bad Wolf Eating 2.png",
+   "Big and Might be Bad Wolf Eating Cropped.png",
+   "Big and Might be Bad Wolf Eating Cropped2.png",
+   "Big and Might be Bad Wolf Preferences Chart.png",
+   "Big and Might be Bad Wolf Satisfaction 1.png",
+   "Big and Might be Bad Wolf Satisfaction 2.png",
+   "Big and Might be Bad Wolf Spit Out 1.png",
+   "Big and Might be Bad Wolf Spit Out 2.png",
+   "Big and Might be Bad Wolf Spit Out Cropped1.png",
+   "Big and Might be Bad Wolf Spit Out Cropped2.png",
+   "BigandMightbeBadWolfContainment.png",
+   "BigandMightbeBadWolfPortrait.png",
+   "BigandMightbeBadWolfRedMoon.png",
+   "BigandMightbeBadWolfSmoke.png",
+   "BigandWillbeBadWolfDetailsUnlocked.png",
+   "BlackDamageTypeIcon.png",
+   "Containment Unit.png",
+   "EBoxIcon.png",
+   "EGOGiftBlueScar.png",
+   "EGOGiftSheepskin.png",
+   "EGOSuitBlueScar.png",
+   "EGOWeaponBlueScar.png",
+   "FortitudeIcon.png",
+   "GoodResult.png",
+   "HPIcon.png",
+   "Insight.png",
+   "Instinct.png",
+   "Moon1.png",
+   "MovementSpeedIcon.png",
+   "NormalResult.png",
+   "PaleDamageTypeIcon.png",
+   "QliphothCounterIcon.png",
+   "RedDamageTypeIcon.png",
+   "Repression.png",
+   "Risk Aleph.png",
+   "Risk He.png",
+   "Risk Teth.png",
+   "Risk Waw.png",
+   "Risk Zayin.png",
+   "SPIcon.png",
+   "TemperanceIcon.png",
+   "WhiteDamageTypeIcon.png",
+   "WorkSpeedIcon.png",
+   "WorkSuccessIcon.png",
+   "늑대쨩 변신.png",
+   "늑대쨩 변신2.png"
+  ],
+  "last-slide": [
+   "Attachment.png",
+   "BadResult.png",
+   "BlackDamageTypeIcon.png",
+   "Containment Unit.png",
+   "EBoxIcon.png",
+   "EGOGiftIntheNameofLoveandHate.png",
+   "EGOSuitIntheNameofLoveandHate.png",
+   "EGOWeaponIntheNameofLoveandHate.png",
+   "EmergencyLevel2Icon.png",
+   "ExecutionBulletIcon.png",
+   "FortitudeIcon.png",
+   "GoodResult.png",
+   "HPHealing.png",
+   "HPIcon.png",
+   "Insight.png",
+   "Instinct.png",
+   "JusticeIcon.png",
+   "Magical Girl Compound Damage.png",
+   "Magical Girl Good Mood.png",
+   "Magical Girl Neutral Mood (Legacy).png",
+   "Magical Girl Neutral Mood.png",
+   "Magical Girl Sedated.png",
+   "Magical girl icon.png",
+   "Magical girl upset.jpg",
+   "MovementSpeedIcon.png",
+   "NormalResult.png",
+   "PaleDamageTypeIcon.png",
+   "PrudenceIcon.png",
+   "QliphothCounterIcon.png",
+   "QliphothMeltdownIcon.png",
+   "Queen Of Hatred Tumblbug.webp",
+   "Queen of hatred april fools.png",
+   "RedDamageTypeIcon.png",
+   "Repression.png",
+   "Risk Aleph.png",
+   "Risk He.png",
+   "Risk Teth.png",
+   "Risk Waw.png",
+   "Risk Zayin.png",
+   "SPHealing.png",
+   "SPIcon.png",
+   "TemperanceIcon.png",
+   "The Queen of Hatred Unused Core.png",
+   "TheQueenOfHatredCloseUp.png",
+   "TheQueenOfHatredContainment.png",
+   "TheQueenOfHatredDetailsUnlocked.png",
+   "TheQueenOfHatredHysteric.png",
+   "TheQueenOfHatredKiss.png",
+   "TheQueenOfHatredPortrait.png",
+   "TheQueenOfHatredPortraitLegacy.png",
+   "WhiteDamageTypeIcon.png",
+   "WorkSpeedIcon.png",
+   "WorkSuccessIcon.png"
+  ],
+  "lullaby-box": [
+   "Attachment.png",
+   "BadResult.png",
+   "Big Bird Encyclopedia.png",
+   "Big Bird Mark.png",
+   "Big Bird Marking.png",
+   "Big Bird Subdue.png",
+   "Big Bird crop.png",
+   "BigBird CA's G.png",
+   "BigBirdCalling.png",
+   "BigBirdCloseUp.png",
+   "BigBirdContainment.png",
+   "BigBirdDarkness.png",
+   "BigBirdDecapitation.png",
+   "BigBirdDetailsUnlocked.png",
+   "BigBirdEmployeeEnchanted.png",
+   "BigBirdEmployeePossessed.png",
+   "BigBirdOrigin2.png",
+   "BigBirdPortrait.png",
+   "BigBirdPortraitLegacy.png",
+   "Bigbird .png",
+   "Bigbird 4-3.png",
+   "Bigbird.png",
+   "Bigbird3.png",
+   "BlackDamageTypeIcon.png",
+   "Containment Unit.png",
+   "Day42CG.png",
+   "EBoxIcon.png",
+   "EGOGiftLamp.png",
+   "EGOSuitLamp.png",
+   "EGOWeaponLamp.png",
+   "EmergencyLevel2Icon.png",
+   "ExecutionBulletIcon.png",
+   "FortitudeIcon.png",
+   "GoodResult.png",
+   "HPIcon.png",
+   "Insight.png",
+   "Instinct.png",
+   "JusticeIcon.png",
+   "NormalResult.png",
+   "PaleDamageTypeIcon.png",
+   "QliphothCounterIcon.png",
+   "QliphothMeltdownIcon.png",
+   "RedDamageTypeIcon.png",
+   "Repression.png",
+   "Risk Aleph.png",
+   "Risk He.png",
+   "Risk Teth.png",
+   "Risk Waw.png",
+   "Risk Zayin.png",
+   "TemperanceIcon.png",
+   "The Black Forest Big Bird.png",
+   "WhiteDamageTypeIcon.png",
+   "WorkSpeedIcon.png",
+   "WorkSuccessIcon.png"
+  ],
+  "running-fare": [
+   "Attachment.png",
+   "BadResult.png",
+   "BirdofJudgementContainment.png",
+   "BirdofJudgementPortrait.png",
+   "BlackDamageTypeIcon.png",
+   "Containment Unit.png",
+   "Day42CG.png",
+   "EBoxIcon.png",
+   "EGOGiftJustitia.png",
+   "EGOSuitJustitia.png",
+   "EGOWeaponJustitia.png",
+   "GoodResult.png",
+   "HPIcon.png",
+   "Insight.png",
+   "Instinct.png",
+   "Judgement Bird Close-Up.png",
+   "Judgement Bird Hanged Employee.png",
+   "Judgement Bird Marked Employee.png",
+   "Judgement Bird Preferences Chart.png",
+   "Judgement Bird Preparation.png",
+   "Judgement Bird Teaser.png",
+   "Judgement Bird crop.png",
+   "JudgementBirdDetailsUnlocked.png",
+   "JudgementBirdsScale.png",
+   "JusticeIcon.png",
+   "MovementSpeedIcon.png",
+   "NormalResult.png",
+   "PaleDamageTypeIcon.png",
+   "QliphothCounterIcon.png",
+   "RedDamageTypeIcon.png",
+   "Repression.png",
+   "Risk Aleph.png",
+   "Risk He.png",
+   "Risk Teth.png",
+   "Risk Waw.png",
+   "Risk Zayin.png",
+   "WhiteDamageTypeIcon.png",
+   "WorkSpeedIcon.png",
+   "WorkSuccessIcon.png"
+  ],
+  "overpacked": [
+   "Attachment.png",
+   "BadResult.png",
+   "BlackDamageTypeIcon.png",
+   "BlackResist.png",
+   "Containment Unit.png",
+   "EBoxIcon.png",
+   "EGOGiftTheSmile.png",
+   "EGOSuitTheSmile.png",
+   "EGOWeaponTheSmile.png",
+   "ExecutionBulletIcon.png",
+   "FortitudeIcon.png",
+   "GoodResult.png",
+   "HPHealing.png",
+   "HPIcon.png",
+   "Insight.png",
+   "Instinct.png",
+   "JusticeIcon.png",
+   "Mouth monster-Level0 Default 00.png",
+   "Mouth monster-Level1 Default 00.png",
+   "Mouth monster-Level3 Default 00.png",
+   "MovementSpeedIcon.png",
+   "NormalResult.png",
+   "PaleDamageTypeIcon.png",
+   "QliphothCounterIcon.png",
+   "RedDamageTypeIcon.png",
+   "RedResist.png",
+   "Repression.png",
+   "Risk Aleph.png",
+   "Risk He.png",
+   "Risk Teth.png",
+   "Risk Waw.png",
+   "Risk Zayin.png",
+   "SPIcon.png",
+   "TemperanceIcon.png",
+   "TheMountainofSmilingBodiesContainment.png",
+   "TheMountainofSmilingBodiesDetailsUnlocked.png",
+   "TheMountainofSmilingBodiesPortrait.png",
+   "WhiteDamageTypeIcon.png",
+   "WorkSpeedIcon.png",
+   "WorkSuccessIcon.png"
+  ],
+  "second-chair": [
+   "Apostles Vs Nothing There.png",
+   "Attachment.png",
+   "BadResult.png",
+   "BlackDamageTypeIcon.png",
+   "Containment Unit.png",
+   "EBoxIcon.png",
+   "EGOGiftMimicry.png",
+   "EGOSuitMimicry.png",
+   "EGOWeaponMimicry.png",
+   "FortitudeIcon.png",
+   "GoodResult.png",
+   "HPHealing.png",
+   "HPIcon.png",
+   "Insight.png",
+   "Instinct.png",
+   "JusticeIcon.png",
+   "MovementSpeedIcon.png",
+   "NormalResult.png",
+   "Nothing There Bad Mood.png",
+   "Nothing There Close-up.png",
+   "Nothing There Crop.png",
+   "Nothing There Details Unlocked.png",
+   "Nothing There Disposal Mode.png",
+   "Nothing There Screen Block.png",
+   "Nothing There Skin Change.png",
+   "Nothing-there-lobotomy.png",
+   "NothingThereCloseUp.png",
+   "NothingThereContainment.png",
+   "NothingThereDetailsUnlocked.png",
+   "NothingTherePortrait.png",
+   "Nothingtheredisguise.png",
+   "PaleDamageTypeIcon.png",
+   "QliphothCounterIcon.png",
+   "RedDamageTypeIcon.png",
+   "Repression.png",
+   "Risk Aleph.png",
+   "Risk He.png",
+   "Risk Teth.png",
+   "Risk Waw.png",
+   "Risk Zayin.png",
+   "SPIcon.png",
+   "WhiteDamageTypeIcon.png",
+   "WorkSpeedIcon.png",
+   "WorkSuccessIcon.png"
+  ],
+  "dead-air": [
+   "Attachment.png",
+   "BadResult.png",
+   "BlackDamageTypeIcon.png",
+   "Blue Star Crop.png",
+   "BlueStarAbsorption.png",
+   "BlueStarCloseUp.png",
+   "BlueStarContainment.png",
+   "BlueStarDetailsUnlocked.png",
+   "BlueStarPortrait.png",
+   "BlueStarPossession.png",
+   "BlueStarPulled.png",
+   "Containment Unit.png",
+   "EBoxIcon.png",
+   "EGOGiftSoundofaStar.png",
+   "EGOSuitSoundofaStar.png",
+   "EGOWeaponSoundofaStar.png",
+   "GoodResult.png",
+   "HPIcon.png",
+   "Insight.png",
+   "Instinct.png",
+   "MovementSpeedIcon.png",
+   "NormalResult.png",
+   "PaleDamageTypeIcon.png",
+   "PrudenceIcon.png",
+   "QliphothCounterIcon.png",
+   "RedDamageTypeIcon.png",
+   "Repression.png",
+   "Risk Aleph.png",
+   "Risk He.png",
+   "Risk Teth.png",
+   "Risk Waw.png",
+   "Risk Zayin.png",
+   "SPIcon.png",
+   "TemperanceIcon.png",
+   "WhiteDamageTypeIcon.png",
+   "WorkSpeedIcon.png",
+   "WorkSuccessIcon.png"
+  ],
+  "stray-mitten": [
+   "Apocalypse Bird Marked Employee.png",
+   "Blessed Employee.png",
+   "ClerkAboutToTurn.PNG",
+   "ClerkWith D-03-109.PNG",
+   "Crumbling Armor-01 Employee 1.png",
+   "Crumbling Armor-01 Employee 2.png",
+   "Crumbling Armor-01 Employee 3.png",
+   "Employee Central Command Team 2.png",
+   "Employee Central Command Team.png",
+   "Employee Disciplinary Team.png",
+   "Employee Education Team.png",
+   "Employee Safety Team.png",
+   "Employee UI.png",
+   "Employee Welfare Team.png",
+   "EmployeeLoboCorp.webp",
+   "EmployeeWithMeltingLoveGifts.PNG",
+   "Employees Under Possessions.png",
+   "Employees and Agents.png",
+   "Employees in Main Department Room.png",
+   "Employees visual.png",
+   "EmployeesInTheMainDepartment.png",
+   "EmployeesPanicResponseMurder.png",
+   "EmployeesPanicResponseShutdown.png",
+   "EmployeesPanicResponseSuicide.png",
+   "EmployeesPanicResponseWander.png",
+   "EmployeesShowcase1.png",
+   "EmployeesShowcase2.png",
+   "EmployeesShowcase3.png",
+   "EmployeesShowcase4.png",
+   "EmployeesShowcase5.png",
+   "Generic Employee 1.png",
+   "Judgement Bird Hanged Employee.png",
+   "Judgement Bird Marked Employee.png",
+   "The Little Prince Employee Under Spell.png"
+  ]
+ }
+}

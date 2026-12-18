@@ -9,7 +9,7 @@ on:
       mode:
         description: "discover = preview sheets of every wiki file; import = rebuild public/sprites"
         type: choice
-        options: [import, discover]
+        options: [import, discover, categories]
         default: import
   push:
     branches:
@@ -47,6 +47,7 @@ jobs:
         run: |
           if [ -n "$INPUT" ]; then mode="$INPUT"
           elif [[ "$MSG" == *"[wiki:discover]"* ]]; then mode=discover
+          elif [[ "$MSG" == *"[wiki:categories]"* ]]; then mode=categories
           else mode=import; fi
           echo "mode=$mode" >> "$GITHUB_OUTPUT"
 
@@ -64,7 +65,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A public/sprites src/data
           # preview sheets are only for choosing files; they stay out of import commits
-          if [ "${{ steps.mode.outputs.mode }}" = discover ]; then git add -A tools/wiki-preview; fi
+          if [ "${{ steps.mode.outputs.mode }}" != import ]; then git add -A tools/wiki-preview; fi
           if git diff --cached --quiet; then echo "Nothing changed."; else
             git commit -m "Wiki sprites: ${{ steps.mode.outputs.mode }} (exit ${{ steps.work.outputs.code }})"
             git push origin "HEAD:${GITHUB_REF_NAME}"

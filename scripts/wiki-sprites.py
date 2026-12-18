@@ -762,12 +762,72 @@ def run_import() -> int:
     return 0 if total < PUBLIC_LIMIT else 1
 
 
+# ---------------------------------------------------------------- categories
+CATEGORIES = ["Category:Abnormality Sprite Active Animations", "Category:Abnormality Sprite Idle Animations"]
+# File-name prefixes of Abnormalities that are not in the roster, so only unidentified files get previewed.
+OTHERS = re.compile(r"^(Backward Clock|BlackSwan|Blackcorps|Pinkcorps|Bunny|Censored|CENSORED|Child of the Galaxy|FairyAgent|Faith|Firebird|"
+                    r"Fragment of the Universe|GIANTB|Grave of Cherry|Il Pianto|IronMaiden|Laetitia|Lumberjack|MagicalGirl3|MUSHRO|MustLook|"
+                    r"Ppodae|Scarecrow|Scythe Apostle|Shark|SilentOrchestra|Singing Machine|Spear Apostle|Apocalypse Bird|Army in Black|"
+                    r"Big Eyes|Clouded Monk|Dream of a Black Swan|Entrance to the Black Forest|Express Train|Fairy Festival|Happy Teddy|"
+                    r"Long Arms|Meat Lantern|Melting Love|Old Faith|Porccubus|Schadenfreude|Small Beak|The Burrowing Heaven|"
+                    r"The Dreaming Current|The Firebird|The King of Greed|The Knight of Despair|The Naked Nest|TreeTree|Void Dream|"
+                    r"Warm-Hearted Woodsman|WhiteNight|Yin|Psd Magicalfriend)", re.I)
+
+
+def categories() -> int:
+    """Lists both sprite-animation categories and previews files that name no known Abnormality."""
+    PREVIEW.mkdir(parents=True, exist_ok=True)
+    known = set()
+    idx = PREVIEW / "index.json"
+    if idx.exists():
+        for rows in json.loads(idx.read_text(encoding="utf-8"))["files"].values():
+            known |= {r["title"] for r in rows}
+    roster = re.compile("|".join(re.escape(p) for _, ps in ROSTER.values() for p in ps), re.I)
+    listing = {}
+    for cat in CATEGORIES:
+        listing[cat] = [m["title"].removeprefix("File:") for m in api_all(
+            {"action": "query", "list": "categorymembers", "cmtitle": cat, "cmtype": "file", "cmlimit": "max"}, "categorymembers")]
+        print(f"{cat}: {len(listing[cat])} files", flush=True)
+    every = sorted({t for ts in listing.values() for t in ts})
+    unknown = [t for t in every if t not in known and not OTHERS.search(t)]
+    print("roster files in the categories:", sorted(t for t in every if roster.search(t) or t in known))
+    print("unidentified:", unknown, flush=True)
+    info = image_info(unknown)
+    tiles = []
+    for t in unknown:
+        try:
+            frames, times = read_frames(download(info[t]["url"]))
+            tiles.append((len(tiles) + 1, t, frames, times))
+        except Exception as e:
+            print(f"  skip {t}: {e}")
+    f12, f14 = font(12), font(15)
+    cell, cols = 112, 3
+    tw, th = cell * 3 + 16, cell + 44
+    rows_n = max(1, (len(tiles) + cols - 1) // cols)
+    sheet = Image.new("RGB", (cols * tw, 30 + rows_n * th), (34, 36, 40))
+    d = ImageDraw.Draw(sheet)
+    d.text((6, 6), "unidentified files in the sprite animation categories", fill=(255, 220, 120), font=f14)
+    for i, (n, t, frames, times) in enumerate(tiles):
+        x, y = (i % cols) * tw, 30 + (i // cols) * th
+        for j, fr in enumerate((frames[0], frames[len(frames) // 2], frames[-1])):
+            th_ = fr.copy(); th_.thumbnail((cell - 6, cell - 6))
+            bg = Image.new("RGBA", (cell - 4, cell - 4), (78, 82, 92, 255)); bg.alpha_composite(th_, ((cell - 4 - th_.width) // 2, (cell - 4 - th_.height) // 2))
+            sheet.paste(bg.convert("RGB"), (x + 4 + j * cell, y + 2))
+        d.text((x + 6, y + cell + 1), f"#{n}  {frames[0].width}x{frames[0].height}  {len(frames)}f  {sum(times)}ms", fill=(150, 230, 160), font=f12)
+        d.text((x + 6, y + cell + 17), t[:52], fill=(225, 225, 225), font=f12)
+    sheet.save(PREVIEW / "unidentified.png")
+    (PREVIEW / "categories.json").write_text(json.dumps(listing, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return 0
+
+
 def main() -> int:
     mode = sys.argv[1] if len(sys.argv) > 1 else "import"
     if mode == "discover":
         return discover()
     if mode == "import":
         return run_import()
+    if mode == "categories":
+        return categories()
     print(f"Unknown mode {mode!r}; use discover or import")
     return 2
 
