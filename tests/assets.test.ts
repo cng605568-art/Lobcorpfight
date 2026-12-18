@@ -36,7 +36,8 @@ describe('assets', () => {
     const delays = async (b: ArrayBuffer) => (await sharp(Buffer.from(b), { animated: true }).metadata()).delay!
     const before = await delays(raw), fast = await delays(retime(raw, 4))
     expect(fast).toHaveLength(before.length)
-    fast.forEach((d, i) => expect(d).toBe(Math.round(before[i] / 4)))
+    // retime never goes under 11 ms, because browsers play 10 ms and under as 100 ms
+    fast.forEach((d, i) => expect(d).toBe(Math.max(11, Math.round(before[i] / 4))))
     expect(await delays(raw)).toEqual(before)
   })
 })

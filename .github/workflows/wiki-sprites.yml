@@ -62,7 +62,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A public/sprites src/data tools/wiki-preview
+          git add -A public/sprites src/data
+          # preview sheets are only for choosing files; they stay out of import commits
+          if [ "${{ steps.mode.outputs.mode }}" = discover ]; then git add -A tools/wiki-preview; fi
           if git diff --cached --quiet; then echo "Nothing changed."; else
             git commit -m "Wiki sprites: ${{ steps.mode.outputs.mode }} (exit ${{ steps.work.outputs.code }})"
             git push origin "HEAD:${GITHUB_REF_NAME}"

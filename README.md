@@ -65,6 +65,21 @@ The existing simulation loop, replay behavior, Cinema mode, sprite renderer, and
 
 The sprite path entries in `sprites.json` and `clips.json` document the local folder layout. Animated WebP files carry their own frame durations; `clips.json` keeps the simulation's action durations and hit-frame markers.
 
+## Sprites
+
+Every clip is Lobotomy Corporation art from the [Lobotomy Corporation Wiki](https://lobotomycorporation.wiki.gg). Each clip has its own entry under `clips` in `src/data/sprites.json`: its size on stage (`w`, `h`), the point inside it that stands on the unit's feet (`ax`, `ay`), and `flip` for art that faces left. The stage draws each clip at that size, so clips of different shapes never get stretched into one box. Attack and special clips are retimed to their `dur` in `clips.json`, so the visual hit lines up with the simulation.
+
+Where the wiki only has a still picture (Punishing Bird, Scorched Girl, Nothing There) or no clip for a move, the importer animates the real art in code (breathing, walking, lunging, recoil, collapse). `wiki_import` in `sprites.json` records the source file of every clip and whether it was animated in code.
+
+To change a sprite, edit the `IMPORT` map in `scripts/wiki-sprites.py` and run the **Wiki sprites** workflow from the Actions tab:
+
+| Mode | What it does |
+| --- | --- |
+| `discover` | Commits numbered preview sheets of every wiki file for each Abnormality to `tools/wiki-preview/` |
+| `import` | Rebuilds `public/sprites` and `sprites.json` from the `IMPORT` map, keeping each clip under 190 KB and `/public` under 15 MB |
+
+It runs in GitHub Actions because it needs to reach the wiki. Pushing to a `sprites/*` branch with `[wiki:discover]` or `[wiki:import]` in the commit message runs it too.
+
 ## Copyright and fan-project notice
 
 This is a free, non-commercial fan project made for entertainment. Lobotomy Corporation and all related characters, Abnormalities, names, artwork, music, worldbuilding, and concepts are the property of **Project Moon**. This project does not claim ownership of those properties and is not endorsed by or affiliated with Project Moon.
