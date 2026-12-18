@@ -1,0 +1,73 @@
+name: Wiki sprites
+
+# Downloads Abnormality animations from the Lobotomy Corporation Wiki and commits them.
+# Run it from the Actions tab (pick "discover" or "import"), or push a commit to a
+# sprites/* branch whose message contains [wiki:discover] or [wiki:import].
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "discover = preview sheets of every wiki file; import = rebuild public/sprites"
+        type: choice
+        options: [import, discover]
+        default: import
+  push:
+    branches:
+      - "sprites/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wiki-sprites-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  run:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[wiki:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install image tools
+        run: python -m pip install --upgrade Pillow requests
+
+      - name: Pick mode
+        id: mode
+        env:
+          INPUT: ${{ inputs.mode }}
+          MSG: ${{ github.event.head_commit.message }}
+        run: |
+          if [ -n "$INPUT" ]; then mode="$INPUT"
+          elif [[ "$MSG" == *"[wiki:discover]"* ]]; then mode=discover
+          else mode=import; fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+
+      - name: Run ${{ steps.mode.outputs.mode }}
+        id: work
+        run: |
+          mkdir -p tools/wiki-preview
+          set +e
+          python -u scripts/wiki-sprites.py ${{ steps.mode.outputs.mode }} 2>&1 | tee tools/wiki-preview/last-run.log
+          echo "code=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A public/sprites src/data tools/wiki-preview
+          if git diff --cached --quiet; then echo "Nothing changed."; else
+            git commit -m "Wiki sprites: ${{ steps.mode.outputs.mode }} (exit ${{ steps.work.outputs.code }})"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Fail if the script failed
+        if: steps.work.outputs.code != '0'
+        run: exit 1
