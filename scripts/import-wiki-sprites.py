@@ -96,7 +96,7 @@ ASSETS = {
         "idle": "Nothing There Idle Sprite Animation.gif",
     },
     "second-chair-open": {
-        "idle": "Nothing There Breaching Idle Sprite Animation.gif",
+        "idle": "Nothing There Stage 3 Breaching Idle Sprite.png",
     },
 }
 # The existing local assets for the remaining two roster entries are intentionally
