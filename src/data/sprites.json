@@ -372,7 +372,7 @@
     }
   },
   "second-chair-open": {
-    "w": 700,
+    "w": 167,
     "h": 320,
     "path": "/sprites/second-chair-open",
     "files": {
@@ -381,6 +381,17 @@
       "attack": "/sprites/second-chair-open/attack.webp",
       "dead": "/sprites/second-chair-open/dead.webp",
       "still": "/sprites/second-chair-open/still.webp"
+    },
+    "wiki_import": {
+      "idle": {
+        "file": "File:Nothing There Stage 3 Breaching Idle Sprite.png",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Stage_3_Breaching_Idle_Sprite.png",
+        "width": 167,
+        "height": 320,
+        "frames": 1,
+        "duration_ms": 100,
+        "webp_bytes": 13000
+      }
     }
   },
   "dead-air": {
