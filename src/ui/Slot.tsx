@@ -14,7 +14,7 @@ export function Slot({ side, id, active, onActivate }: { side: 'a' | 'b'; id: st
         <span className="min-w-0">
           <span className="slot-unit-code">CONTAINMENT UNIT {side.toUpperCase()} // RECORD {String(f.tag).padStart(2, '0')}</span>
           <span className="slot-name">{f.name}</span>
-          <span className="slot-grade">{f.grade} RISK CLASS · {form.hp} HP</span>
+          <span className="slot-grade" data-grade={f.grade}>{f.grade} RISK CLASS · {form.hp} HP</span>
           <span className="slot-hint">{active ? 'Select a record below to reassign' : `Reassign unit ${side.toUpperCase()}`}</span>
         </span>
       </button>
