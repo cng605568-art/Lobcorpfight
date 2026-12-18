@@ -397,8 +397,8 @@
     }
   },
   "spare-key": {
-    "w": 411,
-    "h": 178,
+    "w": 233,
+    "h": 101,
     "path": "/sprites/spare-key",
     "files": {
       "idle": "/sprites/spare-key/idle.webp",
@@ -444,9 +444,9 @@
       "idle": {
         "file": "File:Bad Wolf-Default.gif",
         "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABad_Wolf-Default.gif",
-        "frames": 23,
+        "frames": 45,
         "duration_ms": 1800,
-        "webp_bytes": 181744
+        "webp_bytes": 187916
       },
       "walk": {
         "file": "File:Bad Wolf-Move.gif",
@@ -555,8 +555,8 @@
     }
   },
   "last-slide-hot": {
-    "w": 464,
-    "h": 289,
+    "w": 270,
+    "h": 168,
     "path": "/sprites/last-slide-hot",
     "files": {
       "idle": "/sprites/last-slide-hot/idle.webp",
@@ -588,10 +588,10 @@
         "flip": true
       },
       "dead": {
-        "w": 1134.7,
-        "h": 1320.1,
-        "ax": 558.9,
-        "ay": 1147.3,
+        "w": 371.6,
+        "h": 228.4,
+        "ax": 204.1,
+        "ay": 227.3,
         "flip": true
       }
     },
@@ -599,9 +599,9 @@
       "idle": {
         "file": "File:The Queen of Hatred Breaching Idle Animation.gif",
         "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Breaching_Idle_Animation.gif",
-        "frames": 12,
+        "frames": 24,
         "duration_ms": 2020,
-        "webp_bytes": 180562
+        "webp_bytes": 185812
       },
       "walk": {
         "file": "File:The Queen of Hatred Breaching Moving Animation.gif",
@@ -617,20 +617,17 @@
           4800,
           8600
         ],
-        "frames": 12,
+        "frames": 24,
         "duration_ms": 2400,
-        "webp_bytes": 193654
+        "webp_bytes": 186230
       },
       "dead": {
-        "file": "File:The Queen of Hatred Breaching Defeat Animation.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Breaching_Defeat_Animation.gif",
-        "trim_ms": [
-          0,
-          9700
-        ],
-        "frames": 48,
-        "duration_ms": 3233,
-        "webp_bytes": 192140
+        "file": "File:The Queen of Hatred Breaching Idle Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Breaching_Idle_Animation.gif",
+        "animated_in_code": "sink",
+        "frames": 26,
+        "duration_ms": 1100,
+        "webp_bytes": 192102
       }
     }
   },
@@ -941,8 +938,8 @@
     }
   },
   "overpacked-3": {
-    "w": 567,
-    "h": 275,
+    "w": 375,
+    "h": 182,
     "path": "/sprites/overpacked-3",
     "files": {
       "idle": "/sprites/overpacked-3/idle.webp",
@@ -986,9 +983,9 @@
         "file": "File:Mountain of Smiling Bodies Stage 3 Breaching Idle Sprite.png",
         "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMountain_of_Smiling_Bodies_Stage_3_Breaching_Idle_Sprite.png",
         "animated_in_code": "breathe",
-        "frames": 11,
+        "frames": 22,
         "duration_ms": 1800,
-        "webp_bytes": 191082
+        "webp_bytes": 192524
       },
       "walk": {
         "file": "File:Mouth monster-Level3 Walk.gif",
@@ -1008,9 +1005,9 @@
         "file": "File:Mountain of Smiling Bodies Stage 3 Breaching Idle Sprite.png",
         "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMountain_of_Smiling_Bodies_Stage_3_Breaching_Idle_Sprite.png",
         "animated_in_code": "sink",
-        "frames": 13,
+        "frames": 26,
         "duration_ms": 1100,
-        "webp_bytes": 186630
+        "webp_bytes": 184988
       }
     }
   },
