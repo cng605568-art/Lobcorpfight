@@ -289,7 +289,7 @@ IMPORT: dict[str, dict] = {
     "last-slide-hot": {"tall": 226, "flip": True, "clips": {
         "idle": {"file": "The Queen of Hatred Breaching Idle Animation.gif"}, "walk": {"file": "The Queen of Hatred Breaching Moving Animation.gif"},
         "attack": {"file": "The Queen of Hatred Breaching Attack Animation.gif", "trim": [4800, 8600], "match": True},
-        "dead": {"file": "The Queen of Hatred Breaching Defeat Animation.gif", "trim": [0, 9700], "speed": 3, "match": True}}},
+        "dead": {"file": "The Queen of Hatred Breaching Idle Animation.gif", "synth": "sink", "first_frame": True}}},
     "lullaby-box": {"tall": 237, "flip": False, "clips": {
         "idle": {"file": "Big Bird Idle Animation.gif"}, "walk": {"file": "Big Bird Moving Animation.gif"},
         "attack": {"file": "Big Bird Attack Animation.gif", "trim": [1300, 2900]}, "special": {"file": "Big Bird Enchant Animation.gif"},
@@ -626,7 +626,7 @@ def encode(frames: list[Image.Image], durs: list[int], once: bool, file_h: int) 
     """Smallest acceptable WebP under CLIP_CAP: lowers quality, then size, then frame count."""
     frames, durs = list(frames), list(durs)
     for thin_round in range(3):
-        for mult in (1.0, 0.88, 0.76, 0.66):
+        for mult in (1.0, 0.88, 0.76, 0.66, 0.58, 0.5):
             h = max(24, round(file_h * mult))
             w = max(1, round(frames[0].width * h / frames[0].height))
             sized = [f.resize((w, h), Image.LANCZOS) if f.size != (w, h) else f for f in frames]
