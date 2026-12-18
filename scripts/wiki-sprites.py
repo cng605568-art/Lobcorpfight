@@ -228,7 +228,7 @@ SIZES_FILE = ROOT / "src" / "data" / "sprites.json"
 CLIPS_FILE = ROOT / "src" / "data" / "clips.json"
 STRIPS = PREVIEW / "strips"
 PUBLIC_LIMIT = 15 * 1024 * 1024
-CLIP_CAP = 165 * 1024   # 75 clips at this cap still leave room for audio and stills
+CLIP_CAP = 190 * 1024   # most clips land well under this; the total is checked at the end
 FILE_MAX_H = 320
 WORK_MAX = (700, 420)   # working resolution (w, h) after cropping
 MIN_FRAME_MS = 40
@@ -245,7 +245,7 @@ LOOPS = {"idle", "walk"}
 # first frame is as tall as the idle's first frame, for files drawn at another size).
 # `tall` is the idle pose's height on stage (about 1.1 x the body height in fighters.ts).
 # `flip` marks art that faces left, since the stage expects art facing right.
-BIRD = {"file": "Punishing Bird Idle Sprite.png", "crop": [470, 20, 625, 150], "near_color": 5}
+BIRD = {"file": "Punishing Bird Idle Sprite.png", "crop": [470, 20, 625, 150], "near_color": 2}
 SCORCHED = {"file": "Scorched Girl Idle Sprite.png"}
 FREISCHUTZ = {"file": "Der Freischütz Idle Animation.gif"}
 FUNERAL_IDLE = {"file": "The Funeral of the Dead Butterflies Idle Animation.gif"}
@@ -275,35 +275,35 @@ IMPORT: dict[str, dict] = {
         "attack": {**FUNERAL_IDLE, "synth": "cast"},
         "dead": {"file": "The Funeral of the Dead Butterflies Defeat Animation.gif", "speed": 2}}},
     "padlock-nine": {"tall": 258, "flip": False, "clips": {
-        "idle": {"file": "LRRHM out idle.gif"}, "walk": {"file": "Red-Dash.gif"},
+        "idle": {"file": "LRRHM out idle.gif"}, "walk": {"file": "LRRHM out idle.gif", "synth": "walk"},
         "attack": {"file": "Skeleton-Attack axe.gif"}, "special": {"file": "Skeleton-Attack axe power.gif"},
         "dead": {"file": "Skeleton-Dead.gif"}}},
-    "spare-key": {"tall": 215, "flip": True, "clips": {
+    "spare-key": {"tall": 175, "flip": False, "clips": {
         "idle": {"file": "Bad Wolf-Default.gif"}, "walk": {"file": "Bad Wolf-Move.gif"},
-        "attack": {"file": "Bad Wolf-Attack scratch.gif"}, "special": {"file": "Bad Wolf-Howl.gif"},
+        "attack": {"file": "Bad Wolf-Attack scratch.gif"}, "special": {"file": "Bad Wolf-Howl.gif", "trim": [960, 2300]},
         "dead": {"file": "Bad Wolf-Dead.gif"}}},
     "last-slide": {"tall": 220, "flip": False, "clips": {
         "idle": {"file": "The Queen of Hatred Idle Animation.gif"}, "walk": {"file": "The Queen of Hatred Moving Animation.gif"},
         "attack": {"file": "The Queen of Hatred Attack 1 Animation.gif"},
-        "dead": {"file": "The Queen of Hatred Defeat Animation.gif", "speed": 2, "match": True}}},
-    "last-slide-hot": {"tall": 226, "flip": False, "clips": {
+        "dead": {"file": "The Queen of Hatred Defeat Animation.gif", "trim": [0, 2900], "speed": 1.5, "match": True}}},
+    "last-slide-hot": {"tall": 226, "flip": True, "clips": {
         "idle": {"file": "The Queen of Hatred Breaching Idle Animation.gif"}, "walk": {"file": "The Queen of Hatred Breaching Moving Animation.gif"},
-        "attack": {"file": "The Queen of Hatred Breaching Attack Animation.gif", "match": True},
-        "dead": {"file": "The Queen of Hatred Breaching Defeat Animation.gif", "speed": 3, "match": True}}},
+        "attack": {"file": "The Queen of Hatred Breaching Attack Animation.gif", "trim": [4800, 8600], "match": True},
+        "dead": {"file": "The Queen of Hatred Breaching Defeat Animation.gif", "trim": [0, 9700], "speed": 3, "match": True}}},
     "lullaby-box": {"tall": 237, "flip": False, "clips": {
         "idle": {"file": "Big Bird Idle Animation.gif"}, "walk": {"file": "Big Bird Moving Animation.gif"},
-        "attack": {"file": "Big Bird Attack Animation.gif"}, "special": {"file": "Big Bird Enchant Animation.gif"},
+        "attack": {"file": "Big Bird Attack Animation.gif", "trim": [1300, 2900]}, "special": {"file": "Big Bird Enchant Animation.gif"},
         "dead": {"file": "Big Bird Defeat Animation.gif"}}},
     "running-fare": {"tall": 242, "flip": False, "clips": {
         "idle": JUDGEMENT_IDLE, "walk": {"file": "Judgement Bird Moving Animation.gif"},
-        "attack": {"file": "Judgement Bird Attack Animation.gif"}, "dead": {**JUDGEMENT_IDLE, "synth": "collapse"}}},
-    "overpacked-1": {"tall": 143, "flip": False, "clips": {
+        "attack": {"file": "Judgement Bird Attack Animation.gif", "trim": [1000, 2600]}, "dead": {**JUDGEMENT_IDLE, "synth": "collapse"}}},
+    "overpacked-1": {"tall": 143, "flip": True, "clips": {
         "idle": MOUNTAIN1, "walk": {"file": "Mouth monster-Level1 Walk.gif"},
         "attack": {"file": "Mouth monster-Level1 Attack.gif"}, "dead": {**MOUNTAIN1, "synth": "sink"}}},
-    "overpacked-2": {"tall": 215, "flip": False, "clips": {
+    "overpacked-2": {"tall": 215, "flip": True, "clips": {
         "idle": {**MOUNTAIN2, "synth": "breathe"}, "walk": {"file": "Mouth monster-Level2 Walk.gif"},
         "attack": {"file": "Mouth monster-Level2 Attack.gif"}, "dead": {**MOUNTAIN2, "synth": "sink"}}},
-    "overpacked-3": {"tall": 286, "flip": False, "clips": {
+    "overpacked-3": {"tall": 286, "flip": True, "clips": {
         "idle": {**MOUNTAIN3, "synth": "breathe"}, "walk": {"file": "Mouth monster-Level3 Walk.gif"},
         "attack": {"file": "Mouth monster-Level3 Attack 01.gif"}, "dead": {**MOUNTAIN3, "synth": "sink"}}},
     "second-chair": {"tall": 226, "flip": False, "clips": {
@@ -630,7 +630,7 @@ def encode(frames: list[Image.Image], durs: list[int], once: bool, file_h: int) 
             h = max(24, round(file_h * mult))
             w = max(1, round(frames[0].width * h / frames[0].height))
             sized = [f.resize((w, h), Image.LANCZOS) if f.size != (w, h) else f for f in frames]
-            for q in (80, 68, 56, 46):
+            for q in (80, 68, 56, 46, 38):
                 buf = io.BytesIO()
                 if len(sized) > 1:
                     sized[0].save(buf, "WEBP", save_all=True, append_images=sized[1:], duration=durs,
