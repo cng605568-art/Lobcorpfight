@@ -14,10 +14,11 @@
     },
     "_files": {
       "idle": "/sprites/clasp/idle.webp",
+      "still": "/sprites/clasp/still.webp",
       "walk": "/sprites/clasp/walk.webp",
       "attack": "/sprites/clasp/attack.webp",
-      "dead": "/sprites/clasp/dead.webp",
-      "still": "/sprites/clasp/still.webp"
+      "special": "/sprites/clasp/special.webp",
+      "dead": "/sprites/clasp/dead.webp"
     }
   },
   "ten-past": {
@@ -29,10 +30,10 @@
     },
     "_files": {
       "idle": "/sprites/ten-past/idle.webp",
+      "still": "/sprites/ten-past/still.webp",
       "walk": "/sprites/ten-past/walk.webp",
       "attack": "/sprites/ten-past/attack.webp",
-      "dead": "/sprites/ten-past/dead.webp",
-      "still": "/sprites/ten-past/still.webp"
+      "dead": "/sprites/ten-past/dead.webp"
     }
   },
   "ferrule": {
@@ -50,10 +51,11 @@
     },
     "_files": {
       "idle": "/sprites/ferrule/idle.webp",
+      "still": "/sprites/ferrule/still.webp",
       "walk": "/sprites/ferrule/walk.webp",
       "attack": "/sprites/ferrule/attack.webp",
-      "dead": "/sprites/ferrule/dead.webp",
-      "still": "/sprites/ferrule/still.webp"
+      "special": "/sprites/ferrule/special.webp",
+      "dead": "/sprites/ferrule/dead.webp"
     }
   },
   "no-such-address": {
@@ -69,10 +71,10 @@
     },
     "_files": {
       "idle": "/sprites/no-such-address/idle.webp",
+      "still": "/sprites/no-such-address/still.webp",
       "walk": "/sprites/no-such-address/walk.webp",
       "attack": "/sprites/no-such-address/attack.webp",
-      "dead": "/sprites/no-such-address/dead.webp",
-      "still": "/sprites/no-such-address/still.webp"
+      "dead": "/sprites/no-such-address/dead.webp"
     }
   },
   "padlock-nine": {
@@ -90,10 +92,11 @@
     },
     "_files": {
       "idle": "/sprites/padlock-nine/idle.webp",
+      "still": "/sprites/padlock-nine/still.webp",
       "walk": "/sprites/padlock-nine/walk.webp",
       "attack": "/sprites/padlock-nine/attack.webp",
-      "dead": "/sprites/padlock-nine/dead.webp",
-      "still": "/sprites/padlock-nine/still.webp"
+      "special": "/sprites/padlock-nine/special.webp",
+      "dead": "/sprites/padlock-nine/dead.webp"
     }
   },
   "spare-key": {
@@ -113,10 +116,11 @@
     },
     "_files": {
       "idle": "/sprites/spare-key/idle.webp",
+      "still": "/sprites/spare-key/still.webp",
       "walk": "/sprites/spare-key/walk.webp",
       "attack": "/sprites/spare-key/attack.webp",
-      "dead": "/sprites/spare-key/dead.webp",
-      "still": "/sprites/spare-key/still.webp"
+      "special": "/sprites/spare-key/special.webp",
+      "dead": "/sprites/spare-key/dead.webp"
     }
   },
   "last-slide": {
@@ -128,10 +132,10 @@
     },
     "_files": {
       "idle": "/sprites/last-slide/idle.webp",
+      "still": "/sprites/last-slide/still.webp",
       "walk": "/sprites/last-slide/walk.webp",
       "attack": "/sprites/last-slide/attack.webp",
-      "dead": "/sprites/last-slide/dead.webp",
-      "still": "/sprites/last-slide/still.webp"
+      "dead": "/sprites/last-slide/dead.webp"
     }
   },
   "last-slide-hot": {
@@ -143,10 +147,10 @@
     },
     "_files": {
       "idle": "/sprites/last-slide-hot/idle.webp",
+      "still": "/sprites/last-slide-hot/still.webp",
       "walk": "/sprites/last-slide-hot/walk.webp",
       "attack": "/sprites/last-slide-hot/attack.webp",
-      "dead": "/sprites/last-slide-hot/dead.webp",
-      "still": "/sprites/last-slide-hot/still.webp"
+      "dead": "/sprites/last-slide-hot/dead.webp"
     }
   },
   "lullaby-box": {
@@ -164,10 +168,11 @@
     },
     "_files": {
       "idle": "/sprites/lullaby-box/idle.webp",
+      "still": "/sprites/lullaby-box/still.webp",
       "walk": "/sprites/lullaby-box/walk.webp",
       "attack": "/sprites/lullaby-box/attack.webp",
-      "dead": "/sprites/lullaby-box/dead.webp",
-      "still": "/sprites/lullaby-box/still.webp"
+      "special": "/sprites/lullaby-box/special.webp",
+      "dead": "/sprites/lullaby-box/dead.webp"
     }
   },
   "running-fare": {
@@ -179,10 +184,10 @@
     },
     "_files": {
       "idle": "/sprites/running-fare/idle.webp",
+      "still": "/sprites/running-fare/still.webp",
       "walk": "/sprites/running-fare/walk.webp",
       "attack": "/sprites/running-fare/attack.webp",
-      "dead": "/sprites/running-fare/dead.webp",
-      "still": "/sprites/running-fare/still.webp"
+      "dead": "/sprites/running-fare/dead.webp"
     }
   },
   "overpacked-1": {
@@ -194,10 +199,10 @@
     },
     "_files": {
       "idle": "/sprites/overpacked-1/idle.webp",
+      "still": "/sprites/overpacked-1/still.webp",
       "walk": "/sprites/overpacked-1/walk.webp",
       "attack": "/sprites/overpacked-1/attack.webp",
-      "dead": "/sprites/overpacked-1/dead.webp",
-      "still": "/sprites/overpacked-1/still.webp"
+      "dead": "/sprites/overpacked-1/dead.webp"
     }
   },
   "overpacked-2": {
@@ -209,10 +214,10 @@
     },
     "_files": {
       "idle": "/sprites/overpacked-2/idle.webp",
+      "still": "/sprites/overpacked-2/still.webp",
       "walk": "/sprites/overpacked-2/walk.webp",
       "attack": "/sprites/overpacked-2/attack.webp",
-      "dead": "/sprites/overpacked-2/dead.webp",
-      "still": "/sprites/overpacked-2/still.webp"
+      "dead": "/sprites/overpacked-2/dead.webp"
     }
   },
   "overpacked-3": {
@@ -224,10 +229,10 @@
     },
     "_files": {
       "idle": "/sprites/overpacked-3/idle.webp",
+      "still": "/sprites/overpacked-3/still.webp",
       "walk": "/sprites/overpacked-3/walk.webp",
       "attack": "/sprites/overpacked-3/attack.webp",
-      "dead": "/sprites/overpacked-3/dead.webp",
-      "still": "/sprites/overpacked-3/still.webp"
+      "dead": "/sprites/overpacked-3/dead.webp"
     }
   },
   "second-chair": {
@@ -239,10 +244,10 @@
     },
     "_files": {
       "idle": "/sprites/second-chair/idle.webp",
+      "still": "/sprites/second-chair/still.webp",
       "walk": "/sprites/second-chair/walk.webp",
       "attack": "/sprites/second-chair/attack.webp",
-      "dead": "/sprites/second-chair/dead.webp",
-      "still": "/sprites/second-chair/still.webp"
+      "dead": "/sprites/second-chair/dead.webp"
     }
   },
   "second-chair-open": {
@@ -260,10 +265,11 @@
     },
     "_files": {
       "idle": "/sprites/second-chair-open/idle.webp",
+      "still": "/sprites/second-chair-open/still.webp",
       "walk": "/sprites/second-chair-open/walk.webp",
       "attack": "/sprites/second-chair-open/attack.webp",
-      "dead": "/sprites/second-chair-open/dead.webp",
-      "still": "/sprites/second-chair-open/still.webp"
+      "special": "/sprites/second-chair-open/special.webp",
+      "dead": "/sprites/second-chair-open/dead.webp"
     }
   },
   "dead-air": {
@@ -281,10 +287,11 @@
     },
     "_files": {
       "idle": "/sprites/dead-air/idle.webp",
+      "still": "/sprites/dead-air/still.webp",
       "walk": "/sprites/dead-air/walk.webp",
       "attack": "/sprites/dead-air/attack.webp",
-      "dead": "/sprites/dead-air/dead.webp",
-      "still": "/sprites/dead-air/still.webp"
+      "special": "/sprites/dead-air/special.webp",
+      "dead": "/sprites/dead-air/dead.webp"
     }
   },
   "stray-mitten": {
@@ -296,10 +303,10 @@
     },
     "_files": {
       "idle": "/sprites/stray-mitten/idle.webp",
+      "still": "/sprites/stray-mitten/still.webp",
       "walk": "/sprites/stray-mitten/walk.webp",
       "attack": "/sprites/stray-mitten/attack.webp",
-      "dead": "/sprites/stray-mitten/dead.webp",
-      "still": "/sprites/stray-mitten/still.webp"
+      "dead": "/sprites/stray-mitten/dead.webp"
     }
   }
 }

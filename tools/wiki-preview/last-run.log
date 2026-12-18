@@ -1,13 +1,77 @@
-clasp: 47 titles, 10 previewed
-ten-past: 51 titles, 11 previewed
-ferrule: 54 titles, 9 previewed
-no-such-address: 46 titles, 14 previewed
-padlock-nine: 78 titles, 23 previewed
-spare-key: 77 titles, 23 previewed
-last-slide: 97 titles, 44 previewed
-lullaby-box: 69 titles, 15 previewed
-running-fare: 47 titles, 8 previewed
-overpacked: 61 titles, 21 previewed
-second-chair: 63 titles, 19 previewed
-dead-air: 53 titles, 16 previewed
-stray-mitten: 39 titles, 5 previewed
+OK clasp/idle: 159x106 file, 244x163 on stage, 18f 1100ms, 61 KB
+OK clasp/walk: 168x117 file, 258x180 on stage, 11f 560ms, 34 KB  first/idle height 1.00
+OK clasp/attack: 219x111 file, 337x171 on stage, 12f 500ms, 39 KB  first/idle height 1.00
+OK clasp/special: 248x123 file, 381x189 on stage, 18f 750ms, 66 KB  first/idle height 1.00
+OK clasp/dead: 212x161 file, 326x248 on stage, 24f 1000ms, 86 KB  first/idle height 1.00
+OK ten-past/idle: 115x199 file, 109x189 on stage, 22f 1800ms, 123 KB
+OK ten-past/walk: 122x203 file, 116x193 on stage, 14f 720ms, 100 KB  first/idle height 1.00
+OK ten-past/attack: 113x191 file, 122x207 on stage, 34f 1400ms, 163 KB  first/idle height 1.00
+OK ten-past/dead: 252x195 file, 239x185 on stage, 24f 1000ms, 140 KB  first/idle height 1.00
+OK ferrule/idle: 137x291 file, 130x276 on stage, 48f 3000ms (source 3000ms), 160 KB
+OK ferrule/walk: 155x309 file, 147x293 on stage, 14f 720ms, 90 KB  first/idle height 1.00
+OK ferrule/attack: 184x300 file, 174x285 on stage, 29f 1200ms, 128 KB  first/idle height 1.00
+OK ferrule/special: 217x301 file, 207x286 on stage, 16f 650ms, 101 KB  first/idle height 1.00
+OK ferrule/dead: 362x293 file, 344x278 on stage, 24f 1000ms, 158 KB  first/idle height 1.00
+OK no-such-address/idle: 117x150 file, 147x188 on stage, 40f 2000ms (source 2000ms), 156 KB
+OK no-such-address/walk: 124x207 file, 118x197 on stage, 27f 1350ms (source 1350ms), 158 KB  first/idle height 0.98
+OK no-such-address/attack: 118x168 file, 148x210 on stage, 30f 1250ms, 153 KB  first/idle height 1.00
+OK no-such-address/dead: 182x195 file, 228x245 on stage, 48f 3000ms (source 6000ms), 163 KB  first/idle height 0.99
+OK padlock-nine/idle: 140x273 file, 134x260 on stage, 45f 1800ms (source 1800ms), 162 KB
+OK padlock-nine/walk: 281x320 file, 282x321 on stage, 15f 600ms (source 600ms), 125 KB  first/idle height 1.07
+OK padlock-nine/attack: 265x320 file, 285x344 on stage, 24f 950ms (source 1110ms), 106 KB  first/idle height 1.00
+OK padlock-nine/special: 357x320 file, 382x343 on stage, 29f 1150ms (source 2340ms), 140 KB  first/idle height 1.00
+OK padlock-nine/dead: 336x320 file, 346x330 on stage, 22f 900ms (source 900ms), 154 KB  first/idle height 0.79
+OK spare-key/idle: 379x164 file, 545x236 on stage, 23f 1800ms (source 1800ms), 160 KB
+OK spare-key/walk: 463x320 file, 659x455 on stage, 11f 450ms (source 450ms), 138 KB  first/idle height 1.81
+OK spare-key/attack: 436x320 file, 769x564 on stage, 19f 750ms (source 1350ms), 128 KB  first/idle height 1.04
+OK spare-key/special: 471x282 file, 537x321 on stage, 20f 800ms (source 3600ms), 164 KB  first/idle height 0.93
+OK spare-key/dead: 536x282 file, 672x353 on stage, 22f 870ms (source 870ms), 158 KB  first/idle height 1.07
+OK last-slide/idle: 312x243 file, 296x231 on stage, 12f 2020ms (source 2020ms), 158 KB
+OK last-slide/walk: 376x296 file, 358x282 on stage, 9f 1340ms (source 1340ms), 157 KB  first/idle height 1.26
+OK last-slide/attack: 279x320 file, 300x344 on stage, 18f 700ms (source 1320ms), 154 KB  first/idle height 0.94
+OK last-slide/dead: 622x320 file, 3165x1628 on stage, 48f 3675ms (source 7350ms), 125 KB  first/idle height 0.50
+OK last-slide-hot/idle: 408x254 file, 440x274 on stage, 12f 2020ms (source 2020ms), 162 KB
+OK last-slide-hot/walk: 285x211 file, 412x304 on stage, 17f 1340ms (source 1340ms), 162 KB  first/idle height 1.01
+OK last-slide-hot/attack: 276x211 file, 722x552 on stage, 24f 2400ms (source 13460ms), 156 KB  first/idle height 0.35
+OK last-slide-hot/dead: 275x320 file, 1135x1320 on stage, 48f 6127ms (source 18380ms), 155 KB  first/idle height 0.25
+OK lullaby-box/idle: 268x224 file, 289x242 on stage, 24f 3000ms (source 3000ms), 153 KB
+OK lullaby-box/walk: 214x179 file, 307x258 on stage, 45f 1800ms (source 1800ms), 161 KB  first/idle height 0.94
+OK lullaby-box/attack: 382x320 file, 397x332 on stage, 24f 950ms (source 4200ms), 164 KB  first/idle height 0.98
+OK lullaby-box/special: 404x265 file, 436x286 on stage, 15f 1400ms (source 900ms), 164 KB  first/idle height 1.09
+OK lullaby-box/dead: 211x191 file, 304x275 on stage, 45f 1800ms (source 1800ms), 162 KB  first/idle height 1.00
+OK running-fare/idle: 123x224 file, 133x243 on stage, 48f 2160ms (source 2160ms), 164 KB
+OK running-fare/walk: 133x230 file, 143x248 on stage, 48f 2250ms (source 2250ms), 163 KB  first/idle height 0.89
+OK running-fare/attack: 232x210 file, 220x199 on stage, 21f 850ms (source 4950ms), 128 KB  first/idle height 0.80
+OK running-fare/dead: 343x270 file, 327x257 on stage, 24f 1000ms, 163 KB  first/idle height 1.00
+OK overpacked-1/idle: 149x154 file, 142x146 on stage, 45f 1800ms (source 1800ms), 158 KB
+OK overpacked-1/walk: 166x158 file, 158x150 on stage, 22f 900ms (source 900ms), 121 KB  first/idle height 0.95
+OK overpacked-1/attack: 169x177 file, 160x168 on stage, 15f 600ms (source 900ms), 97 KB  first/idle height 1.00
+OK overpacked-1/dead: 178x153 file, 170x146 on stage, 26f 1100ms, 115 KB  first/idle height 1.00
+OK overpacked-2/idle: 287x179 file, 359x224 on stage, 22f 1800ms, 159 KB
+OK overpacked-2/walk: 325x197 file, 406x246 on stage, 22f 900ms (source 900ms), 156 KB  first/idle height 1.01
+OK overpacked-2/attack: 285x243 file, 357x304 on stage, 20f 800ms (source 2400ms), 163 KB  first/idle height 1.03
+OK overpacked-2/dead: 346x176 file, 432x220 on stage, 26f 1100ms, 164 KB  first/idle height 1.00
+OK overpacked-3/idle: 491x238 file, 615x298 on stage, 11f 1800ms, 156 KB
+OK overpacked-3/walk: 635x320 file, 653x330 on stage, 9f 720ms (source 720ms), 163 KB  first/idle height 1.01
+OK overpacked-3/attack: 294x211 file, 672x481 on stage, 25f 1000ms (source 1050ms), 159 KB  first/idle height 0.99
+OK overpacked-3/dead: 687x270 file, 742x292 on stage, 13f 1100ms, 164 KB  first/idle height 1.00
+OK second-chair/idle: 200x189 file, 252x239 on stage, 22f 1800ms, 152 KB
+OK second-chair/walk: 203x196 file, 256x248 on stage, 14f 720ms, 119 KB  first/idle height 1.00
+OK second-chair/attack: 278x203 file, 351x256 on stage, 18f 750ms, 131 KB  first/idle height 1.00
+OK second-chair/dead: 240x185 file, 303x234 on stage, 26f 1100ms, 131 KB  first/idle height 1.00
+OK second-chair-open/idle: 145x299 file, 138x284 on stage, 22f 1800ms, 160 KB
+OK second-chair-open/walk: 155x305 file, 147x290 on stage, 14f 720ms, 148 KB  first/idle height 1.00
+OK second-chair-open/attack: 165x204 file, 238x294 on stage, 31f 1300ms, 164 KB  first/idle height 1.00
+OK second-chair-open/special: 142x320 file, 137x308 on stage, 14f 600ms, 124 KB  first/idle height 1.00
+OK second-chair-open/dead: 310x258 file, 335x279 on stage, 24f 1000ms, 158 KB  first/idle height 1.00
+OK dead-air/idle: 252x313 file, 240x298 on stage, 12f 4200ms (source 4200ms), 162 KB
+OK dead-air/walk: 252x313 file, 240x298 on stage, 12f 4200ms (source 4200ms), 162 KB  first/idle height 1.00
+OK dead-air/attack: 199x205 file, 286x296 on stage, 19f 750ms (source 1800ms), 163 KB  first/idle height 1.00
+OK dead-air/special: 248x211 file, 736x627 on stage, 30f 1600ms (source 900ms), 157 KB  first/idle height 1.00
+OK dead-air/dead: 469x282 file, 909x547 on stage, 24f 2250ms (source 2250ms), 158 KB  first/idle height 0.80
+OK stray-mitten/idle: 60x96 file, 57x91 on stage, 22f 1800ms, 42 KB
+OK stray-mitten/walk: 66x97 file, 62x92 on stage, 22f 900ms (source 900ms), 47 KB  first/idle height 1.00
+OK stray-mitten/attack: 88x97 file, 84x92 on stage, 12f 500ms, 26 KB  first/idle height 1.00
+OK stray-mitten/dead: 119x94 file, 113x90 on stage, 24f 1000ms, 50 KB  first/idle height 1.00
+
+sprites 10.12 MB, all of /public 11.81 MB of 15 MB
