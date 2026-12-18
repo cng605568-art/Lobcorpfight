@@ -76,6 +76,7 @@ To change a sprite, edit the `IMPORT` map in `scripts/wiki-sprites.py` and run t
 | Mode | What it does |
 | --- | --- |
 | `discover` | Commits numbered preview sheets of every wiki file for each Abnormality to `tools/wiki-preview/` |
+| `categories` | Lists the wiki's two sprite-animation categories and previews files whose names match no known Abnormality |
 | `import` | Rebuilds `public/sprites` and `sprites.json` from the `IMPORT` map, keeping each clip under 190 KB and `/public` under 15 MB |
 
 It runs in GitHub Actions because it needs to reach the wiki. Pushing to a `sprites/*` branch with `[wiki:discover]` or `[wiki:import]` in the commit message runs it too.
