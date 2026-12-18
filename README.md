@@ -36,7 +36,7 @@ Keyboard shortcuts: **Space** starts, **R** replays, **C** toggles Cinema mode, 
 
 | Slot | Abnormality | Risk |
 | --- | --- | --- |
-| 01 | Punishing Bird | TETH |
+| 01 | Punishing Bird | ZAYIN |
 | 02 | Scorched Girl | TETH |
 | 03 | Der Freischütz | HE |
 | 04 | Funeral of the Dead Butterflies | HE |
@@ -45,7 +45,7 @@ Keyboard shortcuts: **Space** starts, **R** replays, **C** toggles Cinema mode, 
 | 07 | Queen of Hatred | WAW |
 | 08 | Big Bird | WAW |
 | 09 | Judgement Bird | WAW |
-| 10 | Mountain of Smiling Bodies | ALEPH |
+| 10 | Mountain of Smiling Bodies | WAW |
 | 11 | Nothing There | ALEPH |
 | 12 | Blue Star | ALEPH |
 
@@ -61,7 +61,9 @@ Keyboard shortcuts: **Space** starts, **R** replays, **C** toggles Cinema mode, 
 | `src/data/clips.json` | Animation clip timing and hit frames |
 | `scripts/prep-assets.py` | Local asset compression utility |
 
-The existing simulation loop, replay behavior, Cinema mode, sprite renderer, and asset compression script are preserved. The original fighter IDs, form sprite keys, clip keys, and the combat engine's internal damage channel IDs remain stable for compatibility with existing placeholder assets. RED / WHITE / BLACK / PALE are presentation labels layered over the same four internal damage channels. The facility ledger converts engine events into themed alert text at display time without modifying the seeded event stream.
+The existing simulation loop, replay behavior, Cinema mode, sprite renderer, and asset compression script are preserved. Local sprite locations are documented in `src/data/sprites.json`; each form uses its own `/sprites/<form-id>/` folder with idle, walk, attack, dead, and still WebP files. Existing animation hit-frame timings remain in `src/data/clips.json`. The original fighter IDs, form sprite keys, clip keys, and the combat engine's internal damage channel IDs remain stable for compatibility with existing placeholder assets. RED / WHITE / BLACK / PALE are presentation labels layered over the same four internal damage channels. The facility ledger converts engine events into themed alert text at display time without modifying the seeded event stream.
+
+The sprite path entries in `sprites.json` and `clips.json` document the local folder layout. Animated WebP files carry their own frame durations; `clips.json` keeps the simulation's action durations and hit-frame markers.
 
 ## Copyright and fan-project notice
 

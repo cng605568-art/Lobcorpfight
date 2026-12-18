@@ -1,19 +1,305 @@
 {
-  "clasp":            { "attack": { "dur": 0.5,  "hits": [0.22] }, "special": { "dur": 0.75, "hits": [0.3] } },
-  "ten-past":         { "attack": { "dur": 1.4,  "hits": [1.0] } },
-  "ferrule":          { "attack": { "dur": 1.2,  "hits": [0.78] }, "special": { "dur": 0.65, "hits": [0.25] } },
-  "no-such-address":  { "attack": { "dur": 1.25, "hits": [0.4, 0.54, 0.68, 0.82, 0.96] } },
-  "padlock-nine":     { "attack": { "dur": 0.95, "hits": [0.48] }, "special": { "dur": 1.15, "hits": [0.66] } },
-  "spare-key":        { "attack": { "dur": 0.75, "hits": [0.18, 0.36, 0.54] }, "special": { "dur": 0.8, "hits": [0.4] } },
-  "last-slide":       { "attack": { "dur": 0.7,  "hits": [0.35] } },
-  "last-slide-hot":   { "attack": { "dur": 2.4,  "hits": [0.8] } },
-  "lullaby-box":      { "attack": { "dur": 0.95, "hits": [0.5] }, "special": { "dur": 1.4, "hits": [0.7] } },
-  "running-fare":     { "attack": { "dur": 0.85, "hits": [0.42] } },
-  "overpacked-1":     { "attack": { "dur": 0.6,  "hits": [0.3] } },
-  "overpacked-2":     { "attack": { "dur": 0.8,  "hits": [0.4] } },
-  "overpacked-3":     { "attack": { "dur": 1.0,  "hits": [0.55] } },
-  "second-chair":     { "attack": { "dur": 0.75, "hits": [0.36] } },
-  "second-chair-open":{ "attack": { "dur": 1.3,  "hits": [0.8] }, "special": { "dur": 0.6, "hits": [0.25] } },
-  "dead-air":         { "attack": { "dur": 0.75, "hits": [0.36] }, "special": { "dur": 1.6, "hits": [0.85] } },
-  "stray-mitten":     { "attack": { "dur": 0.5,  "hits": [0.25] } }
+  "clasp": {
+    "attack": {
+      "dur": 0.5,
+      "hits": [
+        0.22
+      ]
+    },
+    "special": {
+      "dur": 0.75,
+      "hits": [
+        0.3
+      ]
+    },
+    "_files": {
+      "idle": "/sprites/clasp/idle.webp",
+      "walk": "/sprites/clasp/walk.webp",
+      "attack": "/sprites/clasp/attack.webp",
+      "dead": "/sprites/clasp/dead.webp",
+      "still": "/sprites/clasp/still.webp"
+    }
+  },
+  "ten-past": {
+    "attack": {
+      "dur": 1.4,
+      "hits": [
+        1
+      ]
+    },
+    "_files": {
+      "idle": "/sprites/ten-past/idle.webp",
+      "walk": "/sprites/ten-past/walk.webp",
+      "attack": "/sprites/ten-past/attack.webp",
+      "dead": "/sprites/ten-past/dead.webp",
+      "still": "/sprites/ten-past/still.webp"
+    }
+  },
+  "ferrule": {
+    "attack": {
+      "dur": 1.2,
+      "hits": [
+        0.78
+      ]
+    },
+    "special": {
+      "dur": 0.65,
+      "hits": [
+        0.25
+      ]
+    },
+    "_files": {
+      "idle": "/sprites/ferrule/idle.webp",
+      "walk": "/sprites/ferrule/walk.webp",
+      "attack": "/sprites/ferrule/attack.webp",
+      "dead": "/sprites/ferrule/dead.webp",
+      "still": "/sprites/ferrule/still.webp"
+    }
+  },
+  "no-such-address": {
+    "attack": {
+      "dur": 1.25,
+      "hits": [
+        0.4,
+        0.54,
+        0.68,
+        0.82,
+        0.96
+      ]
+    },
+    "_files": {
+      "idle": "/sprites/no-such-address/idle.webp",
+      "walk": "/sprites/no-such-address/walk.webp",
+      "attack": "/sprites/no-such-address/attack.webp",
+      "dead": "/sprites/no-such-address/dead.webp",
+      "still": "/sprites/no-such-address/still.webp"
+    }
+  },
+  "padlock-nine": {
+    "attack": {
+      "dur": 0.95,
+      "hits": [
+        0.48
+      ]
+    },
+    "special": {
+      "dur": 1.15,
+      "hits": [
+        0.66
+      ]
+    },
+    "_files": {
+      "idle": "/sprites/padlock-nine/idle.webp",
+      "walk": "/sprites/padlock-nine/walk.webp",
+      "attack": "/sprites/padlock-nine/attack.webp",
+      "dead": "/sprites/padlock-nine/dead.webp",
+      "still": "/sprites/padlock-nine/still.webp"
+    }
+  },
+  "spare-key": {
+    "attack": {
+      "dur": 0.75,
+      "hits": [
+        0.18,
+        0.36,
+        0.54
+      ]
+    },
+    "special": {
+      "dur": 0.8,
+      "hits": [
+        0.4
+      ]
+    },
+    "_files": {
+      "idle": "/sprites/spare-key/idle.webp",
+      "walk": "/sprites/spare-key/walk.webp",
+      "attack": "/sprites/spare-key/attack.webp",
+      "dead": "/sprites/spare-key/dead.webp",
+      "still": "/sprites/spare-key/still.webp"
+    }
+  },
+  "last-slide": {
+    "attack": {
+      "dur": 0.7,
+      "hits": [
+        0.35
+      ]
+    },
+    "_files": {
+      "idle": "/sprites/last-slide/idle.webp",
+      "walk": "/sprites/last-slide/walk.webp",
+      "attack": "/sprites/last-slide/attack.webp",
+      "dead": "/sprites/last-slide/dead.webp",
+      "still": "/sprites/last-slide/still.webp"
+    }
+  },
+  "last-slide-hot": {
+    "attack": {
+      "dur": 2.4,
+      "hits": [
+        0.8
+      ]
+    },
+    "_files": {
+      "idle": "/sprites/last-slide-hot/idle.webp",
+      "walk": "/sprites/last-slide-hot/walk.webp",
+      "attack": "/sprites/last-slide-hot/attack.webp",
+      "dead": "/sprites/last-slide-hot/dead.webp",
+      "still": "/sprites/last-slide-hot/still.webp"
+    }
+  },
+  "lullaby-box": {
+    "attack": {
+      "dur": 0.95,
+      "hits": [
+        0.5
+      ]
+    },
+    "special": {
+      "dur": 1.4,
+      "hits": [
+        0.7
+      ]
+    },
+    "_files": {
+      "idle": "/sprites/lullaby-box/idle.webp",
+      "walk": "/sprites/lullaby-box/walk.webp",
+      "attack": "/sprites/lullaby-box/attack.webp",
+      "dead": "/sprites/lullaby-box/dead.webp",
+      "still": "/sprites/lullaby-box/still.webp"
+    }
+  },
+  "running-fare": {
+    "attack": {
+      "dur": 0.85,
+      "hits": [
+        0.42
+      ]
+    },
+    "_files": {
+      "idle": "/sprites/running-fare/idle.webp",
+      "walk": "/sprites/running-fare/walk.webp",
+      "attack": "/sprites/running-fare/attack.webp",
+      "dead": "/sprites/running-fare/dead.webp",
+      "still": "/sprites/running-fare/still.webp"
+    }
+  },
+  "overpacked-1": {
+    "attack": {
+      "dur": 0.6,
+      "hits": [
+        0.3
+      ]
+    },
+    "_files": {
+      "idle": "/sprites/overpacked-1/idle.webp",
+      "walk": "/sprites/overpacked-1/walk.webp",
+      "attack": "/sprites/overpacked-1/attack.webp",
+      "dead": "/sprites/overpacked-1/dead.webp",
+      "still": "/sprites/overpacked-1/still.webp"
+    }
+  },
+  "overpacked-2": {
+    "attack": {
+      "dur": 0.8,
+      "hits": [
+        0.4
+      ]
+    },
+    "_files": {
+      "idle": "/sprites/overpacked-2/idle.webp",
+      "walk": "/sprites/overpacked-2/walk.webp",
+      "attack": "/sprites/overpacked-2/attack.webp",
+      "dead": "/sprites/overpacked-2/dead.webp",
+      "still": "/sprites/overpacked-2/still.webp"
+    }
+  },
+  "overpacked-3": {
+    "attack": {
+      "dur": 1,
+      "hits": [
+        0.55
+      ]
+    },
+    "_files": {
+      "idle": "/sprites/overpacked-3/idle.webp",
+      "walk": "/sprites/overpacked-3/walk.webp",
+      "attack": "/sprites/overpacked-3/attack.webp",
+      "dead": "/sprites/overpacked-3/dead.webp",
+      "still": "/sprites/overpacked-3/still.webp"
+    }
+  },
+  "second-chair": {
+    "attack": {
+      "dur": 0.75,
+      "hits": [
+        0.36
+      ]
+    },
+    "_files": {
+      "idle": "/sprites/second-chair/idle.webp",
+      "walk": "/sprites/second-chair/walk.webp",
+      "attack": "/sprites/second-chair/attack.webp",
+      "dead": "/sprites/second-chair/dead.webp",
+      "still": "/sprites/second-chair/still.webp"
+    }
+  },
+  "second-chair-open": {
+    "attack": {
+      "dur": 1.3,
+      "hits": [
+        0.8
+      ]
+    },
+    "special": {
+      "dur": 0.6,
+      "hits": [
+        0.25
+      ]
+    },
+    "_files": {
+      "idle": "/sprites/second-chair-open/idle.webp",
+      "walk": "/sprites/second-chair-open/walk.webp",
+      "attack": "/sprites/second-chair-open/attack.webp",
+      "dead": "/sprites/second-chair-open/dead.webp",
+      "still": "/sprites/second-chair-open/still.webp"
+    }
+  },
+  "dead-air": {
+    "attack": {
+      "dur": 0.75,
+      "hits": [
+        0.36
+      ]
+    },
+    "special": {
+      "dur": 1.6,
+      "hits": [
+        0.85
+      ]
+    },
+    "_files": {
+      "idle": "/sprites/dead-air/idle.webp",
+      "walk": "/sprites/dead-air/walk.webp",
+      "attack": "/sprites/dead-air/attack.webp",
+      "dead": "/sprites/dead-air/dead.webp",
+      "still": "/sprites/dead-air/still.webp"
+    }
+  },
+  "stray-mitten": {
+    "attack": {
+      "dur": 0.5,
+      "hits": [
+        0.25
+      ]
+    },
+    "_files": {
+      "idle": "/sprites/stray-mitten/idle.webp",
+      "walk": "/sprites/stray-mitten/walk.webp",
+      "attack": "/sprites/stray-mitten/attack.webp",
+      "dead": "/sprites/stray-mitten/dead.webp",
+      "still": "/sprites/stray-mitten/still.webp"
+    }
+  }
 }

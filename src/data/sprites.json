@@ -1,70 +1,441 @@
 {
   "clasp": {
-    "w": 340,
-    "h": 230
+    "w": 363,
+    "h": 320,
+    "path": "/sprites/clasp",
+    "files": {
+      "idle": "/sprites/clasp/idle.webp",
+      "walk": "/sprites/clasp/walk.webp",
+      "attack": "/sprites/clasp/attack.webp",
+      "dead": "/sprites/clasp/dead.webp",
+      "still": "/sprites/clasp/still.webp"
+    },
+    "wiki_import": {
+      "idle": {
+        "file": "File:Punishing Bird Idle Sprite.png",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3APunishing_Bird_Idle_Sprite.png",
+        "width": 363,
+        "height": 320,
+        "frames": 1,
+        "duration_ms": 100,
+        "webp_bytes": 9382
+      }
+    }
   },
   "ten-past": {
-    "w": 260,
-    "h": 220
+    "w": 189,
+    "h": 320,
+    "path": "/sprites/ten-past",
+    "files": {
+      "idle": "/sprites/ten-past/idle.webp",
+      "walk": "/sprites/ten-past/walk.webp",
+      "attack": "/sprites/ten-past/attack.webp",
+      "dead": "/sprites/ten-past/dead.webp",
+      "still": "/sprites/ten-past/still.webp"
+    },
+    "wiki_import": {
+      "idle": {
+        "file": "File:Scorched Girl Idle Sprite.png",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AScorched_Girl_Idle_Sprite.png",
+        "width": 189,
+        "height": 320,
+        "frames": 1,
+        "duration_ms": 100,
+        "webp_bytes": 16354
+      }
+    }
   },
   "ferrule": {
     "w": 440,
-    "h": 310
+    "h": 310,
+    "path": "/sprites/ferrule",
+    "files": {
+      "idle": "/sprites/ferrule/idle.webp",
+      "walk": "/sprites/ferrule/walk.webp",
+      "attack": "/sprites/ferrule/attack.webp",
+      "dead": "/sprites/ferrule/dead.webp",
+      "still": "/sprites/ferrule/still.webp"
+    }
   },
   "no-such-address": {
-    "w": 340,
-    "h": 290
+    "w": 250,
+    "h": 320,
+    "path": "/sprites/no-such-address",
+    "files": {
+      "idle": "/sprites/no-such-address/idle.webp",
+      "walk": "/sprites/no-such-address/walk.webp",
+      "attack": "/sprites/no-such-address/attack.webp",
+      "dead": "/sprites/no-such-address/dead.webp",
+      "still": "/sprites/no-such-address/still.webp"
+    },
+    "wiki_import": {
+      "walk": {
+        "file": "File:The Funeral of the Dead Butterflies Walking Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Funeral_of_the_Dead_Butterflies_Walking_Animation.gif",
+        "width": 192,
+        "height": 320,
+        "frames": 27,
+        "duration_ms": 1350,
+        "webp_bytes": 280746
+      },
+      "idle": {
+        "file": "File:The Funeral of the Dead Butterflies Idle Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Funeral_of_the_Dead_Butterflies_Idle_Animation.gif",
+        "width": 250,
+        "height": 320,
+        "frames": 40,
+        "duration_ms": 2000,
+        "webp_bytes": 276902
+      },
+      "dead": {
+        "file": "File:The Funeral of the Dead Butterflies Defeat Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Funeral_of_the_Dead_Butterflies_Defeat_Animation.gif",
+        "width": 328,
+        "height": 320,
+        "frames": 120,
+        "duration_ms": 6000,
+        "webp_bytes": 265502
+      }
+    }
   },
   "padlock-nine": {
     "w": 560,
-    "h": 320
+    "h": 320,
+    "path": "/sprites/padlock-nine",
+    "files": {
+      "idle": "/sprites/padlock-nine/idle.webp",
+      "walk": "/sprites/padlock-nine/walk.webp",
+      "attack": "/sprites/padlock-nine/attack.webp",
+      "dead": "/sprites/padlock-nine/dead.webp",
+      "still": "/sprites/padlock-nine/still.webp"
+    }
   },
   "spare-key": {
     "w": 480,
-    "h": 320
+    "h": 320,
+    "path": "/sprites/spare-key",
+    "files": {
+      "idle": "/sprites/spare-key/idle.webp",
+      "walk": "/sprites/spare-key/walk.webp",
+      "attack": "/sprites/spare-key/attack.webp",
+      "dead": "/sprites/spare-key/dead.webp",
+      "still": "/sprites/spare-key/still.webp"
+    },
+    "wiki_import": {
+      "walk": {
+        "file": "File:Bad Wolf-Move.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABad_Wolf-Move.gif",
+        "width": 462,
+        "height": 320,
+        "frames": 15,
+        "duration_ms": 450,
+        "webp_bytes": 182954
+      },
+      "dead": {
+        "file": "File:Bad Wolf-Dead.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABad_Wolf-Dead.gif",
+        "width": 605,
+        "height": 320,
+        "frames": 29,
+        "duration_ms": 870,
+        "webp_bytes": 295736
+      },
+      "attack": {
+        "file": "File:Bad Wolf-Attack bite.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABad_Wolf-Attack_bite.gif",
+        "width": 464,
+        "height": 320,
+        "frames": 50,
+        "duration_ms": 1500,
+        "webp_bytes": 269062
+      }
+    }
   },
   "last-slide": {
     "w": 320,
-    "h": 300
+    "h": 300,
+    "path": "/sprites/last-slide",
+    "files": {
+      "idle": "/sprites/last-slide/idle.webp",
+      "walk": "/sprites/last-slide/walk.webp",
+      "attack": "/sprites/last-slide/attack.webp",
+      "dead": "/sprites/last-slide/dead.webp",
+      "still": "/sprites/last-slide/still.webp"
+    },
+    "wiki_import": {
+      "attack": {
+        "file": "File:The Queen of Hatred Attack 1 Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Attack_1_Animation.gif",
+        "width": 323,
+        "height": 320,
+        "frames": 65,
+        "duration_ms": 1320,
+        "webp_bytes": 272402
+      },
+      "dead": {
+        "file": "File:The Queen of Hatred Defeat Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Defeat_Animation.gif",
+        "width": 623,
+        "height": 320,
+        "frames": 147,
+        "duration_ms": 7350,
+        "webp_bytes": 185334
+      }
+    }
   },
   "last-slide-hot": {
     "w": 360,
-    "h": 320
+    "h": 320,
+    "path": "/sprites/last-slide-hot",
+    "files": {
+      "idle": "/sprites/last-slide-hot/idle.webp",
+      "walk": "/sprites/last-slide-hot/walk.webp",
+      "attack": "/sprites/last-slide-hot/attack.webp",
+      "dead": "/sprites/last-slide-hot/dead.webp",
+      "still": "/sprites/last-slide-hot/still.webp"
+    },
+    "wiki_import": {
+      "dead": {
+        "file": "File:The Queen of Hatred Breaching Defeat Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Queen_of_Hatred_Breaching_Defeat_Animation.gif",
+        "width": 275,
+        "height": 320,
+        "frames": 887,
+        "duration_ms": 18380,
+        "webp_bytes": 264364
+      }
+    }
   },
   "lullaby-box": {
     "w": 360,
-    "h": 320
+    "h": 320,
+    "path": "/sprites/lullaby-box",
+    "files": {
+      "idle": "/sprites/lullaby-box/idle.webp",
+      "walk": "/sprites/lullaby-box/walk.webp",
+      "attack": "/sprites/lullaby-box/attack.webp",
+      "dead": "/sprites/lullaby-box/dead.webp",
+      "still": "/sprites/lullaby-box/still.webp"
+    },
+    "wiki_import": {
+      "attack": {
+        "file": "File:Big Bird Attack Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_Bird_Attack_Animation.gif",
+        "width": 332,
+        "height": 320,
+        "frames": 140,
+        "duration_ms": 4200,
+        "webp_bytes": 275422
+      },
+      "dead": {
+        "file": "File:Big Bird Defeat Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABig_Bird_Defeat_Animation.gif",
+        "width": 330,
+        "height": 320,
+        "frames": 60,
+        "duration_ms": 1800,
+        "webp_bytes": 295630
+      }
+    }
   },
   "running-fare": {
-    "w": 420,
-    "h": 310
+    "w": 175,
+    "h": 320,
+    "path": "/sprites/running-fare",
+    "files": {
+      "idle": "/sprites/running-fare/idle.webp",
+      "walk": "/sprites/running-fare/walk.webp",
+      "attack": "/sprites/running-fare/attack.webp",
+      "dead": "/sprites/running-fare/dead.webp",
+      "still": "/sprites/running-fare/still.webp"
+    },
+    "wiki_import": {
+      "idle": {
+        "file": "File:Judgement Bird Idle Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AJudgement_Bird_Idle_Animation.gif",
+        "width": 175,
+        "height": 320,
+        "frames": 72,
+        "duration_ms": 2160,
+        "webp_bytes": 268664
+      },
+      "walk": {
+        "file": "File:Judgement Bird Moving Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AJudgement_Bird_Moving_Animation.gif",
+        "width": 185,
+        "height": 320,
+        "frames": 75,
+        "duration_ms": 2250,
+        "webp_bytes": 269780
+      },
+      "attack": {
+        "file": "File:Judgement Bird Attack Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AJudgement_Bird_Attack_Animation.gif",
+        "width": 353,
+        "height": 320,
+        "frames": 155,
+        "duration_ms": 4950,
+        "webp_bytes": 268608
+      }
+    }
   },
   "overpacked-1": {
-    "w": 300,
-    "h": 220
+    "w": 313,
+    "h": 289,
+    "path": "/sprites/overpacked-1",
+    "files": {
+      "idle": "/sprites/overpacked-1/idle.webp",
+      "walk": "/sprites/overpacked-1/walk.webp",
+      "attack": "/sprites/overpacked-1/attack.webp",
+      "dead": "/sprites/overpacked-1/dead.webp",
+      "still": "/sprites/overpacked-1/still.webp"
+    },
+    "wiki_import": {
+      "idle": {
+        "file": "File:Mountain of Smiling Bodies Idle Sprite Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMountain_of_Smiling_Bodies_Idle_Sprite_Animation.gif",
+        "width": 313,
+        "height": 289,
+        "frames": 65,
+        "duration_ms": 1950,
+        "webp_bytes": 230910
+      }
+    }
   },
   "overpacked-2": {
-    "w": 400,
-    "h": 290
+    "w": 313,
+    "h": 289,
+    "path": "/sprites/overpacked-2",
+    "files": {
+      "idle": "/sprites/overpacked-2/idle.webp",
+      "walk": "/sprites/overpacked-2/walk.webp",
+      "attack": "/sprites/overpacked-2/attack.webp",
+      "dead": "/sprites/overpacked-2/dead.webp",
+      "still": "/sprites/overpacked-2/still.webp"
+    },
+    "wiki_import": {
+      "idle": {
+        "file": "File:Mountain of Smiling Bodies Idle Sprite Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMountain_of_Smiling_Bodies_Idle_Sprite_Animation.gif",
+        "width": 313,
+        "height": 289,
+        "frames": 65,
+        "duration_ms": 1950,
+        "webp_bytes": 230910
+      }
+    }
   },
   "overpacked-3": {
-    "w": 500,
-    "h": 320
+    "w": 313,
+    "h": 289,
+    "path": "/sprites/overpacked-3",
+    "files": {
+      "idle": "/sprites/overpacked-3/idle.webp",
+      "walk": "/sprites/overpacked-3/walk.webp",
+      "attack": "/sprites/overpacked-3/attack.webp",
+      "dead": "/sprites/overpacked-3/dead.webp",
+      "still": "/sprites/overpacked-3/still.webp"
+    },
+    "wiki_import": {
+      "idle": {
+        "file": "File:Mountain of Smiling Bodies Idle Sprite Animation.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMountain_of_Smiling_Bodies_Idle_Sprite_Animation.gif",
+        "width": 313,
+        "height": 289,
+        "frames": 65,
+        "duration_ms": 1950,
+        "webp_bytes": 230910
+      }
+    }
   },
   "second-chair": {
-    "w": 340,
-    "h": 290
+    "w": 252,
+    "h": 320,
+    "path": "/sprites/second-chair",
+    "files": {
+      "idle": "/sprites/second-chair/idle.webp",
+      "walk": "/sprites/second-chair/walk.webp",
+      "attack": "/sprites/second-chair/attack.webp",
+      "dead": "/sprites/second-chair/dead.webp",
+      "still": "/sprites/second-chair/still.webp"
+    },
+    "wiki_import": {
+      "idle": {
+        "file": "File:Nothing There Stage 2 Breaching Idle Sprite.png",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Stage_2_Breaching_Idle_Sprite.png",
+        "width": 252,
+        "height": 320,
+        "frames": 1,
+        "duration_ms": 100,
+        "webp_bytes": 12390
+      }
+    }
   },
   "second-chair-open": {
-    "w": 700,
-    "h": 320
+    "w": 167,
+    "h": 320,
+    "path": "/sprites/second-chair-open",
+    "files": {
+      "idle": "/sprites/second-chair-open/idle.webp",
+      "walk": "/sprites/second-chair-open/walk.webp",
+      "attack": "/sprites/second-chair-open/attack.webp",
+      "dead": "/sprites/second-chair-open/dead.webp",
+      "still": "/sprites/second-chair-open/still.webp"
+    },
+    "wiki_import": {
+      "idle": {
+        "file": "File:Nothing There Stage 3 Breaching Idle Sprite.png",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Stage_3_Breaching_Idle_Sprite.png",
+        "width": 167,
+        "height": 320,
+        "frames": 1,
+        "duration_ms": 100,
+        "webp_bytes": 13000
+      }
+    }
   },
   "dead-air": {
     "w": 440,
-    "h": 320
+    "h": 320,
+    "path": "/sprites/dead-air",
+    "files": {
+      "idle": "/sprites/dead-air/idle.webp",
+      "walk": "/sprites/dead-air/walk.webp",
+      "attack": "/sprites/dead-air/attack.webp",
+      "dead": "/sprites/dead-air/dead.webp",
+      "still": "/sprites/dead-air/still.webp"
+    },
+    "wiki_import": {
+      "attack": {
+        "file": "File:Blue Star skeleton-Cating attack.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABlue_Star_skeleton-Cating_attack.gif",
+        "width": 353,
+        "height": 320,
+        "frames": 30,
+        "duration_ms": 900,
+        "webp_bytes": 303260
+      },
+      "dead": {
+        "file": "File:Blue Star skeleton-Dead 1.gif",
+        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ABlue_Star_skeleton-Dead_1.gif",
+        "width": 532,
+        "height": 320,
+        "frames": 75,
+        "duration_ms": 2250,
+        "webp_bytes": 247756
+      }
+    }
   },
   "stray-mitten": {
     "w": 190,
-    "h": 124
+    "h": 124,
+    "path": "/sprites/stray-mitten",
+    "files": {
+      "idle": "/sprites/stray-mitten/idle.webp",
+      "walk": "/sprites/stray-mitten/walk.webp",
+      "attack": "/sprites/stray-mitten/attack.webp",
+      "dead": "/sprites/stray-mitten/dead.webp",
+      "still": "/sprites/stray-mitten/still.webp"
+    }
   }
 }

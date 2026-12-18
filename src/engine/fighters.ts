@@ -18,9 +18,9 @@ const form = (sprite: string, hp: number, speed: number, resist: Resistances, bo
 
 export const FIGHTERS: Fighter[] = [
   {
-    id: 'clasp', tag: 1, name: 'Punishing Bird', grade: 'TETH', color: '#e99aa9',
-    found: 'CONTAINMENT: A small bird-like entity with a severe retaliatory response.',
-    trick: 'A deceptively small Abnormality that counters attackers with a sudden, punishing bite.',
+    id: 'clasp', tag: 1, name: 'Punishing Bird', grade: 'ZAYIN', color: '#e99aa9',
+    found: 'ZAYIN: A small, unassuming bird Abnormality. Its beak is far more dangerous than its size suggests.',
+    trick: 'Usually harmless-looking, it retaliates with a sudden bite when struck or provoked.',
     quote: "Small things remember every blow.",
     forms: [form('clasp', 700, 120, r(0.8, 1.2, 1.5, 1), [52, 130, 78], [
       { id: 'nibble', name: 'Peck', kind: 'melee', clip: 'attack', type: 'crush', damage: [5, 9], range: [0, 92], cooldown: 0.5, sfx: 'bite' },
@@ -29,8 +29,8 @@ export const FIGHTERS: Fighter[] = [
   },
   {
     id: 'ten-past', tag: 2, name: 'Scorched Girl', grade: 'TETH', color: '#e99aa9',
-    found: 'CONTAINMENT: A child-shaped, combustible entity that advances before detonating.',
-    trick: 'Walks toward its target, rings its warning, then explodes at the cost of a portion of its own health.',
+    found: 'TETH: A childlike Abnormality that approaches its target before erupting in a powerful explosion.',
+    trick: 'Its warning bell signals an imminent detonation; the blast also damages the Abnormality itself.',
     quote: "A little flame can turn the whole room into ash.",
     forms: [form('ten-past', 780, 150, r(1, 0.5, 1.5, 0.8), [52, 165, 90], [
       { id: 'ring', name: 'Pyroclastic Detonation', kind: 'ring', clip: 'attack', type: 'crush', damage: [400, 480], range: [0, 150], cooldown: 0.5, knock: 170, heavy: true, sfx: 'boom', windupSfx: 'ring' },
@@ -38,8 +38,8 @@ export const FIGHTERS: Fighter[] = [
   },
   {
     id: 'ferrule', tag: 3, name: 'Der Freischütz', grade: 'HE', color: '#e6bd4c',
-    found: 'CONTAINMENT: A long-range marksman whose shot travels through every target in line.',
-    trick: 'Keeps its distance and fires a piercing magical bullet across the entire arena.',
+    found: 'HE: A mysterious gunslinger who offers a powerful shot in exchange for a price.',
+    trick: 'Fires a long-range magical bullet that can pass through multiple targets.',
     quote: "One shot is enough to settle the account.",
     forms: [form('ferrule', 880, 78, r(1.2, 1, 0.2, 1.2), [56, 250, 720], [
       { id: 'tip', name: 'Magic Bullet', kind: 'bolt', clip: 'attack', type: 'crush', damage: [150, 185], range: [190, 1600], cooldown: 2.3, knock: 60, heavy: true, sfx: 'shot' },
@@ -48,8 +48,8 @@ export const FIGHTERS: Fighter[] = [
   },
   {
     id: 'no-such-address', tag: 4, name: 'Funeral of the Dead Butterflies', grade: 'HE', color: '#e6bd4c',
-    found: 'CONTAINMENT: A funeral procession accompanied by a storm of spectral butterflies.',
-    trick: 'Unleashes a repeated butterfly barrage; each strike makes the next volley more dangerous.',
+    found: 'HE: A solemn funeral procession surrounded by pale butterflies and the memory of the departed.',
+    trick: 'Sends waves of spectral butterflies across the arena in a repeated ranged assault.',
     quote: "Carry the departed gently. Their wings are not gentle.",
     forms: [form('no-such-address', 980, 88, r(1, 0.8, 1.8, 0.6), [62, 170, 470], [
       { id: 'volley', name: 'Funeral Procession', kind: 'volley', clip: 'attack', type: 'damp', damage: [21, 28], range: [0, 900], cooldown: 1.2, sfx: 'paper' },
@@ -57,8 +57,8 @@ export const FIGHTERS: Fighter[] = [
   },
   {
     id: 'padlock-nine', tag: 5, name: 'Little Red Riding Hooded Mercenary', grade: 'WAW', color: '#d94b4b',
-    found: 'CONTAINMENT: A mercenary who becomes more dangerous when her designated prey is present.',
-    trick: 'A relentless hunter whose rage rises when Big and Will be Bad Wolf enters the arena.',
+    found: 'WAW: A hired hunter who carries a contract to eliminate the Big and Will be Bad Wolf.',
+    trick: 'Her fixation on her assigned prey makes the encounter especially dangerous when the Wolf appears.',
     quote: "The hunt ends only when the contract is paid.",
     forms: [form('padlock-nine', 2000, 82, r(0.4, 1, 1.5, 1), [72, 235, 165], [
       { id: 'chain', name: 'Bloodhound Slash', kind: 'melee', clip: 'attack', type: 'crush', damage: [84, 104], range: [0, 215], cooldown: 0.9, cleave: true, knock: 50, sfx: 'chain' },
@@ -67,8 +67,8 @@ export const FIGHTERS: Fighter[] = [
   },
   {
     id: 'spare-key', tag: 6, name: 'Big and Will be Bad Wolf', grade: 'WAW', color: '#d94b4b',
-    found: 'CONTAINMENT: A fast-moving wolf entity with a sequence of bites, scratches, and a howl.',
-    trick: 'Closes distance quickly, tears at its target, and howls to accelerate its assault.',
+    found: 'WAW: A predatory wolf Abnormality driven by hunger, speed, and an instinct to hunt.',
+    trick: 'Rushes its target with repeated attacks and uses a howl to intensify its assault.',
     quote: "Never mistake hunger for hesitation.",
     forms: [form('spare-key', 1380, 220, r(0.8, 1.2, 1, 0.6), [50, 225, 138], [
       { id: 'stab', name: 'Frenzy', kind: 'melee', clip: 'attack', type: 'crush', damage: [28, 37], range: [0, 172], cooldown: 0.6, sfx: 'stab' },
@@ -77,8 +77,8 @@ export const FIGHTERS: Fighter[] = [
   },
   {
     id: 'last-slide', tag: 7, name: 'Queen of Hatred', grade: 'WAW', color: '#d94b4b',
-    found: 'CONTAINMENT: A teleporting magical girl whose attacks intensify as her condition deteriorates.',
-    trick: 'Teleports away from nearby threats, fires ranged beams, and transforms into a more dangerous state at low health.',
+    found: 'WAW: A magical-girl Abnormality whose desire for justice can collapse into uncontrollable hostility.',
+    trick: 'Uses ranged justice beams and evasive movement; its unstable state makes it increasingly dangerous.',
     quote: "Justice shines brightest when it is about to break.",
     forms: [
       form('last-slide', 1180, 92, r(1.2, 0.5, 1, 1), [64, 200, 430], [
@@ -91,8 +91,8 @@ export const FIGHTERS: Fighter[] = [
   },
   {
     id: 'lullaby-box', tag: 8, name: 'Big Bird', grade: 'WAW', color: '#d94b4b',
-    found: 'CONTAINMENT: A gigantic bird whose gaze lulls its target before it closes in.',
-    trick: 'Enchants and stuns an opponent, then advances for a devastating bite.',
+    found: 'WAW: A colossal bird Abnormality associated with a forest, a lantern, and an unnerving gaze.',
+    trick: 'Its hypnotic gaze can leave a target vulnerable before it moves in to attack.',
     quote: "Keep your eyes open. The forest is watching.",
     forms: [form('lullaby-box', 1720, 96, r(0.9, 0.2, 1.3, 1), [68, 215, 122], [
       { id: 'sing', name: 'Hypnotic Gaze', kind: 'lull', clip: 'special', type: 'static', damage: [24, 32], range: [0, 620], cooldown: 7, stun: 2.6, sfx: 'lullaby' },
@@ -101,17 +101,17 @@ export const FIGHTERS: Fighter[] = [
   },
   {
     id: 'running-fare', tag: 9, name: 'Judgement Bird', grade: 'WAW', color: '#d94b4b',
-    found: 'CONTAINMENT: A judicial entity that weighs its target and inflicts escalating PALE damage.',
-    trick: 'Its verdict scales with accumulated marks, turning each judgment into a heavier sentence.',
+    found: 'WAW: A judge-like bird Abnormality that weighs its subject before delivering a sentence.',
+    trick: 'Its judgment grows more dangerous as the target accumulates marks.',
     quote: "Every sin has weight. Every weight has a verdict.",
     forms: [form('running-fare', 1950, 145, r(1, 1, 0.8, -0.5), [66, 220, 170], [
       { id: 'lash', name: 'Weight of Sin', kind: 'melee', clip: 'attack', type: 'toll', damage: [22, 30], range: [0, 215], cooldown: 0.85, sfx: 'fare' },
     ])],
   },
   {
-    id: 'overpacked', tag: 10, name: 'Mountain of Smiling Bodies', grade: 'ALEPH', color: '#9868c7',
-    found: 'CONTAINMENT: A mass of bodies that consumes remains and grows with every meal.',
-    trick: 'Consumes fallen units and spawned Clerks to heal, grow, and become a larger threat.',
+    id: 'overpacked', tag: 10, name: 'Mountain of Smiling Bodies', grade: 'WAW', color: '#9868c7',
+    found: 'WAW: A grotesque mass formed from many bodies, growing larger as it consumes its surroundings.',
+    trick: 'Consumes fallen units and Clerks to recover and advance through increasingly dangerous forms.',
     quote: "Nothing is lost after it has been swallowed.",
     forms: [
       form('overpacked-1', 1450, 160, r(0.8, 1, 0.3, 1.3), [58, 130, 95], [
@@ -127,8 +127,8 @@ export const FIGHTERS: Fighter[] = [
   },
   {
     id: 'second-chair', tag: 11, name: 'Nothing There', grade: 'ALEPH', color: '#9868c7',
-    found: 'CONTAINMENT: An adaptive organism that progresses from a sealed egg-like shell to a wolfish form and a humanoid slasher.',
-    trick: 'Its outer shell gives way as it evolves; the final form attacks with overwhelming, heavy strikes.',
+    found: 'ALEPH: A highly adaptive organism that imitates familiar forms before revealing its true nature.',
+    trick: 'Changes form as the encounter progresses, ending in a powerful humanoid form with devastating attacks.',
     quote: "One more face. One more goodbye.",
     forms: [
       form('second-chair', 820, 88, r(0.7, 1, 1, 1), [58, 205, 100], [
@@ -142,8 +142,8 @@ export const FIGHTERS: Fighter[] = [
   },
   {
     id: 'dead-air', tag: 12, name: 'Blue Star', grade: 'ALEPH', color: '#9868c7',
-    found: 'CONTAINMENT: A distant cosmic presence that periodically sends a pulse through the whole arena.',
-    trick: 'Emits a periodic, arena-wide wave that reaches every opponent regardless of distance.',
+    found: 'ALEPH: A vast, star-like presence that calls to living beings and emits a devastating wave.',
+    trick: 'Its call reaches across the entire arena, followed by a pulse that threatens every target.',
     quote: "All things return to the same distant star.",
     forms: [form('dead-air', 2700, 66, r(1, -0.5, 0.7, 0.5), [86, 245, 210], [
       { id: 'broadcast', name: 'Blue Star Pulse', kind: 'pulse', clip: 'special', type: 'static', damage: [120, 145], range: [0, 1600], cooldown: 3.6, heavy: true, sfx: 'pulse' },
