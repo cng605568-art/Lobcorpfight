@@ -37,7 +37,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install image tools
-        run: python -m pip install --upgrade Pillow requests
+        run: python -m pip install --upgrade Pillow requests numpy
 
       - name: Pick mode
         id: mode

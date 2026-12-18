@@ -12,6 +12,19 @@ import sizes from '../data/sprites.json'
  *    rewritten before the blob is made.
  */
 export const spriteSize = (sprite: string) => (sizes as Record<string, { w: number; h: number }>)[sprite]
+
+/**
+ * Where and how big one clip is drawn: w × h stage pixels, with the point (ax, ay) inside
+ * the image placed on the unit's feet. flip marks art that faces left.
+ * Clips without an entry fall back to the form's box with the feet at its bottom centre.
+ */
+export type ClipBox = { w: number; h: number; ax: number; ay: number; flip?: boolean }
+type SpriteEntry = { w: number; h: number; clips?: Partial<Record<Clip, ClipBox>> }
+export const PAD_BOTTOM = 22 // empty pixels under the feet in the older hand-made sprites
+export const clipBox = (sprite: string, clip: Clip): ClipBox => {
+  const s = (sizes as Record<string, SpriteEntry>)[sprite]
+  return s.clips?.[clip] ?? s.clips?.idle ?? { w: s.w, h: s.h, ax: s.w / 2, ay: s.h - PAD_BOTTOM }
+}
 export const stillUrl = (f: Fighter, form = 0) => `/sprites/${f.forms[form].sprite}/still.webp`
 
 /** Divides every frame duration in an animated WebP by `speed`. */

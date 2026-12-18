@@ -2,16 +2,15 @@ import { ARENA, type Battle } from '../engine/battle'
 import { DAMAGE } from '../engine/fighters'
 import type { Alarm, BattleEvent, Clip, DamageType, Projectile, Unit } from '../engine/types'
 import { audio } from './audio'
-import { spriteSize, sprites } from './sprites'
+import { clipBox, sprites } from './sprites'
 
 /** World is 1600x900. Feet rest on this line. */
 const FLOOR = 742
 const BOTTOM = 852
-const PAD_BOTTOM = 22 // empty pixels under the feet in every sprite
 const MAX_NUMBERS = 36
 const calm = matchMedia('(prefers-reduced-motion: reduce)')
 
-interface Actor { root: HTMLDivElement; flip: HTMLDivElement; img: HTMLImageElement; bar: HTMLDivElement; fill: HTMLDivElement; aura: HTMLDivElement; zzz: HTMLDivElement; sprite: string; clip: Clip | ''; seq: number; speed: number; once: string | null; beam: HTMLDivElement | null }
+interface Actor { root: HTMLDivElement; flip: HTMLDivElement; img: HTMLImageElement; bar: HTMLDivElement; fill: HTMLDivElement; aura: HTMLDivElement; zzz: HTMLDivElement; sprite: string; clip: Clip | ''; seq: number; speed: number; once: string | null; beam: HTMLDivElement | null; dir: number }
 
 const el = (cls: string, parent?: HTMLElement) => { const d = document.createElement('div'); d.className = cls; parent?.append(d); return d }
 const px = (n: number) => `${n.toFixed(1)}px`
@@ -89,7 +88,7 @@ export class StageView {
   }
 
   private drawUnit(u: Unit, b: Battle) {
-    const form = b.form(u), size = spriteSize(form.sprite)
+    const form = b.form(u)
     let a = this.actors.get(u.uid)
     if (!a) {
       const root = el(`actor${u.fodder ? ' is-mitten' : ''}`, this.actorsEl)
@@ -99,17 +98,16 @@ export class StageView {
       if (u.tint) img.style.filter = `hue-rotate(${u.tint * 68}deg)`
       const zzz = el('zzz', root); zzz.innerHTML = '<i>z</i><i>z</i><i>z</i>'
       const bar = el('bar', root), fill = el('bar-fill', bar)
-      a = { root, flip, img, bar, fill, aura, zzz, sprite: '', clip: '', seq: -1, speed: 0, once: null, beam: null }
+      a = { root, flip, img, bar, fill, aura, zzz, sprite: '', clip: '', seq: -1, speed: 0, once: null, beam: null, dir: 1 }
       this.actors.set(u.uid, a)
     }
     if (a.sprite !== form.sprite || a.clip !== u.clip || a.seq !== u.clipSeq || a.speed !== this.speed) this.swap(a, u, form.sprite)
     const y = FLOOR + u.lane
     a.root.style.transform = `translate3d(${px(u.x)},${px(y)},0)`
     a.root.style.zIndex = String(100 + Math.round(u.lane) + (u.alive ? 0 : -40))
-    a.flip.style.transform = `scaleX(${u.facing})`
+    a.flip.style.transform = `scaleX(${u.facing * a.dir})`
     if (a.img.dataset.s !== form.sprite) {
-      a.img.dataset.s = form.sprite; a.img.width = size.w; a.img.height = size.h
-      a.flip.style.left = px(-size.w / 2); a.flip.style.top = px(-(size.h - PAD_BOTTOM)); a.flip.style.width = px(size.w); a.flip.style.height = px(size.h)
+      a.img.dataset.s = form.sprite
       a.root.style.setProperty('--r', px(form.radius * 1.5)); a.root.style.setProperty('--h', px(form.height))
     }
     a.aura.dataset.mood = u.rage ? 'rage' : u.haste > 0 ? 'haste' : u.angry > 0 ? 'rage' : ''
@@ -134,6 +132,11 @@ export class StageView {
     if (a.sprite === sprite && a.clip === u.clip && a.seq === u.clipSeq && s.once) { URL.revokeObjectURL(s.url); a.speed = this.speed; return }
     const old = a.once
     a.img.src = s.url
+    // Each clip has its own size and foot point, so nothing gets stretched into a shared box.
+    const box = clipBox(sprite, u.clip), f = a.flip.style
+    a.img.width = box.w; a.img.height = box.h
+    f.left = px(-box.ax); f.top = px(-box.ay); f.width = px(box.w); f.height = px(box.h); f.transformOrigin = `${px(box.ax)} 0`
+    a.dir = box.flip ? -1 : 1
     if (old) setTimeout(() => URL.revokeObjectURL(old), 400)
     a.once = s.once ? s.url : null
     a.sprite = sprite; a.clip = u.clip; a.seq = u.clipSeq; a.speed = this.speed
