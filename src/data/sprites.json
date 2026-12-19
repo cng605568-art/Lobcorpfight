@@ -245,8 +245,8 @@
     }
   },
   "no-such-address": {
-    "w": 135,
-    "h": 174,
+    "w": 155,
+    "h": 199,
     "path": "/sprites/no-such-address",
     "files": {
       "idle": "/sprites/no-such-address/idle.webp",
@@ -257,61 +257,66 @@
     },
     "clips": {
       "idle": {
-        "w": 146.6,
-        "h": 188.3,
-        "ax": 82.3,
-        "ay": 187.4
+        "w": 147.4,
+        "h": 188.8,
+        "ax": 82.4,
+        "ay": 187.9
       },
       "walk": {
-        "w": 117.5,
-        "h": 196.7,
-        "ax": 61.3,
-        "ay": 192.5
+        "w": 118.3,
+        "h": 197.1,
+        "ax": 61.8,
+        "ay": 192.4
       },
       "attack": {
-        "w": 148.0,
-        "h": 209.9,
-        "ax": 83.2,
-        "ay": 208.5
+        "w": 137.0,
+        "h": 188.0,
+        "ax": 63.9,
+        "ay": 187.1
       },
       "dead": {
-        "w": 227.8,
-        "h": 244.7,
-        "ax": 124.4,
-        "ay": 225.5
+        "w": 227.9,
+        "h": 244.8,
+        "ax": 124.1,
+        "ay": 225.6
       }
     },
     "wiki_import": {
       "idle": {
-        "file": "File:The Funeral of the Dead Butterflies Idle Animation.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Funeral_of_the_Dead_Butterflies_Idle_Animation.gif",
-        "frames": 40,
-        "duration_ms": 2000,
-        "webp_bytes": 186926
+        "file": "Spine render of Butterfly.bytes / default",
+        "local_render": "tools/spine-renders/funeral/default.webp",
+        "frames": 24,
+        "duration_ms": 1980,
+        "webp_bytes": 161002
       },
       "walk": {
-        "file": "File:The Funeral of the Dead Butterflies Walking Animation.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Funeral_of_the_Dead_Butterflies_Walking_Animation.gif",
-        "frames": 27,
-        "duration_ms": 1350,
-        "webp_bytes": 171384
+        "file": "Spine render of Butterfly.bytes / walk",
+        "local_render": "tools/spine-renders/funeral/walk.webp",
+        "frames": 24,
+        "duration_ms": 1320,
+        "webp_bytes": 152222
       },
       "attack": {
-        "file": "File:The Funeral of the Dead Butterflies Idle Animation.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Funeral_of_the_Dead_Butterflies_Idle_Animation.gif",
-        "animated_in_code": "cast",
-        "frames": 30,
+        "file": "Spine render of Butterfly.bytes / attack_side_2",
+        "local_render": "tools/spine-renders/funeral/attack_side_2.webp",
+        "trim_ms": [
+          500,
+          2100
+        ],
+        "frames": 31,
         "duration_ms": 1250,
-        "webp_bytes": 193056
+        "webp_bytes": 153528
       },
       "dead": {
-        "file": "File:The Funeral of the Dead Butterflies Defeat Animation.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AThe_Funeral_of_the_Dead_Butterflies_Defeat_Animation.gif",
+        "file": "Spine render of Butterfly.bytes / dead",
+        "local_render": "tools/spine-renders/funeral/dead.webp",
         "frames": 48,
-        "duration_ms": 3000,
-        "webp_bytes": 193572
+        "duration_ms": 2970,
+        "webp_bytes": 189392
       }
-    }
+    },
+    "scale": 0.37835,
+    "idle_first": 493
   },
   "padlock-nine": {
     "w": 140,

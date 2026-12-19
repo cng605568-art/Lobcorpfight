@@ -79,7 +79,18 @@ To change a sprite, edit the `IMPORT` map in `scripts/wiki-sprites.py` and run t
 | `categories` | Lists the wiki's two sprite-animation categories and previews files whose names match no known Abnormality |
 | `import` | Rebuilds `public/sprites` and `sprites.json` from the `IMPORT` map, keeping each clip under 190 KB and `/public` under 15 MB |
 
-It runs in GitHub Actions because it needs to reach the wiki. Pushing to a `sprites/*` branch with `[wiki:discover]` or `[wiki:import]` in the commit message runs it too.
+It runs in GitHub Actions because it needs to reach the wiki.
+
+### Spine renders from the game files
+
+The Funeral of the Dead Butterflies uses renders of his real in-game Spine animations instead of wiki GIFs. `scripts/spine-render.py` renders a Spine 3.6 skeleton ripped from the game (`Butterfly.bytes` with its `.atlas.bytes` and texture) in headless Chrome:
+
+```
+python scripts/spine-render.py path/to/Butterfly.bytes tools/spine-renders/funeral default walk attack_side_2 dead
+python scripts/wiki-sprites.py import --only=no-such-address
+```
+
+The renders stay on your machine (`tools/spine-renders/` is ignored by git); only the finished sprites are committed. A `local` clip whose render isn't present, as in GitHub Actions, keeps the sprite already in the repo, and `--only=` rebuilds just the named forms without touching the rest. Pushing to a `sprites/*` branch with `[wiki:discover]` or `[wiki:import]` in the commit message runs it too.
 
 ## Copyright and fan-project notice
 

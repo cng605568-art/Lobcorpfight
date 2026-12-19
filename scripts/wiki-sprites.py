@@ -241,14 +241,16 @@ LOOPS = {"idle", "walk"}
 #   (attack and special, peaking on the clip's first hit), collapse / sink (dead).
 # Other keys: crop [x0,y0,x1,y1] in source pixels; near_color n keeps only pixels within
 # n px of a coloured one (cuts a black branch away from a bird); trim [start_ms, end_ms];
-# speed (dead clips); first_frame (synth from frame 1 only); match (scale this clip so its
+# speed (dead clips); max_frames; first_frame (synth from frame 1 only); match (scale this clip so its
 # first frame is as tall as the idle's first frame, for files drawn at another size).
 # `tall` is the idle pose's height on stage (about 1.1 x the body height in fighters.ts).
 # `flip` marks art that faces left, since the stage expects art facing right.
+# `local` instead of `file` reads a render made by scripts/spine-render.py from the game's own
+# Spine files; where that render is not on the machine (as in GitHub Actions) the clip already
+# in the repo is kept.
 BIRD = {"file": "Punishing Bird Idle Sprite.png", "crop": [470, 20, 625, 150], "near_color": 2}
 SCORCHED = {"file": "Scorched Girl Idle Sprite.png"}
 FREISCHUTZ = {"file": "Der Freischütz Idle Animation.gif"}
-FUNERAL_IDLE = {"file": "The Funeral of the Dead Butterflies Idle Animation.gif"}
 JUDGEMENT_IDLE = {"file": "Judgement Bird Idle Animation.gif"}
 NT1 = {"file": "Nothing There Idle Sprite.png"}
 NT3 = {"file": "Nothing There Stage 3 Breaching Idle Sprite.png"}
@@ -270,10 +272,13 @@ IMPORT: dict[str, dict] = {
         "idle": FREISCHUTZ, "walk": {**FREISCHUTZ, "synth": "walk"},
         "attack": {**FREISCHUTZ, "synth": "recoil"}, "special": {**FREISCHUTZ, "synth": "lunge"},
         "dead": {**FREISCHUTZ, "synth": "collapse"}}},
+    # Renders of his real Spine animations (Butterfly.bytes from the game files), made with
+    # python scripts/spine-render.py Butterfly.bytes tools/spine-renders/funeral default walk attack_side_2 dead
     "no-such-address": {"tall": 187, "flip": False, "clips": {
-        "idle": FUNERAL_IDLE, "walk": {"file": "The Funeral of the Dead Butterflies Walking Animation.gif"},
-        "attack": {**FUNERAL_IDLE, "synth": "cast"},
-        "dead": {"file": "The Funeral of the Dead Butterflies Defeat Animation.gif", "speed": 2}}},
+        "idle": {"local": "tools/spine-renders/funeral/default.webp", "max_frames": 24},
+        "walk": {"local": "tools/spine-renders/funeral/walk.webp", "max_frames": 24},
+        "attack": {"local": "tools/spine-renders/funeral/attack_side_2.webp", "trim": [500, 2100]},
+        "dead": {"local": "tools/spine-renders/funeral/dead.webp", "speed": 2}}},
     "padlock-nine": {"tall": 258, "flip": False, "clips": {
         "idle": {"file": "LRRHM out idle.gif"}, "walk": {"file": "LRRHM out idle.gif", "synth": "walk"},
         "attack": {"file": "Skeleton-Attack axe.gif"}, "special": {"file": "Skeleton-Attack axe power.gif"},
@@ -334,20 +339,24 @@ def lerp(a, b, u):
 
 
 class Source:
-    """One wiki file, read lazily so 800-frame GIFs never sit in memory whole."""
+    """One wiki file or local render, read lazily so 800-frame GIFs never sit in memory whole."""
 
-    def __init__(self, title: str):
-        self.title = title
-        info = image_info([title])
-        meta = info.get(title) or (next(iter(info.values())) if len(info) == 1 else None)
-        if not meta:
-            raise FileNotFoundError(f"wiki file not found: {title}")
-        self.data = download(meta["url"])
-        with Image.open(io.BytesIO(self.data)) as im:
-            self.durs = []
-            for fr in ImageSequence.Iterator(im):
-                ms = int(fr.info.get("duration", im.info.get("duration", 100)) or 0)
-                self.durs.append(ms if ms > 10 else 100)
+    def __init__(self, key: str):
+        self.title = key
+        if key.startswith("local:"):
+            self.data = (ROOT / key[6:]).read_bytes()
+        else:
+            info = image_info([key])
+            meta = info.get(key) or (next(iter(info.values())) if len(info) == 1 else None)
+            if not meta:
+                raise FileNotFoundError(f"wiki file not found: {key}")
+            self.data = download(meta["url"])
+        self.durs = webp_durations(self.data)
+        if not self.durs:
+            with Image.open(io.BytesIO(self.data)) as im:
+                for fr in ImageSequence.Iterator(im):
+                    ms = int(fr.info.get("duration", im.info.get("duration", 100)) or 0)
+                    self.durs.append(ms if ms > 10 else 100)
         self.size = Image.open(io.BytesIO(self.data)).size
 
     def frames(self, wanted: set[int] | None = None):
@@ -357,13 +366,43 @@ class Source:
                     yield i, fr.convert("RGBA")
 
 
+def webp_durations(data: bytes) -> list[int]:
+    """Frame durations of an animated WebP, read from its ANMF chunks (Pillow 13 no longer
+    reports them). Empty for anything that is not an animated WebP."""
+    if data[:4] != b"RIFF" or data[8:12] != b"WEBP":
+        return []
+    out, pos = [], 12
+    while pos + 8 <= len(data):
+        tag, size = data[pos:pos + 4], int.from_bytes(data[pos + 4:pos + 8], "little")
+        if tag == b"ANMF":
+            ms = int.from_bytes(data[pos + 20:pos + 23], "little")
+            out.append(ms if ms > 10 else 100)
+        pos += 8 + size + (size & 1)
+    return out
+
+
 _SOURCES: dict[str, Source] = {}
 
 
-def source(title: str) -> Source:
-    if title not in _SOURCES:
-        _SOURCES[title] = Source(title)
-    return _SOURCES[title]
+def src_key(spec: dict) -> str:
+    return "local:" + spec["local"] if spec.get("local") else spec["file"]
+
+
+def source(key: str) -> Source:
+    if key not in _SOURCES:
+        _SOURCES[key] = Source(key)
+    return _SOURCES[key]
+
+
+def source_meta(spec: dict) -> dict:
+    """Where a clip came from, for the wiki_import record in sprites.json."""
+    if spec.get("local"):
+        side = (ROOT / spec["local"]).with_suffix(".json")
+        info = json.loads(side.read_text(encoding="utf-8")) if side.exists() else {}
+        return {"file": f"Spine render of {info.get('skeleton', '?')} / {info.get('animation', '?')}",
+                "local_render": spec["local"]}
+    return {"file": "File:" + spec["file"],
+            "source_page": "https://lobotomycorporation.wiki.gg/wiki/" + quote(("File:" + spec["file"]).replace(" ", "_"))}
 
 
 def mask_near_color(im: Image.Image, n: int) -> Image.Image:
@@ -445,7 +484,7 @@ def pick(times: list[int], t: float) -> int:
 def load_clip(spec: dict, first_only: bool = False):
     """Frames of a file inside its trim window, cropped to their content, at working size.
     Returns (frames, durations, crop_box_in_source_px, k = working px per source px, first_h)."""
-    src = source(spec["file"])
+    src = source(src_key(spec))
     idx, durs = window(src.durs, spec)
     if first_only:
         idx, durs = idx[:1], durs[:1]
@@ -457,7 +496,7 @@ def load_clip(spec: dict, first_only: bool = False):
             b2 = bbox(fr, 128)
             first_h = (b2[3] - b2[1]) if b2 else None
     if not box:
-        raise ValueError(f"{spec['file']}: nothing visible")
+        raise ValueError(f"{src_key(spec)}: nothing visible")
     box = (max(0, box[0] - 2), max(0, box[1] - 2), box[2] + 2, box[3] + 2)
     cw, ch = box[2] - box[0], box[3] - box[1]
     k = min(1.0, WORK_MAX[0] / cw, WORK_MAX[1] / ch)
@@ -470,7 +509,7 @@ def sample_file(spec: dict, clip: str, dur_ms: float | None):
     src, idx, durs, box, k, first_h = load_clip(spec)
     total = sum(durs)
     out_total = dur_ms if dur_ms else total / spec.get("speed", 1)
-    n = max(1, min(len(idx), MAX_FRAMES, round(out_total / MIN_FRAME_MS)))
+    n = max(1, min(len(idx), spec.get("max_frames", MAX_FRAMES), round(out_total / MIN_FRAME_MS)))
     rate = total / out_total
     # one-shots end on their last frame; loops wrap
     if clip in LOOPS:
@@ -567,7 +606,7 @@ def pose(kind: str, p: float, peak: float):
 def synth(spec: dict, clip: str, dur_ms: float | None, peak: float):
     """Animates a still (or a looping animation) by moving it around its feet."""
     import numpy as np
-    first_only = spec.get("first_frame") or len(source(spec["file"]).durs) == 1
+    first_only = spec.get("first_frame") or len(source(src_key(spec)).durs) == 1
     frames, durs, box, k, first_h, _ = sample_file({**spec, "speed": 1}, "idle", None) if not first_only else (None,) * 6
     if first_only:
         src, idx, d0, box, k, first_h = load_clip(spec, first_only=True)
@@ -650,7 +689,7 @@ def encode(frames: list[Image.Image], durs: list[int], once: bool, file_h: int) 
 
 def strip(name: str, spec: dict):
     """12 frames across a source clip with their times, for choosing trims."""
-    src = source(spec["file"])
+    src = source(src_key(spec))
     idx, durs = window(src.durs, spec)
     starts, t = [], 0
     for d in durs:
@@ -675,15 +714,20 @@ def strip(name: str, spec: dict):
     sheet.save(STRIPS / f"{name}.png")
 
 
-def run_import() -> int:
+def run_import(only: set[str] | None = None) -> int:
+    """Rebuild every form, or only the forms in `only` (the rest stay exactly as they are).
+    A `local` render that is not on this machine keeps the clip already in the repo."""
+    import shutil
     clip_times = json.loads(CLIPS_FILE.read_text(encoding="utf-8"))
     old = json.loads(SIZES_FILE.read_text(encoding="utf-8"))
-    sizes: dict[str, dict] = {}
+    sizes: dict[str, dict] = dict(old) if only else {}
     failures: list[str] = []
     out_dir = ROOT / "public" / "sprites.new"
     if out_dir.exists():
         import shutil; shutil.rmtree(out_dir)
     for form, cfg in IMPORT.items():
+        if only and form not in only:
+            continue
         timing = clip_times.get(form, {})
         need = ["idle", "walk", "dead", *[c for c in timing if not c.startswith("_")]]
         missing = [c for c in need if c not in cfg["clips"]]
@@ -693,8 +737,27 @@ def run_import() -> int:
         entry = {"w": 0, "h": 0, "path": f"/sprites/{form}", "files": {}, "clips": {}, "wiki_import": {}}
         scale = None      # stage px per source px, fixed by the idle pose
         idle_first = None
+        prev = old.get(form, {})
         for clip in sorted(cfg["clips"], key=lambda c: c != "idle"):
             spec = cfg["clips"][clip]
+            if spec.get("local") and not (ROOT / spec["local"]).exists():
+                kept = SPRITES / form / f"{clip}.webp"
+                if not kept.exists() or clip not in prev.get("clips", {}):
+                    failures.append(f"{form}/{clip}: render {spec['local']} is missing and there is no earlier clip to keep")
+                    continue
+                (out_dir / form).mkdir(parents=True, exist_ok=True)
+                shutil.copy2(kept, out_dir / form / f"{clip}.webp")
+                for key in ("clips", "files", "wiki_import"):
+                    if clip in prev.get(key, {}):
+                        entry[key][clip] = prev[key][clip]
+                if clip == "idle":
+                    entry["w"], entry["h"] = prev.get("w", 0), prev.get("h", 0)
+                    scale, idle_first = prev.get("scale"), prev.get("idle_first")
+                    if (SPRITES / form / "still.webp").exists():
+                        shutil.copy2(SPRITES / form / "still.webp", out_dir / form / "still.webp")
+                        entry["files"]["still"] = f"/sprites/{form}/still.webp"
+                print(f"KEPT {form}/{clip}: {spec['local']} is not on this machine", flush=True)
+                continue
             t = timing.get(clip)
             dur_ms = t["dur"] * 1000 if t else None
             peak = (t["hits"][0] / t["dur"]) if t and t["hits"] else 0.5
@@ -705,12 +768,15 @@ def run_import() -> int:
                 else:
                     frames, durs, box, k, first_h, src_ms = sample_file(spec, clip, dur_ms)
                     anchor = foot(frames[0]) or (frames[0].width / 2, frames[0].height)
-                    if not spec.get("trim") and clip not in LOOPS:
+                    if not spec.get("trim") and not spec.get("local") and clip not in LOOPS:
                         strip(f"{form}-{clip}", spec)
                 if clip == "idle":
                     solid = bbox(frames[0], 128)
                     idle_first = first_h
                     scale = cfg["tall"] / (((solid[3] - solid[1]) if solid else frames[0].height) / k)
+                    entry["scale"], entry["idle_first"] = round(scale, 5), idle_first
+                if scale is None:
+                    raise ValueError("the idle clip was kept from an older import that did not record its scale; re-import idle too")
                 clip_scale = scale * spec.get("scale", 1)
                 if spec.get("match") and first_h and idle_first:
                     clip_scale *= idle_first / first_h
@@ -726,8 +792,7 @@ def run_import() -> int:
                                         "ay": round(anchor[1] * disp, 1), **({"flip": True} if flip else {})}
                 entry["files"][clip] = f"/sprites/{form}/{clip}.webp"
                 entry["wiki_import"][clip] = {
-                    "file": "File:" + spec["file"],
-                    "source_page": "https://lobotomycorporation.wiki.gg/wiki/" + quote(("File:" + spec["file"]).replace(" ", "_")),
+                    **source_meta(spec),
                     **({"animated_in_code": spec["synth"]} if spec.get("synth") else {}),
                     **({"trim_ms": spec["trim"]} if spec.get("trim") else {}),
                     "frames": nf, "duration_ms": sum(durs), "webp_bytes": len(payload)}
@@ -747,11 +812,17 @@ def run_import() -> int:
         sizes[form] = entry
     if failures:
         print("\nNot imported; public/sprites left as it was:\n  " + "\n  ".join(failures))
-        import shutil; shutil.rmtree(out_dir, ignore_errors=True)
+        shutil.rmtree(out_dir, ignore_errors=True)
         return 1
-    import shutil
-    shutil.rmtree(SPRITES)
-    out_dir.rename(SPRITES)
+    if only:
+        for form in only:
+            if (out_dir / form).exists():
+                shutil.rmtree(SPRITES / form, ignore_errors=True)
+                (out_dir / form).rename(SPRITES / form)
+        shutil.rmtree(out_dir, ignore_errors=True)
+    else:
+        shutil.rmtree(SPRITES)
+        out_dir.rename(SPRITES)
     for form, entry in sizes.items():
         clip_times.setdefault(form, {})["_files"] = entry["files"]
     SIZES_FILE.write_text(json.dumps(sizes, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -825,7 +896,8 @@ def main() -> int:
     if mode == "discover":
         return discover()
     if mode == "import":
-        return run_import()
+        only = next((a.split("=", 1)[1] for a in sys.argv[2:] if a.startswith("--only=")), "")
+        return run_import(set(only.split(",")) if only else None)
     if mode == "categories":
         return categories()
     print(f"Unknown mode {mode!r}; use discover or import")
