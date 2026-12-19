@@ -3,6 +3,7 @@ import { DAMAGE } from '../engine/fighters'
 import type { Alarm, BattleEvent, Clip, DamageType, Projectile, Unit } from '../engine/types'
 import { audio } from './audio'
 import { clipBox, sprites } from './sprites'
+import { asset } from './assets'
 
 /** World is 1600x900. Feet rest on this line. */
 const FLOOR = 742
@@ -49,14 +50,14 @@ export class StageView {
 
   constructor(private root: HTMLElement) {
     this.world = el('world', root)
-    const back = new Image(); back.src = '/stage/platform.webp'; back.className = 'backdrop'; back.alt = ''; back.draggable = false
+    const back = new Image(); back.src = asset('/stage/platform.webp'); back.className = 'backdrop'; back.alt = ''; back.draggable = false
     this.world.append(back)
-    const roof = new Image(); roof.src = '/stage/roof.webp'; roof.className = 'roof'; roof.alt = ''; roof.draggable = false; roof.loading = 'lazy'
+    const roof = new Image(); roof.src = asset('/stage/roof.webp'); roof.className = 'roof'; roof.alt = ''; roof.draggable = false; roof.loading = 'lazy'
     this.world.append(roof); el('pit', this.world)
     this.board = el('board', this.world)
     this.actorsEl = el('layer', this.world)
     this.fxEl = el('layer', this.world)
-    this.front = new Image(); this.front.src = '/stage/front.webp'; this.front.className = 'front'; this.front.alt = ''; this.front.draggable = false
+    this.front = new Image(); this.front.src = asset('/stage/front.webp'); this.front.className = 'front'; this.front.alt = ''; this.front.draggable = false
     root.append(this.front)
     el('alarm-light', root)
     this.ro = new ResizeObserver(() => { this.size = { w: root.clientWidth || 1, h: root.clientHeight || 1 } })

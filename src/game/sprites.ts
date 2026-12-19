@@ -1,6 +1,7 @@
 import type { Clip, Fighter } from '../engine/types'
 import { MITTEN } from '../engine/fighters'
 import sizes from '../data/sprites.json'
+import { asset } from './assets'
 
 /**
  * Animated WebP files played through plain <img> tags.
@@ -25,7 +26,7 @@ export const clipBox = (sprite: string, clip: Clip): ClipBox => {
   const s = (sizes as Record<string, SpriteEntry>)[sprite]
   return s.clips?.[clip] ?? s.clips?.idle ?? { w: s.w, h: s.h, ax: s.w / 2, ay: s.h - PAD_BOTTOM }
 }
-export const stillUrl = (f: Fighter, form = 0) => `/sprites/${f.forms[form].sprite}/still.webp`
+export const stillUrl = (f: Fighter, form = 0) => asset(`/sprites/${f.forms[form].sprite}/still.webp`)
 
 /** Divides every frame duration in an animated WebP by `speed`. */
 export const retime = (file: ArrayBuffer, speed: number): ArrayBuffer => {
@@ -52,7 +53,7 @@ class SpriteStore {
   private load(key: string) {
     let p = this.files.get(key)
     if (!p) {
-      p = fetch(`/sprites/${key}.webp`).then((r) => { if (!r.ok) throw new Error(`Sprite ${key} is missing (${r.status})`); return r.arrayBuffer() })
+      p = fetch(asset(`/sprites/${key}.webp`)).then((r) => { if (!r.ok) throw new Error(`Sprite ${key} is missing (${r.status})`); return r.arrayBuffer() })
         .then((b) => { this.ready.set(key, b); return b })
       p.catch(() => this.files.delete(key))
       this.files.set(key, p)

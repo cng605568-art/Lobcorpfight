@@ -1,4 +1,5 @@
 import loops from '../data/loops.json'
+import { asset } from './assets'
 
 export const SOUNDS = [
   'peck', 'snap', 'ring', 'boom', 'shot', 'shove', 'paper', 'chain', 'slam', 'stab', 'jingle', 'click', 'beam', 'blink', 'transform', 'lullaby', 'lid',
@@ -43,7 +44,7 @@ class AudioDesk {
   private load(name: string) {
     let p = this.buffers.get(name)
     if (!p) {
-      p = fetch(`/audio/${name}.mp3`).then((r) => { if (!r.ok) throw new Error(`${name}: ${r.status}`); return r.arrayBuffer() }).then((b) => this.ctx!.decodeAudioData(b)).catch((e) => { console.warn('Sound skipped', e); this.buffers.delete(name); return null })
+      p = fetch(asset(`/audio/${name}.mp3`)).then((r) => { if (!r.ok) throw new Error(`${name}: ${r.status}`); return r.arrayBuffer() }).then((b) => this.ctx!.decodeAudioData(b)).catch((e) => { console.warn('Sound skipped', e); this.buffers.delete(name); return null })
       this.buffers.set(name, p)
     }
     return p
