@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
-"""Synthesises every sound in the game from scratch and encodes it to mp3.
+"""Synthesises the original placeholder sounds from scratch and encodes them to mp3.
 
-    npm run audio          needs numpy, scipy and ffmpeg
+The game now uses Lobotomy Corporation's own sounds (tools/audio/lobcorp.py, npm run audio);
+these older synthesised sounds use the earlier sound names.
+
+    python3 tools/audio/build.py          needs numpy, scipy and ffmpeg
 
 Music loops are written with a little of the loop's end in front and a little of
 its start behind (PAD seconds each side), so the player can loop the middle part

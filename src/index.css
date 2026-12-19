@@ -104,16 +104,15 @@
 
 /* ------------------------------------------------------------------ stage */
 .stage-wrap { position: relative; }
-.stage { position: relative; overflow: hidden; width: 100%; height: clamp(290px, min(42vw, 56vh), 720px); background: #0e2224; isolation: isolate; contain: strict; user-select: none; }
+.stage { position: relative; overflow: hidden; width: 100%; height: clamp(290px, min(42vw, 56vh), 720px); background: #10161c; isolation: isolate; contain: strict; user-select: none; }
 .world { position: absolute; left: 0; top: 0; width: 1600px; height: 900px; transform-origin: 0 0; will-change: transform; }
 .world img, .front { max-width: none; }
 .backdrop { position: absolute; left: -200px; top: 0; width: 2000px; height: 900px; }
 .roof { position: absolute; left: -200px; top: -699px; width: 2000px; height: 700px; }
-.pit { position: absolute; left: -400px; top: 898px; width: 2400px; height: 420px; background: #130f18; }
+.pit { position: absolute; left: -400px; top: 898px; width: 2400px; height: 420px; background: #141a1f; }
 .front { position: absolute; left: 0; top: 0; width: 2000px; height: 900px; transform-origin: 0 0; will-change: transform; pointer-events: none; }
 .layer { position: absolute; inset: 0; isolation: isolate; }
-.wall-sign { position: absolute; left: 650px; top: 186px; width: 300px; text-align: center; background: #f3ead2; color: var(--color-ink); border: 5px solid var(--color-ink); border-radius: 6px; font: 850 39px/1 var(--font-display); padding: 7px 0 8px; box-shadow: inset 0 0 0 4px #f3ead2, inset 0 0 0 7px var(--color-signal); }
-.board { position: absolute; left: 1166px; top: 262px; width: 204px; height: 236px; background: #191420; border: 6px solid var(--color-ink); border-radius: 6px; box-shadow: inset 0 0 0 4px #4a5d5b; padding: 18px 16px; display: flex; flex-direction: column; gap: 8px; color: #ffd257; font: 750 31px/1 var(--font-display); }
+.board { position: absolute; left: 1336px; top: 250px; width: 204px; height: 236px; background: #0d1318; border: 6px solid var(--color-ink); border-radius: 6px; box-shadow: inset 0 0 0 4px #2b6f9a, 0 0 24px rgb(80 170 230 / .25); padding: 18px 16px; display: flex; flex-direction: column; gap: 8px; color: #ffd257; font: 750 31px/1 var(--font-display); }
 .board-line { background: linear-gradient(#2a2233 49%, #0f0b14 49% 52%, #2a2233 52%); padding: 8px 8px 9px; border-radius: 3px; min-height: 48px; display: flex; align-items: center; font-size: 27px; line-height: .95; }
 .board-status { margin-top: auto; font-size: 24px; line-height: 1; color: #f3ead2; }
 

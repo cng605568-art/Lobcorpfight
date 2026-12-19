@@ -1,13 +1,13 @@
 import loops from '../data/loops.json'
 
 export const SOUNDS = [
-  'bite', 'chomp', 'ring', 'boom', 'shot', 'paper', 'chain', 'slam', 'stab', 'jingle', 'click', 'beam', 'blink', 'lullaby', 'lid', 'fare', 'gulp', 'grow',
-  'wood', 'bow', 'pluck', 'pulse', 'poke', 'squeak', 'fall', 'rage', 'start', 'win',
+  'peck', 'snap', 'ring', 'boom', 'shot', 'shove', 'paper', 'chain', 'slam', 'stab', 'jingle', 'click', 'beam', 'blink', 'transform', 'lullaby', 'lid',
+  'fare', 'consume', 'devour', 'mass', 'gulp', 'grow', 'bash', 'bow', 'pluck', 'hatch', 'pulse', 'poke', 'slap', 'squeak', 'fall', 'rage', 'start', 'win',
 ] as const
 type LoopName = keyof typeof loops
 
 /** Quieter for anything that fires a lot. */
-const LEVEL: Record<string, number> = { bite: 0.45, paper: 0.4, squeak: 0.25, stab: 0.5, click: 0.6, poke: 0.5, fare: 0.6, chain: 0.7, lid: 0.8, beam: 0.55, ring: 0.5, pulse: 0.85 }
+const LEVEL: Record<string, number> = { peck: 0.5, paper: 0.45, squeak: 0.35, slap: 0.45, stab: 0.55, click: 0.6, poke: 0.5, fare: 0.6, chain: 0.7, lid: 0.8, beam: 0.55, ring: 0.6, pulse: 0.85, consume: 0.6, shove: 0.6, bash: 0.7 }
 const MAX_VOICES = 22
 
 /** Web Audio mixer. Nothing is created or downloaded until unlock() runs inside a click or key press. */

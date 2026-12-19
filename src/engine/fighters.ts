@@ -23,8 +23,8 @@ export const FIGHTERS: Fighter[] = [
     trick: 'Usually harmless-looking, it retaliates with a sudden bite when struck or provoked.',
     quote: "Small things remember every blow.",
     forms: [form('clasp', 700, 120, r(0.8, 1.2, 1.5, 1), [52, 130, 78], [
-      { id: 'nibble', name: 'Peck', kind: 'melee', clip: 'attack', type: 'crush', damage: [5, 9], range: [0, 92], cooldown: 0.5, sfx: 'bite' },
-      { id: 'snap', name: 'Counter Peck', kind: 'melee', clip: 'special', type: 'crush', damage: [185, 225], range: [0, 135], cooldown: 1.2, knock: 120, heavy: true, triggered: true, sfx: 'chomp' },
+      { id: 'nibble', name: 'Peck', kind: 'melee', clip: 'attack', type: 'crush', damage: [5, 9], range: [0, 92], cooldown: 0.5, sfx: 'peck' },
+      { id: 'snap', name: 'Counter Peck', kind: 'melee', clip: 'special', type: 'crush', damage: [185, 225], range: [0, 135], cooldown: 1.2, knock: 120, heavy: true, triggered: true, sfx: 'snap' },
     ])],
   },
   {
@@ -43,7 +43,7 @@ export const FIGHTERS: Fighter[] = [
     quote: "One shot is enough to settle the account.",
     forms: [form('ferrule', 880, 78, r(1.2, 1, 0.2, 1.2), [56, 250, 720], [
       { id: 'tip', name: 'Magic Bullet', kind: 'bolt', clip: 'attack', type: 'crush', damage: [150, 185], range: [190, 1600], cooldown: 2.3, knock: 60, heavy: true, sfx: 'shot' },
-      { id: 'shove', name: 'Recoil', kind: 'melee', clip: 'special', type: 'crush', damage: [34, 48], range: [0, 190], cooldown: 2.4, knock: 330, cleave: true, sfx: 'wood' },
+      { id: 'shove', name: 'Recoil', kind: 'melee', clip: 'special', type: 'crush', damage: [34, 48], range: [0, 190], cooldown: 2.4, knock: 330, cleave: true, sfx: 'shove' },
     ])],
   },
   {
@@ -115,13 +115,13 @@ export const FIGHTERS: Fighter[] = [
     quote: "Nothing is lost after it has been swallowed.",
     forms: [
       form('overpacked-1', 1450, 160, r(0.8, 1, 0.3, 1.3), [58, 130, 95], [
-        { id: 'bite', name: 'Consume', kind: 'melee', clip: 'attack', type: 'damp', damage: [58, 74], range: [0, 112], cooldown: 0.6, sfx: 'bite' },
+        { id: 'bite', name: 'Consume', kind: 'melee', clip: 'attack', type: 'damp', damage: [58, 74], range: [0, 112], cooldown: 0.6, sfx: 'consume' },
       ]),
       form('overpacked-2', 2250, 140, r(0.7, 1, 0.2, 1.2), [82, 195, 130], [
-        { id: 'bite', name: 'Mass Consumption', kind: 'melee', clip: 'attack', type: 'damp', damage: [92, 116], range: [0, 155], cooldown: 0.75, cleave: true, sfx: 'chomp' },
+        { id: 'bite', name: 'Mass Consumption', kind: 'melee', clip: 'attack', type: 'damp', damage: [92, 116], range: [0, 155], cooldown: 0.75, cleave: true, sfx: 'devour' },
       ]),
       form('overpacked-3', 3000, 110, r(0.6, 0.8, 0.1, 1.2), [104, 260, 155], [
-        { id: 'bite', name: 'Smiling Mass', kind: 'melee', clip: 'attack', type: 'damp', damage: [135, 170], range: [0, 200], cooldown: 0.8, cleave: true, knock: 90, heavy: true, sfx: 'chomp' },
+        { id: 'bite', name: 'Smiling Mass', kind: 'melee', clip: 'attack', type: 'damp', damage: [135, 170], range: [0, 200], cooldown: 0.8, cleave: true, knock: 90, heavy: true, sfx: 'mass' },
       ]),
     ],
   },
@@ -132,7 +132,7 @@ export const FIGHTERS: Fighter[] = [
     quote: "One more face. One more goodbye.",
     forms: [
       form('second-chair', 820, 88, r(0.7, 1, 1, 1), [58, 205, 100], [
-        { id: 'bash', name: 'First Encounter', kind: 'melee', clip: 'attack', type: 'crush', damage: [44, 58], range: [0, 125], cooldown: 0.8, knock: 40, sfx: 'wood' },
+        { id: 'bash', name: 'First Encounter', kind: 'melee', clip: 'attack', type: 'crush', damage: [44, 58], range: [0, 125], cooldown: 0.8, knock: 40, sfx: 'bash' },
       ]),
       form('second-chair-open', 1400, 160, r(0.4, 0.8, 1.3, 0.8), [62, 250, 215], [
         { id: 'encore', name: 'Goodbye', kind: 'melee', clip: 'attack', type: 'crush', damage: [195, 240], range: [0, 290], cooldown: 2.6, cleave: true, knock: 130, heavy: true, sfx: 'bow' },
@@ -158,7 +158,7 @@ export const MITTEN: Fighter = {
   trick: 'Clerks can be dispatched into the arena and consumed by certain Abnormalities.',
   quote: "An employee is still an employee, even in a breach.",
   forms: [form('stray-mitten', 70, 135, r(1, 1, 1, 1), [26, 80, 46], [
-    { id: 'slap', name: 'Damp slap', kind: 'melee', clip: 'attack', type: 'damp', damage: [5, 9], range: [0, 62], cooldown: 1.2, sfx: 'squeak' },
+    { id: 'slap', name: 'Damp slap', kind: 'melee', clip: 'attack', type: 'damp', damage: [5, 9], range: [0, 62], cooldown: 1.2, sfx: 'slap' },
   ])],
 }
 

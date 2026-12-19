@@ -15,6 +15,9 @@ const MAX_MITTENS = 6
 
 export interface Entrant { fighter: Fighter; team: string }
 
+/** Each Abnormality's own transformation sound. */
+const MORPH_SFX: Record<string, string> = { overpacked: 'grow', 'second-chair': 'hatch', 'last-slide': 'transform' }
+
 export class Battle {
   readonly units: Unit[] = []
   readonly projectiles: Projectile[] = []
@@ -330,7 +333,7 @@ export class Battle {
   private startMorph(u: Unit, to: number, text: string) {
     this.interrupt(u)
     u.morph = 1; u.morphTo = to; u.sleep = 0; u.stun = 0; u.angry = 0
-    this.log(text, 'bad'); this.emit({ kind: 'sfx', name: 'grow' }); this.emit({ kind: 'fx', name: 'morph', x: u.x, y: 100, dir: u.facing })
+    this.log(text, 'bad'); this.emit({ kind: 'sfx', name: MORPH_SFX[u.def.id] ?? 'grow' }); this.emit({ kind: 'fx', name: 'morph', x: u.x, y: 100, dir: u.facing })
   }
   private finishMorph(u: Unit) {
     const keep = u.def.id === 'overpacked' ? Math.min(1, u.hp / u.maxHp + 0.3) : 1

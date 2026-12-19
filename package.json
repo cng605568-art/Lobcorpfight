@@ -11,7 +11,7 @@
     "balance": "tsx tools/balance.ts",
     "art": "node tools/art/build.mjs",
     "art:stage": "node tools/art/stage.mjs",
-    "audio": "python3 tools/audio/build.py"
+    "audio": "python3 tools/audio/lobcorp.py"
   },
   "dependencies": {
     "@fontsource-variable/big-shoulders-display": "^5.3.1",

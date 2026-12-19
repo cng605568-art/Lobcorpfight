@@ -92,6 +92,20 @@ python scripts/wiki-sprites.py import --only=no-such-address
 
 The renders stay on your machine (`tools/spine-renders/` is ignored by git); only the finished sprites are committed. A `local` clip whose render isn't present, as in GitHub Actions, keeps the sprite already in the repo, and `--only=` rebuilds just the named forms without touching the rest. Pushing to a `sprites/*` branch with `[wiki:discover]` or `[wiki:import]` in the commit message runs it too.
 
+## Stage and sound
+
+The stage is Angela's control room behind the Sephirah monitor wall, with the desk and chair painted out of the floor so the fighters have room. It is built from the game's `AngelaBackground.png`:
+
+```
+python scripts/build-stage.py path/to/AngelaBackground.png
+```
+
+Every sound is Lobotomy Corporation's own: each Abnormality's moves use its in-game attack sounds, fights play the First Trumpet theme, the Third Trumpet plays its own theme, and the alarm is the game's alarm. `tools/audio/lobcorp.py` cuts them from the game's `.ogg` files (the table at its top says which file each sound comes from), and cuts the music loops a whole number of bars long with a crossfaded seam:
+
+```
+npm run audio -- path/to/Audio_SFX
+```
+
 ## Copyright and fan-project notice
 
 This is a free, non-commercial fan project made for entertainment. Lobotomy Corporation and all related characters, Abnormalities, names, artwork, music, worldbuilding, and concepts are the property of **Project Moon**. This project does not claim ownership of those properties and is not endorsed by or affiliated with Project Moon.

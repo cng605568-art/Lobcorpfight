@@ -1,14 +1,14 @@
 {
   "siren": {
     "start": 0.25,
-    "length": 2.4
+    "length": 3.2
   },
   "last-train": {
     "start": 0.25,
-    "length": 45.714285714285715
+    "length": 62.405192743764175
   },
   "evacuate": {
     "start": 0.25,
-    "length": 25.26315192743764
+    "length": 46.7966439909297
   }
 }

@@ -53,7 +53,6 @@ export class StageView {
     this.world.append(back)
     const roof = new Image(); roof.src = '/stage/roof.webp'; roof.className = 'roof'; roof.alt = ''; roof.draggable = false; roof.loading = 'lazy'
     this.world.append(roof); el('pit', this.world)
-    el('wall-sign', this.world).textContent = 'Lost property'
     this.board = el('board', this.world)
     this.actorsEl = el('layer', this.world)
     this.fxEl = el('layer', this.world)
