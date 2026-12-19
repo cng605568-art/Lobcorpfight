@@ -6,3 +6,4 @@ dist
 /raw
 __pycache__
 tools/spine-renders/
+tools/unity-renders/

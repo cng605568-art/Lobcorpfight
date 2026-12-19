@@ -1,7 +1,7 @@
 {
   "clasp": {
-    "w": 159,
-    "h": 106,
+    "w": 160,
+    "h": 163,
     "path": "/sprites/clasp",
     "files": {
       "idle": "/sprites/clasp/idle.webp",
@@ -13,82 +13,88 @@
     },
     "clips": {
       "idle": {
-        "w": 244.5,
-        "h": 163.0,
-        "ax": 78.0,
-        "ay": 158.4
+        "w": 151.9,
+        "h": 154.6,
+        "ax": 70.5,
+        "ay": 152.5
       },
       "walk": {
-        "w": 259.9,
-        "h": 179.9,
-        "ax": 82.6,
-        "ay": 175.3
+        "w": 163.4,
+        "h": 183.2,
+        "ax": 86.1,
+        "ay": 174.0
       },
       "attack": {
-        "w": 333.7,
-        "h": 167.6,
-        "ax": 96.5,
-        "ay": 156.8
+        "w": 462.2,
+        "h": 420.1,
+        "ax": 65.2,
+        "ay": 309.2
       },
       "special": {
-        "w": 376.7,
-        "h": 184.5,
-        "ax": 105.7,
-        "ay": 159.9
+        "w": 1177.4,
+        "h": 576.9,
+        "ax": 87.8,
+        "ay": 317.7
       },
       "dead": {
-        "w": 310.6,
-        "h": 247.6,
+        "w": 220.6,
+        "h": 162.1,
         "ax": 144.1,
-        "ay": 242.9
+        "ay": 160.0
       }
     },
     "wiki_import": {
       "idle": {
-        "file": "File:Punishing Bird Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3APunishing_Bird_Idle_Sprite.png",
-        "animated_in_code": "hover",
-        "frames": 18,
-        "duration_ms": 1100,
-        "webp_bytes": 59740
+        "file": "Unity render of SmallBird / smallbird_default_Baked",
+        "local_render": "tools/unity-renders/punishing-bird/idle.webp",
+        "frames": 25,
+        "duration_ms": 990,
+        "webp_bytes": 118360
       },
       "walk": {
-        "file": "File:Punishing Bird Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3APunishing_Bird_Idle_Sprite.png",
-        "animated_in_code": "hop",
-        "frames": 11,
-        "duration_ms": 560,
-        "webp_bytes": 33834
+        "file": "Unity render of SmallBird / smallbird_fly_Baked",
+        "local_render": "tools/unity-renders/punishing-bird/fly.webp",
+        "frames": 8,
+        "duration_ms": 330,
+        "webp_bytes": 41344
       },
       "attack": {
-        "file": "File:Punishing Bird Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3APunishing_Bird_Idle_Sprite.png",
-        "animated_in_code": "lunge",
+        "file": "Unity render of SmallBird / FlyAttack",
+        "local_render": "tools/unity-renders/punishing-bird/peck.webp",
+        "trim_ms": [
+          100,
+          767
+        ],
         "frames": 12,
         "duration_ms": 500,
-        "webp_bytes": 40082
+        "webp_bytes": 47484
       },
       "special": {
-        "file": "File:Punishing Bird Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3APunishing_Bird_Idle_Sprite.png",
-        "animated_in_code": "lunge_big",
-        "frames": 18,
+        "file": "Unity render of SmallBird / smallbird_attack_instantAttackPrev_Baked+smallbird_attack_instantAttackEnd_Baked",
+        "local_render": "tools/unity-renders/punishing-bird/bite.webp",
+        "trim_ms": [
+          270,
+          667
+        ],
+        "frames": 12,
         "duration_ms": 750,
-        "webp_bytes": 67498
+        "webp_bytes": 169264
       },
       "dead": {
-        "file": "File:Punishing Bird Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3APunishing_Bird_Idle_Sprite.png",
+        "file": "Unity render of SmallBird / smallbird_default_Baked",
+        "local_render": "tools/unity-renders/punishing-bird/idle.webp",
         "animated_in_code": "collapse",
         "frames": 24,
         "duration_ms": 1000,
-        "webp_bytes": 88608
+        "webp_bytes": 117026
       }
-    }
+    },
+    "scale": 0.68095,
+    "idle_first": 210
   },
   "ten-past": {
-    "w": 115,
-    "h": 199,
+    "w": 97,
+    "h": 172,
     "path": "/sprites/ten-past",
     "files": {
       "idle": "/sprites/ten-past/idle.webp",
@@ -99,64 +105,67 @@
     },
     "clips": {
       "idle": {
-        "w": 109.2,
-        "h": 188.6,
-        "ax": 53.3,
-        "ay": 187.3
+        "w": 103.9,
+        "h": 185.1,
+        "ax": 45.9,
+        "ay": 184.1
       },
       "walk": {
-        "w": 115.8,
-        "h": 193.0,
-        "ax": 57.2,
-        "ay": 191.6
+        "w": 102.8,
+        "h": 188.7,
+        "ax": 45.8,
+        "ay": 185.3
       },
       "attack": {
-        "w": 122.4,
-        "h": 206.6,
-        "ax": 59.8,
-        "ay": 205.2
+        "w": 108.0,
+        "h": 179.9,
+        "ax": 45.4,
+        "ay": 176.7
       },
       "dead": {
-        "w": 239.0,
-        "h": 185.1,
-        "ax": 183.5,
-        "ay": 183.8
+        "w": 240.1,
+        "h": 185.6,
+        "ax": 183.2,
+        "ay": 184.1
       }
     },
     "wiki_import": {
       "idle": {
-        "file": "File:Scorched Girl Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AScorched_Girl_Idle_Sprite.png",
-        "animated_in_code": "breathe",
-        "frames": 22,
-        "duration_ms": 1800,
-        "webp_bytes": 170152
+        "file": "Unity render of MatchGirl / MathcedGirl_Default",
+        "local_render": "tools/unity-renders/scorched-girl/idle.webp",
+        "frames": 43,
+        "duration_ms": 1716,
+        "webp_bytes": 182346
       },
       "walk": {
-        "file": "File:Scorched Girl Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AScorched_Girl_Idle_Sprite.png",
-        "animated_in_code": "walk",
-        "frames": 14,
-        "duration_ms": 720,
-        "webp_bytes": 102800
+        "file": "Unity render of MatchGirl / 걷기",
+        "local_render": "tools/unity-renders/scorched-girl/walk.webp",
+        "frames": 25,
+        "duration_ms": 990,
+        "webp_bytes": 154948
       },
       "attack": {
-        "file": "File:Scorched Girl Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AScorched_Girl_Idle_Sprite.png",
-        "animated_in_code": "swell",
-        "frames": 34,
+        "file": "Unity render of MatchGirl / MatchedGIrl_Special",
+        "local_render": "tools/unity-renders/scorched-girl/special.webp",
+        "trim_ms": [
+          0,
+          1900
+        ],
+        "frames": 35,
         "duration_ms": 1400,
-        "webp_bytes": 188268
+        "webp_bytes": 187808
       },
       "dead": {
-        "file": "File:Scorched Girl Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AScorched_Girl_Idle_Sprite.png",
+        "file": "Unity render of MatchGirl / MathcedGirl_Default",
+        "local_render": "tools/unity-renders/scorched-girl/idle.webp",
         "animated_in_code": "collapse",
         "frames": 24,
         "duration_ms": 1000,
-        "webp_bytes": 144164
+        "webp_bytes": 148790
       }
-    }
+    },
+    "scale": 0.51412,
+    "idle_first": 354
   },
   "ferrule": {
     "w": 137,
@@ -1028,8 +1037,8 @@
     "idle_first": 305
   },
   "second-chair": {
-    "w": 200,
-    "h": 189,
+    "w": 262,
+    "h": 248,
     "path": "/sprites/second-chair",
     "files": {
       "idle": "/sprites/second-chair/idle.webp",
@@ -1040,68 +1049,66 @@
     },
     "clips": {
       "idle": {
-        "w": 252.5,
-        "h": 238.6,
-        "ax": 98.4,
-        "ay": 234.8
+        "w": 249.0,
+        "h": 235.5,
+        "ax": 89.5,
+        "ay": 231.0
       },
       "walk": {
-        "w": 256.3,
-        "h": 247.5,
-        "ax": 99.7,
-        "ay": 243.7
+        "w": 277.9,
+        "h": 253.2,
+        "ax": 100.3,
+        "ay": 246.1
       },
       "attack": {
-        "w": 351.0,
-        "h": 256.3,
-        "ax": 117.4,
-        "ay": 244.9
+        "w": 277.9,
+        "h": 246.8,
+        "ax": 89.5,
+        "ay": 241.5
       },
       "dead": {
-        "w": 303.0,
-        "h": 233.6,
-        "ax": 118.6,
-        "ay": 229.8
+        "w": 280.4,
+        "h": 243.9,
+        "ax": 120.9,
+        "ay": 235.3
       }
     },
     "wiki_import": {
       "idle": {
-        "file": "File:Nothing There Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Idle_Sprite.png",
-        "animated_in_code": "breathe",
+        "file": "Unity render of Nothing / 변신1_default_Baked",
+        "local_render": "tools/unity-renders/nothing-there-1/idle.webp",
         "frames": 22,
-        "duration_ms": 1800,
-        "webp_bytes": 156036
+        "duration_ms": 1089,
+        "webp_bytes": 184052
       },
       "walk": {
-        "file": "File:Nothing There Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Idle_Sprite.png",
-        "animated_in_code": "walk",
-        "frames": 14,
-        "duration_ms": 720,
-        "webp_bytes": 122698
+        "file": "Unity render of Nothing / 변신1_달림_Baked",
+        "local_render": "tools/unity-renders/nothing-there-1/run.webp",
+        "frames": 19,
+        "duration_ms": 759,
+        "webp_bytes": 187694
       },
       "attack": {
-        "file": "File:Nothing There Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Idle_Sprite.png",
-        "animated_in_code": "lunge",
-        "frames": 18,
+        "file": "Unity render of Nothing / 변신1_공격1_Baked",
+        "local_render": "tools/unity-renders/nothing-there-1/attack.webp",
+        "frames": 19,
         "duration_ms": 750,
-        "webp_bytes": 174716
+        "webp_bytes": 186436
       },
       "dead": {
-        "file": "File:Nothing There Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Idle_Sprite.png",
-        "animated_in_code": "sink",
-        "frames": 26,
-        "duration_ms": 1100,
-        "webp_bytes": 175686
+        "file": "Unity render of Nothing / 변신1_죽음_Baked",
+        "local_render": "tools/unity-renders/nothing-there-1/dead.webp",
+        "frames": 33,
+        "duration_ms": 1320,
+        "webp_bytes": 194142
       }
-    }
+    },
+    "scale": 0.48967,
+    "idle_first": 460
   },
   "second-chair-open": {
-    "w": 145,
-    "h": 299,
+    "w": 191,
+    "h": 291,
     "path": "/sprites/second-chair-open",
     "files": {
       "idle": "/sprites/second-chair-open/idle.webp",
@@ -1113,78 +1120,84 @@
     },
     "clips": {
       "idle": {
-        "w": 138.2,
-        "h": 284.2,
-        "ax": 78.7,
-        "ay": 282.9
+        "w": 182.0,
+        "h": 277.0,
+        "ax": 73.0,
+        "ay": 276.3
       },
       "walk": {
-        "w": 147.4,
-        "h": 290.1,
-        "ax": 82.7,
-        "ay": 288.8
+        "w": 224.4,
+        "h": 298.2,
+        "ax": 93.0,
+        "ay": 279.5
       },
       "attack": {
-        "w": 238.2,
-        "h": 294.1,
-        "ax": 104.4,
-        "ay": 288.2
+        "w": 439.0,
+        "h": 430.8,
+        "ax": 198.5,
+        "ay": 401.2
       },
       "special": {
-        "w": 136.8,
-        "h": 307.9,
-        "ax": 78.1,
-        "ay": 306.6
+        "w": 199.3,
+        "h": 295.8,
+        "ax": 63.1,
+        "ay": 275.8
       },
       "dead": {
-        "w": 334.9,
-        "h": 278.9,
-        "ax": 276.1,
-        "ay": 277.0
+        "w": 380.5,
+        "h": 287.7,
+        "ax": 275.9,
+        "ay": 285.7
       }
     },
     "wiki_import": {
       "idle": {
-        "file": "File:Nothing There Stage 3 Breaching Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Stage_3_Breaching_Idle_Sprite.png",
-        "animated_in_code": "breathe",
-        "frames": 22,
-        "duration_ms": 1800,
-        "webp_bytes": 177708
+        "file": "Unity render of Lv2 / 아무것도없는_변신2_default_Baked",
+        "local_render": "tools/unity-renders/nothing-there-3/idle.webp",
+        "frames": 24,
+        "duration_ms": 1980,
+        "webp_bytes": 184424
       },
       "walk": {
-        "file": "File:Nothing There Stage 3 Breaching Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Stage_3_Breaching_Idle_Sprite.png",
-        "animated_in_code": "walk",
-        "frames": 14,
-        "duration_ms": 720,
-        "webp_bytes": 152246
+        "file": "Unity render of Lv2 / 아무것도없는_변신2_이동_Baked",
+        "local_render": "tools/unity-renders/nothing-there-3/move.webp",
+        "frames": 30,
+        "duration_ms": 1980,
+        "webp_bytes": 183204
       },
       "attack": {
-        "file": "File:Nothing There Stage 3 Breaching Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Stage_3_Breaching_Idle_Sprite.png",
-        "animated_in_code": "lunge_big",
-        "frames": 31,
+        "file": "Unity render of Lv2 / 아무것도없는_변신2_데드신_Baked",
+        "local_render": "tools/unity-renders/nothing-there-3/goodbye.webp",
+        "trim_ms": [
+          400,
+          1350
+        ],
+        "frames": 29,
         "duration_ms": 1300,
-        "webp_bytes": 192500
+        "webp_bytes": 180988
       },
       "special": {
-        "file": "File:Nothing There Stage 3 Breaching Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Stage_3_Breaching_Idle_Sprite.png",
-        "animated_in_code": "cast",
-        "frames": 14,
+        "file": "Unity render of Lv2 / 아무것도없는_변신2_스킬1_Baked",
+        "local_render": "tools/unity-renders/nothing-there-3/hello.webp",
+        "trim_ms": [
+          0,
+          700
+        ],
+        "frames": 15,
         "duration_ms": 600,
-        "webp_bytes": 179808
+        "webp_bytes": 174732
       },
       "dead": {
-        "file": "File:Nothing There Stage 3 Breaching Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ANothing_There_Stage_3_Breaching_Idle_Sprite.png",
+        "file": "Unity render of Lv2 / 아무것도없는_변신2_default_Baked",
+        "local_render": "tools/unity-renders/nothing-there-3/idle.webp",
         "animated_in_code": "collapse",
         "frames": 24,
         "duration_ms": 1000,
-        "webp_bytes": 189214
+        "webp_bytes": 184350
       }
-    }
+    },
+    "scale": 0.2473,
+    "idle_first": 1113
   },
   "dead-air": {
     "w": 167,

@@ -95,6 +95,21 @@ python scripts/wiki-sprites.py import --only=no-such-address,ferrule,overpacked-
 
 In an AssetRipper export these sit in `Assets/TextAsset` and `Assets/Texture2D`. The employee is `skeleton_3.bytes` with `skeleton.atlas_15.bytes` and `skeleton_13.png` (renamed to `employee.bytes`, `employee.atlas.bytes` and `skeleton.png`); the rip numbers skeletons, atlases and textures separately, so they are matched by the part names in the atlas.
 
+### Unity renders from the game files
+
+Punishing Bird, Scorched Girl and Nothing There aren't Spine skeletons in the game: they are Puppet2D rigs (sprites, meshes and skinned meshes on a bone hierarchy) played by Unity AnimationClips. AssetRipper only writes those clips with **Export → Export all files** (a Unity project), not with "Export primary content". `scripts/unity-render.py` reads the prefab and its clips from that export, poses the rig per frame (including Puppet2D's two-bone leg IK and the on/off, colour and sprite-swap keys) and draws it in headless Chrome:
+
+```
+A=path/to/ExportedProject/Assets; P=Resources/prefabs/unit/creatureanimator
+python scripts/unity-render.py $A $P/SmallBird.prefab tools/unity-renders/punishing-bird smallbird_default_Baked=idle smallbird_fly_Baked=fly FlyAttack=peck "smallbird_attack_instantAttackPrev_Baked+smallbird_attack_instantAttackEnd_Baked=bite" --ppu 400
+python scripts/unity-render.py $A $P/MatchGirl.prefab tools/unity-renders/scorched-girl MathcedGirl_Default=idle 걷기=walk MatchedGIrl_Special=special --ppu 200 --hide Shadow,Mark --opaque head,head2,head3,body,body2,body3,tail_B,tail_B-3,tai_B-2,tail_F,tail_F3,taolF-2,eye1,eye2,eye3,mouth1,mouth2
+python scripts/unity-render.py $A $P/Nothing.prefab tools/unity-renders/nothing-there-1 변신1_default_Baked=idle 변신1_달림_Baked=run 변신1_공격1_Baked=attack 변신1_죽음_Baked=dead --animator Lv1 --hide Shadow --ppu 150
+python scripts/unity-render.py $A $P/nothing/Lv2.prefab tools/unity-renders/nothing-there-3 아무것도없는_변신2_default_Baked=idle 아무것도없는_변신2_이동_Baked=move 아무것도없는_변신2_데드신_Baked=goodbye 아무것도없는_변신2_스킬1_Baked=hello --ppu 100
+python scripts/wiki-sprites.py import --only=clasp,ten-past,second-chair,second-chair-open
+```
+
+The big Nothing There clips are 15–20 MB of YAML each, so its render takes a few minutes. These forms use `world_anchor`: every clip keeps the feet where the idle has them, as the game positions them, instead of standing each clip on its own lowest pixel.
+
 The renders stay on your machine (`tools/spine-renders/` is ignored by git); only the finished sprites are committed. A `local` clip whose render isn't present, as in GitHub Actions, keeps the sprite already in the repo, and `--only=` rebuilds just the named forms without touching the rest. Pushing to a `sprites/*` branch with `[wiki:discover]` or `[wiki:import]` in the commit message runs it too.
 
 ## Stage and sound

@@ -248,24 +248,29 @@ LOOPS = {"idle", "walk"}
 # `local` instead of `file` reads a render made by scripts/spine-render.py from the game's own
 # Spine files; where that render is not on the machine (as in GitHub Actions) the clip already
 # in the repo is kept.
-BIRD = {"file": "Punishing Bird Idle Sprite.png", "crop": [470, 20, 625, 150], "near_color": 2}
-SCORCHED = {"file": "Scorched Girl Idle Sprite.png"}
 JUDGEMENT_IDLE = {"file": "Judgement Bird Idle Animation.gif"}
-NT1 = {"file": "Nothing There Idle Sprite.png"}
-NT3 = {"file": "Nothing There Stage 3 Breaching Idle Sprite.png"}
+PB = "tools/unity-renders/punishing-bird/"
+SG = "tools/unity-renders/scorched-girl/"
+NT1 = "tools/unity-renders/nothing-there-1/"
+NT3 = "tools/unity-renders/nothing-there-3/"
 FZ = "tools/spine-renders/freischutz/"
 MT = "tools/spine-renders/mountain/"
 CL = "tools/spine-renders/clerk/"
 BLUE_IDLE = {"file": "Blue Star Breaching Idle Sprite Animation.gif"}
 
 IMPORT: dict[str, dict] = {
-    "clasp": {"tall": 143, "flip": False, "clips": {
-        "idle": {**BIRD, "synth": "hover"}, "walk": {**BIRD, "synth": "hop"},
-        "attack": {**BIRD, "synth": "lunge"}, "special": {**BIRD, "synth": "lunge_big"},
-        "dead": {**BIRD, "synth": "collapse"}}},
-    "ten-past": {"tall": 182, "flip": False, "clips": {
-        "idle": {**SCORCHED, "synth": "breathe"}, "walk": {**SCORCHED, "synth": "walk"},
-        "attack": {**SCORCHED, "synth": "swell"}, "dead": {**SCORCHED, "synth": "collapse"}}},
+    # Punishing Bird, Scorched Girl and Nothing There are Puppet2D rigs animated with Unity
+    # AnimationClips, rendered by scripts/unity-render.py (see README). world_anchor keeps
+    # their feet where the idle has them, as the game does, instead of at each clip's bottom.
+    "clasp": {"tall": 143, "flip": False, "world_anchor": True, "clips": {
+        "idle": {"local": PB + "idle.webp"}, "walk": {"local": PB + "fly.webp"},
+        "attack": {"local": PB + "peck.webp", "trim": [100, 767]},
+        "special": {"local": PB + "bite.webp", "trim": [270, 667], "max_h": 360},
+        "dead": {"local": PB + "idle.webp", "synth": "collapse", "first_frame": True}}},
+    "ten-past": {"tall": 182, "flip": False, "world_anchor": True, "clips": {
+        "idle": {"local": SG + "idle.webp"}, "walk": {"local": SG + "walk.webp"},
+        "attack": {"local": SG + "special.webp", "trim": [0, 1900]},
+        "dead": {"local": SG + "idle.webp", "synth": "collapse", "first_frame": True}}},
     # Renders of the game's own Spine files (made with scripts/spine-render.py; see README):
     # matan.bytes for Der Freischütz, "mouth monster.bytes" for the Mountain, the employee
     # skeleton (skeleton_3.bytes + skeleton.atlas_15 + skeleton_13.png) for the Clerk.
@@ -315,13 +320,14 @@ IMPORT: dict[str, dict] = {
     "overpacked-3": {"tall": 286, "flip": True, "clips": {
         "idle": {"local": MT + "l3_still.webp", "synth": "breathe"}, "walk": {"local": MT + "l3_walk.webp"},
         "attack": {"local": MT + "l3_attack.webp"}, "dead": {"local": MT + "l3_dead.webp", "speed": 2}}},
-    "second-chair": {"tall": 226, "flip": False, "clips": {
-        "idle": {**NT1, "synth": "breathe"}, "walk": {**NT1, "synth": "walk"},
-        "attack": {**NT1, "synth": "lunge"}, "dead": {**NT1, "synth": "sink"}}},
-    "second-chair-open": {"tall": 275, "flip": False, "clips": {
-        "idle": {**NT3, "synth": "breathe"}, "walk": {**NT3, "synth": "walk"},
-        "attack": {**NT3, "synth": "lunge_big"}, "special": {**NT3, "synth": "cast"},
-        "dead": {**NT3, "synth": "collapse"}}},
+    "second-chair": {"tall": 226, "flip": False, "world_anchor": True, "clips": {
+        "idle": {"local": NT1 + "idle.webp", "max_frames": 22}, "walk": {"local": NT1 + "run.webp"},
+        "attack": {"local": NT1 + "attack.webp"}, "dead": {"local": NT1 + "dead.webp"}}},
+    "second-chair-open": {"tall": 275, "flip": False, "world_anchor": True, "clips": {
+        "idle": {"local": NT3 + "idle.webp", "max_frames": 24}, "walk": {"local": NT3 + "move.webp", "max_frames": 30},
+        "attack": {"local": NT3 + "goodbye.webp", "trim": [400, 1350]},
+        "special": {"local": NT3 + "hello.webp", "trim": [0, 700]},
+        "dead": {"local": NT3 + "idle.webp", "synth": "collapse", "first_frame": True}}},
     "dead-air": {"tall": 270, "flip": False, "clips": {
         "idle": BLUE_IDLE, "walk": BLUE_IDLE,
         "attack": {"file": "Blue Star skeleton-Casting.gif"}, "special": {"file": "Blue Star skeleton-Cating attack.gif"},
@@ -397,12 +403,24 @@ def source(key: str) -> Source:
     return _SOURCES[key]
 
 
+def render_origin(spec: dict):
+    """Where a local render's rig origin sits in its image (from the render's .json), if known."""
+    if not spec.get("local"):
+        return None
+    side = (ROOT / spec["local"]).with_suffix(".json")
+    if not side.exists():
+        return None
+    o = json.loads(side.read_text(encoding="utf-8")).get("origin")
+    return (float(o[0]), float(o[1])) if o else None
+
+
 def source_meta(spec: dict) -> dict:
     """Where a clip came from, for the wiki_import record in sprites.json."""
     if spec.get("local"):
         side = (ROOT / spec["local"]).with_suffix(".json")
         info = json.loads(side.read_text(encoding="utf-8")) if side.exists() else {}
-        return {"file": f"Spine render of {info.get('skeleton', '?')} / {info.get('animation', '?')}",
+        what = "Spine render of " + info.get("skeleton", "?") if "skeleton" in info else "Unity render of " + info.get("prefab", "?")
+        return {"file": f"{what} / {info.get('animation', '?')}",
                 "local_render": spec["local"]}
     return {"file": "File:" + spec["file"],
             "source_page": "https://lobotomycorporation.wiki.gg/wiki/" + quote(("File:" + spec["file"]).replace(" ", "_"))}
@@ -740,6 +758,7 @@ def run_import(only: set[str] | None = None) -> int:
         entry = {"w": 0, "h": 0, "path": f"/sprites/{form}", "files": {}, "clips": {}, "wiki_import": {}}
         scale = None      # stage px per source px, fixed by the idle pose
         idle_first = None
+        world_foot = None  # idle feet relative to the render's origin (world_anchor forms)
         prev = old.get(form, {})
         for clip in sorted(cfg["clips"], key=lambda c: c != "idle"):
             spec = cfg["clips"][clip]
@@ -771,6 +790,12 @@ def run_import(only: set[str] | None = None) -> int:
                 else:
                     frames, durs, box, k, first_h, src_ms = sample_file(spec, clip, dur_ms)
                     anchor = foot(frames[0]) or (frames[0].width / 2, frames[0].height)
+                    org = render_origin(spec) if cfg.get("world_anchor") else None
+                    if org is not None:  # keep the feet where the idle has them, as the game does
+                        if clip == "idle":
+                            world_foot = (box[0] + anchor[0] / k - org[0], box[1] + anchor[1] / k - org[1])
+                        elif world_foot is not None:
+                            anchor = ((org[0] + world_foot[0] - box[0]) * k, (org[1] + world_foot[1] - box[1]) * k)
                     if not spec.get("trim") and not spec.get("local") and clip not in LOOPS:
                         strip(f"{form}-{clip}", spec)
                 if clip == "idle":
@@ -785,7 +810,7 @@ def run_import(only: set[str] | None = None) -> int:
                     clip_scale *= idle_first / first_h
                 disp = clip_scale / k  # stage px per working px
                 w, h = frames[0].size
-                file_h = min(FILE_MAX_H, h, math.ceil(h * disp * 1.05))
+                file_h = min(spec.get("max_h", FILE_MAX_H), h, math.ceil(h * disp * 1.05))
                 payload, fw, fh, nf = encode(frames, durs, clip not in LOOPS, file_h)
                 dest = out_dir / form / f"{clip}.webp"
                 dest.parent.mkdir(parents=True, exist_ok=True)
