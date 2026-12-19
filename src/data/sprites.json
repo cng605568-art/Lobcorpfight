@@ -332,7 +332,7 @@
     "idle_first": 493
   },
   "padlock-nine": {
-    "w": 140,
+    "w": 141,
     "h": 273,
     "path": "/sprites/padlock-nine",
     "files": {
@@ -345,74 +345,75 @@
     },
     "clips": {
       "idle": {
-        "w": 133.6,
+        "w": 134.3,
         "h": 259.9,
-        "ax": 76.4,
-        "ay": 258.6
+        "ax": 76.7,
+        "ay": 259.2
       },
       "walk": {
-        "w": 139.8,
-        "h": 272.2,
-        "ax": 80.8,
-        "ay": 270.4
+        "w": 281.5,
+        "h": 320.4,
+        "ax": 143.1,
+        "ay": 310.9
       },
       "attack": {
-        "w": 284.8,
-        "h": 343.7,
+        "w": 285.1,
+        "h": 344.1,
         "ax": 138.8,
-        "ay": 340.4
+        "ay": 341.2
       },
       "special": {
-        "w": 382.5,
-        "h": 343.3,
-        "ax": 210.5,
-        "ay": 296.7
+        "w": 383.0,
+        "h": 343.7,
+        "ax": 210.3,
+        "ay": 297.3
       },
       "dead": {
-        "w": 346.4,
+        "w": 347.1,
         "h": 329.9,
-        "ax": 140.6,
-        "ay": 299.2
+        "ax": 135.2,
+        "ay": 297.7
       }
     },
     "wiki_import": {
       "idle": {
-        "file": "File:LRRHM out idle.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ALRRHM_out_idle.gif",
-        "frames": 45,
-        "duration_ms": 1800,
-        "webp_bytes": 179920
+        "file": "Spine render of red.bytes / Default_out",
+        "local_render": "tools/spine-renders/little-red/idle.webp",
+        "frames": 48,
+        "duration_ms": 1980,
+        "webp_bytes": 182146
       },
       "walk": {
-        "file": "File:LRRHM out idle.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ALRRHM_out_idle.gif",
-        "animated_in_code": "walk",
-        "frames": 14,
-        "duration_ms": 720,
-        "webp_bytes": 104490
+        "file": "Spine render of red.bytes / Dash",
+        "local_render": "tools/spine-renders/little-red/dash.webp",
+        "frames": 16,
+        "duration_ms": 660,
+        "webp_bytes": 137696
       },
       "attack": {
-        "file": "File:Skeleton-Attack axe.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ASkeleton-Attack_axe.gif",
+        "file": "Spine render of red.bytes / Attack_axe",
+        "local_render": "tools/spine-renders/little-red/axe.webp",
         "frames": 24,
         "duration_ms": 950,
-        "webp_bytes": 169546
+        "webp_bytes": 167746
       },
       "special": {
-        "file": "File:Skeleton-Attack axe power.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ASkeleton-Attack_axe_power.gif",
+        "file": "Spine render of red.bytes / Attack_axe_power",
+        "local_render": "tools/spine-renders/little-red/axe_power.webp",
         "frames": 29,
         "duration_ms": 1150,
-        "webp_bytes": 143782
+        "webp_bytes": 145280
       },
       "dead": {
-        "file": "File:Skeleton-Dead.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ASkeleton-Dead.gif",
-        "frames": 22,
-        "duration_ms": 900,
-        "webp_bytes": 158086
+        "file": "Spine render of red.bytes / Dead",
+        "local_render": "tools/spine-renders/little-red/dead.webp",
+        "frames": 25,
+        "duration_ms": 990,
+        "webp_bytes": 182370
       }
-    }
+    },
+    "scale": 0.39552,
+    "idle_first": 652
   },
   "spare-key": {
     "w": 233,

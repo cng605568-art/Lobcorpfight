@@ -256,6 +256,7 @@ NT3 = "tools/unity-renders/nothing-there-3/"
 FZ = "tools/spine-renders/freischutz/"
 MT = "tools/spine-renders/mountain/"
 CL = "tools/spine-renders/clerk/"
+LR = "tools/spine-renders/little-red/"
 BLUE_IDLE = {"file": "Blue Star Breaching Idle Sprite Animation.gif"}
 
 IMPORT: dict[str, dict] = {
@@ -285,10 +286,12 @@ IMPORT: dict[str, dict] = {
         "walk": {"local": "tools/spine-renders/funeral/walk.webp", "max_frames": 24},
         "attack": {"local": "tools/spine-renders/funeral/attack_side_2.webp", "trim": [500, 2100]},
         "dead": {"local": "tools/spine-renders/funeral/dead.webp", "speed": 2}}},
-    "padlock-nine": {"tall": 258, "flip": False, "clips": {
-        "idle": {"file": "LRRHM out idle.gif"}, "walk": {"file": "LRRHM out idle.gif", "synth": "walk"},
-        "attack": {"file": "Skeleton-Attack axe.gif"}, "special": {"file": "Skeleton-Attack axe power.gif"},
-        "dead": {"file": "Skeleton-Dead.gif"}}},
+    # Her Spine file (skeleton_26.bytes + skeleton.atlas_24 + skeleton_7.png in the rip), so the
+    # walk can be her real Dash run; the wiki GIFs were renders of the same animations.
+    "padlock-nine": {"tall": 258, "flip": False, "world_anchor": True, "clips": {
+        "idle": {"local": LR + "idle.webp"}, "walk": {"local": LR + "dash.webp"},
+        "attack": {"local": LR + "axe.webp"}, "special": {"local": LR + "axe_power.webp"},
+        "dead": {"local": LR + "dead.webp"}}},
     "spare-key": {"tall": 175, "flip": False, "clips": {
         "idle": {"file": "Bad Wolf-Default.gif"}, "walk": {"file": "Bad Wolf-Move.gif"},
         "attack": {"file": "Bad Wolf-Attack scratch.gif"}, "special": {"file": "Bad Wolf-Howl.gif", "trim": [960, 2300]},
