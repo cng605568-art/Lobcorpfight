@@ -250,14 +250,12 @@ LOOPS = {"idle", "walk"}
 # in the repo is kept.
 BIRD = {"file": "Punishing Bird Idle Sprite.png", "crop": [470, 20, 625, 150], "near_color": 2}
 SCORCHED = {"file": "Scorched Girl Idle Sprite.png"}
-FREISCHUTZ = {"file": "Der Freischütz Idle Animation.gif"}
 JUDGEMENT_IDLE = {"file": "Judgement Bird Idle Animation.gif"}
 NT1 = {"file": "Nothing There Idle Sprite.png"}
 NT3 = {"file": "Nothing There Stage 3 Breaching Idle Sprite.png"}
-MOUNTAIN1 = {"file": "Mouth monster-Level1 Default.gif"}
-MOUNTAIN2 = {"file": "Mountain of Smiling Bodies Stage 2 Breaching Idle Sprite.png"}
-MOUNTAIN3 = {"file": "Mountain of Smiling Bodies Stage 3 Breaching Idle Sprite.png"}
-CLERK = {"file": "Enchanted Employee Moving Animation.gif"}
+FZ = "tools/spine-renders/freischutz/"
+MT = "tools/spine-renders/mountain/"
+CL = "tools/spine-renders/clerk/"
 BLUE_IDLE = {"file": "Blue Star Breaching Idle Sprite Animation.gif"}
 
 IMPORT: dict[str, dict] = {
@@ -268,10 +266,13 @@ IMPORT: dict[str, dict] = {
     "ten-past": {"tall": 182, "flip": False, "clips": {
         "idle": {**SCORCHED, "synth": "breathe"}, "walk": {**SCORCHED, "synth": "walk"},
         "attack": {**SCORCHED, "synth": "swell"}, "dead": {**SCORCHED, "synth": "collapse"}}},
+    # Renders of the game's own Spine files (made with scripts/spine-render.py; see README):
+    # matan.bytes for Der Freischütz, "mouth monster.bytes" for the Mountain, the employee
+    # skeleton (skeleton_3.bytes + skeleton.atlas_15 + skeleton_13.png) for the Clerk.
     "ferrule": {"tall": 275, "flip": False, "clips": {
-        "idle": FREISCHUTZ, "walk": {**FREISCHUTZ, "synth": "walk"},
-        "attack": {**FREISCHUTZ, "synth": "recoil"}, "special": {**FREISCHUTZ, "synth": "lunge"},
-        "dead": {**FREISCHUTZ, "synth": "collapse"}}},
+        "idle": {"local": FZ + "default.webp"}, "walk": {"local": FZ + "default.webp", "synth": "walk", "first_frame": True},
+        "attack": {"local": FZ + "ready_shoot.webp", "trim": [0, 1400]}, "special": {"local": FZ + "shoot.webp"},
+        "dead": {"local": FZ + "default.webp", "synth": "collapse", "first_frame": True}}},
     # Renders of his real Spine animations (Butterfly.bytes from the game files), made with
     # python scripts/spine-render.py Butterfly.bytes tools/spine-renders/funeral default walk attack_side_2 dead
     "no-such-address": {"tall": 187, "flip": False, "clips": {
@@ -302,15 +303,18 @@ IMPORT: dict[str, dict] = {
     "running-fare": {"tall": 242, "flip": False, "clips": {
         "idle": JUDGEMENT_IDLE, "walk": {"file": "Judgement Bird Moving Animation.gif"},
         "attack": {"file": "Judgement Bird Attack Animation.gif", "trim": [1000, 2600]}, "dead": {**JUDGEMENT_IDLE, "synth": "collapse"}}},
+    # The Mountain has no death below its first stage: at stage 2 and 3 it plays its growth
+    # backwards (as in the game, where it drops a stage instead of dying) and then dies.
     "overpacked-1": {"tall": 143, "flip": True, "clips": {
-        "idle": MOUNTAIN1, "walk": {"file": "Mouth monster-Level1 Walk.gif"},
-        "attack": {"file": "Mouth monster-Level1 Attack.gif"}, "dead": {**MOUNTAIN1, "synth": "sink"}}},
+        "idle": {"local": MT + "l1_default.webp"}, "walk": {"local": MT + "l1_walk.webp"},
+        "attack": {"local": MT + "l1_attack.webp"}, "dead": {"local": MT + "l1_dead.webp"}}},
     "overpacked-2": {"tall": 215, "flip": True, "clips": {
-        "idle": {**MOUNTAIN2, "synth": "breathe"}, "walk": {"file": "Mouth monster-Level2 Walk.gif"},
-        "attack": {"file": "Mouth monster-Level2 Attack.gif"}, "dead": {**MOUNTAIN2, "synth": "sink"}}},
+        "idle": {"local": MT + "l2_change.webp", "trim": [1150, 1200], "synth": "breathe", "first_frame": True},
+        "walk": {"local": MT + "l2_walk.webp"}, "attack": {"local": MT + "l2_attack.webp"},
+        "dead": {"local": MT + "l2_dead.webp", "speed": 1.4}}},
     "overpacked-3": {"tall": 286, "flip": True, "clips": {
-        "idle": {**MOUNTAIN3, "synth": "breathe"}, "walk": {"file": "Mouth monster-Level3 Walk.gif"},
-        "attack": {"file": "Mouth monster-Level3 Attack 01.gif"}, "dead": {**MOUNTAIN3, "synth": "sink"}}},
+        "idle": {"local": MT + "l3_still.webp", "synth": "breathe"}, "walk": {"local": MT + "l3_walk.webp"},
+        "attack": {"local": MT + "l3_attack.webp"}, "dead": {"local": MT + "l3_dead.webp", "speed": 2}}},
     "second-chair": {"tall": 226, "flip": False, "clips": {
         "idle": {**NT1, "synth": "breathe"}, "walk": {**NT1, "synth": "walk"},
         "attack": {**NT1, "synth": "lunge"}, "dead": {**NT1, "synth": "sink"}}},
@@ -323,9 +327,8 @@ IMPORT: dict[str, dict] = {
         "attack": {"file": "Blue Star skeleton-Casting.gif"}, "special": {"file": "Blue Star skeleton-Cating attack.gif"},
         "dead": {"file": "Blue Star skeleton-Dead 1.gif"}}},
     "stray-mitten": {"tall": 88, "flip": True, "clips": {
-        "idle": {**CLERK, "synth": "breathe", "first_frame": True}, "walk": CLERK,
-        "attack": {**CLERK, "synth": "lunge", "first_frame": True},
-        "dead": {**CLERK, "synth": "collapse", "first_frame": True}}},
+        "idle": {"local": CL + "standing.webp"}, "walk": {"local": CL + "walk.webp"},
+        "attack": {"local": CL + "knife.webp"}, "dead": {"local": CL + "dead.webp"}}},
 }
 
 

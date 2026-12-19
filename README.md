@@ -83,12 +83,17 @@ It runs in GitHub Actions because it needs to reach the wiki.
 
 ### Spine renders from the game files
 
-The Funeral of the Dead Butterflies uses renders of his real in-game Spine animations instead of wiki GIFs. `scripts/spine-render.py` renders a Spine 3.6 skeleton ripped from the game (`Butterfly.bytes` with its `.atlas.bytes` and texture) in headless Chrome:
+Some forms use renders of their real in-game Spine animations instead of wiki GIFs. `scripts/spine-render.py` renders a Spine 3.6 skeleton ripped from the game (the `.bytes` skeleton with its `.atlas.bytes` and the texture the atlas names, all in one folder) in headless Chrome. `A+B` chains animations into one clip and a trailing `~` plays one backwards:
 
 ```
 python scripts/spine-render.py path/to/Butterfly.bytes tools/spine-renders/funeral default walk attack_side_2 dead
-python scripts/wiki-sprites.py import --only=no-such-address
+python scripts/spine-render.py path/to/matan.bytes tools/spine-renders/freischutz Default=default "Ready+Shoot=ready_shoot" Shoot=shoot
+python scripts/spine-render.py "path/to/mouth monster.bytes" tools/spine-renders/mountain Level1_Default=l1_default Level1_Walk=l1_walk Level1_Attack=l1_attack Dead=l1_dead Level2_Change=l2_change Level2_Walk=l2_walk Level2_Attack=l2_attack "Level2_Change~+Dead=l2_dead" d=l3_still Level3_Walk=l3_walk Level3_Attack_01=l3_attack "Level3_Change~+Level2_Change~+Dead=l3_dead"
+python scripts/spine-render.py path/to/employee.bytes tools/spine-renders/clerk Standing_1=standing Walk_Default_01=walk Attack_Knife_01=knife Dead_01=dead
+python scripts/wiki-sprites.py import --only=no-such-address,ferrule,overpacked-1,overpacked-2,overpacked-3,stray-mitten
 ```
+
+In an AssetRipper export these sit in `Assets/TextAsset` and `Assets/Texture2D`. The employee is `skeleton_3.bytes` with `skeleton.atlas_15.bytes` and `skeleton_13.png` (renamed to `employee.bytes`, `employee.atlas.bytes` and `skeleton.png`); the rip numbers skeletons, atlases and textures separately, so they are matched by the part names in the atlas.
 
 The renders stay on your machine (`tools/spine-renders/` is ignored by git); only the finished sprites are committed. A `local` clip whose render isn't present, as in GitHub Actions, keeps the sprite already in the repo, and `--only=` rebuilds just the named forms without touching the rest. Pushing to a `sprites/*` branch with `[wiki:discover]` or `[wiki:import]` in the commit message runs it too.
 

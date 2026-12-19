@@ -178,71 +178,75 @@
         "ay": 275.7
       },
       "walk": {
-        "w": 147.4,
-        "h": 293.4,
-        "ax": 83.6,
+        "w": 146.7,
+        "h": 292.8,
+        "ax": 83.2,
         "ay": 291.4
       },
       "attack": {
-        "w": 174.3,
-        "h": 284.9,
-        "ax": 108.6,
-        "ay": 278.9
+        "w": 253.0,
+        "h": 301.9,
+        "ax": 71.0,
+        "ay": 300.4
       },
       "special": {
-        "w": 206.6,
-        "h": 286.2,
-        "ax": 102.1,
-        "ay": 278.3
+        "w": 245.7,
+        "h": 246.3,
+        "ax": 63.8,
+        "ay": 245.1
       },
       "dead": {
-        "w": 344.1,
-        "h": 278.3,
-        "ax": 285.0,
+        "w": 343.4,
+        "h": 278.9,
+        "ax": 284.5,
         "ay": 276.3
       }
     },
     "wiki_import": {
       "idle": {
-        "file": "File:Der Freischütz Idle Animation.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ADer_Freisch%C3%BCtz_Idle_Animation.gif",
+        "file": "Spine render of matan.bytes / Default",
+        "local_render": "tools/spine-renders/freischutz/default.webp",
         "frames": 48,
-        "duration_ms": 3000,
-        "webp_bytes": 178124
+        "duration_ms": 2970,
+        "webp_bytes": 180854
       },
       "walk": {
-        "file": "File:Der Freischütz Idle Animation.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ADer_Freisch%C3%BCtz_Idle_Animation.gif",
+        "file": "Spine render of matan.bytes / Default",
+        "local_render": "tools/spine-renders/freischutz/default.webp",
         "animated_in_code": "walk",
         "frames": 14,
         "duration_ms": 720,
-        "webp_bytes": 92582
+        "webp_bytes": 83348
       },
       "attack": {
-        "file": "File:Der Freischütz Idle Animation.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ADer_Freisch%C3%BCtz_Idle_Animation.gif",
-        "animated_in_code": "recoil",
-        "frames": 29,
+        "file": "Spine render of matan.bytes / Ready+Shoot",
+        "local_render": "tools/spine-renders/freischutz/ready_shoot.webp",
+        "trim_ms": [
+          0,
+          1400
+        ],
+        "frames": 30,
         "duration_ms": 1200,
-        "webp_bytes": 131812
+        "webp_bytes": 166416
       },
       "special": {
-        "file": "File:Der Freischütz Idle Animation.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ADer_Freisch%C3%BCtz_Idle_Animation.gif",
-        "animated_in_code": "lunge",
+        "file": "Spine render of matan.bytes / Shoot",
+        "local_render": "tools/spine-renders/freischutz/shoot.webp",
         "frames": 16,
         "duration_ms": 650,
-        "webp_bytes": 103540
+        "webp_bytes": 117914
       },
       "dead": {
-        "file": "File:Der Freischütz Idle Animation.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3ADer_Freisch%C3%BCtz_Idle_Animation.gif",
+        "file": "Spine render of matan.bytes / Default",
+        "local_render": "tools/spine-renders/freischutz/default.webp",
         "animated_in_code": "collapse",
         "frames": 24,
         "duration_ms": 1000,
-        "webp_bytes": 162282
+        "webp_bytes": 164606
       }
-    }
+    },
+    "scale": 0.23456,
+    "idle_first": 1172
   },
   "no-such-address": {
     "w": 155,
@@ -796,8 +800,8 @@
     }
   },
   "overpacked-1": {
-    "w": 149,
-    "h": 154,
+    "w": 151,
+    "h": 155,
     "path": "/sprites/overpacked-1",
     "files": {
       "idle": "/sprites/overpacked-1/idle.webp",
@@ -808,68 +812,69 @@
     },
     "clips": {
       "idle": {
-        "w": 142.0,
-        "h": 146.5,
-        "ax": 81.8,
-        "ay": 144.0,
+        "w": 143.5,
+        "h": 147.0,
+        "ax": 82.9,
+        "ay": 144.5,
         "flip": true
       },
       "walk": {
-        "w": 158.3,
-        "h": 150.4,
-        "ax": 99.1,
-        "ay": 139.5,
+        "w": 158.9,
+        "h": 152.0,
+        "ax": 99.8,
+        "ay": 141.0,
         "flip": true
       },
       "attack": {
-        "w": 160.3,
-        "h": 167.7,
-        "ax": 82.5,
-        "ay": 153.4,
+        "w": 161.4,
+        "h": 168.4,
+        "ax": 83.0,
+        "ay": 154.0,
         "flip": true
       },
       "dead": {
-        "w": 169.7,
-        "h": 145.5,
-        "ax": 99.6,
-        "ay": 144.0,
+        "w": 149.5,
+        "h": 155.0,
+        "ax": 88.8,
+        "ay": 144.5,
         "flip": true
       }
     },
     "wiki_import": {
       "idle": {
-        "file": "File:Mouth monster-Level1 Default.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level1_Default.gif",
-        "frames": 45,
-        "duration_ms": 1800,
-        "webp_bytes": 187796
+        "file": "Spine render of mouth.bytes / Level1_Default",
+        "local_render": "tools/spine-renders/mountain/l1_default.webp",
+        "frames": 48,
+        "duration_ms": 1980,
+        "webp_bytes": 184964
       },
       "walk": {
-        "file": "File:Mouth monster-Level1 Walk.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level1_Walk.gif",
-        "frames": 22,
-        "duration_ms": 900,
-        "webp_bytes": 124646
+        "file": "Spine render of mouth.bytes / Level1_Walk",
+        "local_render": "tools/spine-renders/mountain/l1_walk.webp",
+        "frames": 25,
+        "duration_ms": 990,
+        "webp_bytes": 147268
       },
       "attack": {
-        "file": "File:Mouth monster-Level1 Attack.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level1_Attack.gif",
+        "file": "Spine render of mouth.bytes / Level1_Attack",
+        "local_render": "tools/spine-renders/mountain/l1_attack.webp",
         "frames": 15,
         "duration_ms": 600,
-        "webp_bytes": 100304
+        "webp_bytes": 104392
       },
       "dead": {
-        "file": "File:Mouth monster-Level1 Default.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level1_Default.gif",
-        "animated_in_code": "sink",
-        "frames": 26,
-        "duration_ms": 1100,
-        "webp_bytes": 118044
+        "file": "Spine render of mouth.bytes / Dead",
+        "local_render": "tools/spine-renders/mountain/l1_dead.webp",
+        "frames": 16,
+        "duration_ms": 660,
+        "webp_bytes": 76636
       }
-    }
+    },
+    "scale": 0.49826,
+    "idle_first": 287
   },
   "overpacked-2": {
-    "w": 333,
+    "w": 329,
     "h": 208,
     "path": "/sprites/overpacked-2",
     "files": {
@@ -881,69 +886,74 @@
     },
     "clips": {
       "idle": {
-        "w": 359.1,
-        "h": 224.1,
-        "ax": 193.3,
-        "ay": 221.9,
+        "w": 353.6,
+        "h": 223.9,
+        "ax": 179.3,
+        "ay": 221.7,
         "flip": true
       },
       "walk": {
-        "w": 406.4,
-        "h": 246.3,
-        "ax": 216.8,
-        "ay": 219.6,
+        "w": 395.2,
+        "h": 239.5,
+        "ax": 210.0,
+        "ay": 212.8,
         "flip": true
       },
       "attack": {
-        "w": 356.8,
-        "h": 304.2,
-        "ax": 189.0,
-        "ay": 292.0,
+        "w": 347.0,
+        "h": 295.8,
+        "ax": 183.1,
+        "ay": 283.2,
         "flip": true
       },
       "dead": {
-        "w": 432.3,
-        "h": 219.6,
-        "ax": 233.0,
-        "ay": 217.3,
+        "w": 401.8,
+        "h": 257.3,
+        "ax": 192.8,
+        "ay": 242.4,
         "flip": true
       }
     },
     "wiki_import": {
       "idle": {
-        "file": "File:Mountain of Smiling Bodies Stage 2 Breaching Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMountain_of_Smiling_Bodies_Stage_2_Breaching_Idle_Sprite.png",
+        "file": "Spine render of mouth.bytes / Level2_Change",
+        "local_render": "tools/spine-renders/mountain/l2_change.webp",
         "animated_in_code": "breathe",
+        "trim_ms": [
+          1150,
+          1200
+        ],
         "frames": 22,
         "duration_ms": 1800,
-        "webp_bytes": 185570
+        "webp_bytes": 192808
       },
       "walk": {
-        "file": "File:Mouth monster-Level2 Walk.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level2_Walk.gif",
-        "frames": 22,
-        "duration_ms": 900,
-        "webp_bytes": 192012
+        "file": "Spine render of mouth.bytes / Level2_Walk",
+        "local_render": "tools/spine-renders/mountain/l2_walk.webp",
+        "frames": 25,
+        "duration_ms": 990,
+        "webp_bytes": 186418
       },
       "attack": {
-        "file": "File:Mouth monster-Level2 Attack.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level2_Attack.gif",
+        "file": "Spine render of mouth.bytes / Level2_Attack",
+        "local_render": "tools/spine-renders/mountain/l2_attack.webp",
         "frames": 20,
         "duration_ms": 800,
-        "webp_bytes": 186218
+        "webp_bytes": 190878
       },
       "dead": {
-        "file": "File:Mountain of Smiling Bodies Stage 2 Breaching Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMountain_of_Smiling_Bodies_Stage_2_Breaching_Idle_Sprite.png",
-        "animated_in_code": "sink",
-        "frames": 26,
-        "duration_ms": 1100,
-        "webp_bytes": 194546
+        "file": "Spine render of mouth.bytes / Level2_Change~+Dead",
+        "local_render": "tools/spine-renders/mountain/l2_dead.webp",
+        "frames": 33,
+        "duration_ms": 1320,
+        "webp_bytes": 189856
       }
-    }
+    },
+    "scale": 0.74138,
+    "idle_first": 290
   },
   "overpacked-3": {
-    "w": 375,
+    "w": 382,
     "h": 182,
     "path": "/sprites/overpacked-3",
     "files": {
@@ -955,66 +965,67 @@
     },
     "clips": {
       "idle": {
-        "w": 614.6,
-        "h": 298.0,
-        "ax": 351.3,
-        "ay": 295.3,
+        "w": 625.4,
+        "h": 298.2,
+        "ax": 335.3,
+        "ay": 295.4,
         "flip": true
       },
       "walk": {
-        "w": 653.4,
-        "h": 329.5,
-        "ax": 378.1,
-        "ay": 289.4,
+        "w": 662.0,
+        "h": 333.8,
+        "ax": 384.2,
+        "ay": 292.2,
         "flip": true
       },
       "attack": {
-        "w": 671.5,
-        "h": 481.3,
-        "ax": 389.0,
-        "ay": 426.3,
+        "w": 680.5,
+        "h": 488.5,
+        "ax": 393.6,
+        "ay": 431.5,
         "flip": true
       },
       "dead": {
-        "w": 742.3,
-        "h": 291.6,
-        "ax": 424.4,
-        "ay": 288.8,
+        "w": 680.1,
+        "h": 425.7,
+        "ax": 330.4,
+        "ay": 406.5,
         "flip": true
       }
     },
     "wiki_import": {
       "idle": {
-        "file": "File:Mountain of Smiling Bodies Stage 3 Breaching Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMountain_of_Smiling_Bodies_Stage_3_Breaching_Idle_Sprite.png",
+        "file": "Spine render of mouth.bytes / d",
+        "local_render": "tools/spine-renders/mountain/l3_still.webp",
         "animated_in_code": "breathe",
         "frames": 22,
         "duration_ms": 1800,
-        "webp_bytes": 192524
+        "webp_bytes": 192620
       },
       "walk": {
-        "file": "File:Mouth monster-Level3 Walk.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level3_Walk.gif",
-        "frames": 18,
-        "duration_ms": 720,
-        "webp_bytes": 189562
+        "file": "Spine render of mouth.bytes / Level3_Walk",
+        "local_render": "tools/spine-renders/mountain/l3_walk.webp",
+        "frames": 20,
+        "duration_ms": 792,
+        "webp_bytes": 192320
       },
       "attack": {
-        "file": "File:Mouth monster-Level3 Attack 01.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMouth_monster-Level3_Attack_01.gif",
+        "file": "Spine render of mouth.bytes / Level3_Attack_01",
+        "local_render": "tools/spine-renders/mountain/l3_attack.webp",
         "frames": 25,
         "duration_ms": 1000,
-        "webp_bytes": 194178
+        "webp_bytes": 185120
       },
       "dead": {
-        "file": "File:Mountain of Smiling Bodies Stage 3 Breaching Idle Sprite.png",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AMountain_of_Smiling_Bodies_Stage_3_Breaching_Idle_Sprite.png",
-        "animated_in_code": "sink",
-        "frames": 26,
-        "duration_ms": 1100,
-        "webp_bytes": 184988
+        "file": "Spine render of mouth.bytes / Level3_Change~+Level2_Change~+Dead",
+        "local_render": "tools/spine-renders/mountain/l3_dead.webp",
+        "frames": 40,
+        "duration_ms": 1584,
+        "webp_bytes": 190496
       }
-    }
+    },
+    "scale": 0.9377,
+    "idle_first": 305
   },
   "second-chair": {
     "w": 200,
@@ -1258,8 +1269,8 @@
     }
   },
   "stray-mitten": {
-    "w": 60,
-    "h": 96,
+    "w": 50,
+    "h": 95,
     "path": "/sprites/stray-mitten",
     "files": {
       "idle": "/sprites/stray-mitten/idle.webp",
@@ -1270,66 +1281,65 @@
     },
     "clips": {
       "idle": {
-        "w": 56.9,
-        "h": 91.2,
-        "ax": 32.1,
-        "ay": 90.5,
+        "w": 47.3,
+        "h": 89.9,
+        "ax": 23.6,
+        "ay": 89.3,
         "flip": true
       },
       "walk": {
-        "w": 62.4,
-        "h": 91.6,
-        "ax": 32.6,
-        "ay": 91.2,
+        "w": 52.2,
+        "h": 92.0,
+        "ax": 29.5,
+        "ay": 90.9,
         "flip": true
       },
       "attack": {
-        "w": 83.6,
-        "h": 92.0,
-        "ax": 38.3,
-        "ay": 90.5,
+        "w": 88.3,
+        "h": 93.0,
+        "ax": 62.7,
+        "ay": 92.3,
         "flip": true
       },
       "dead": {
-        "w": 113.2,
-        "h": 89.5,
-        "ax": 88.6,
-        "ay": 88.6,
+        "w": 134.2,
+        "h": 112.7,
+        "ax": 22.9,
+        "ay": 93.6,
         "flip": true
       }
     },
     "wiki_import": {
       "idle": {
-        "file": "File:Enchanted Employee Moving Animation.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AEnchanted_Employee_Moving_Animation.gif",
-        "animated_in_code": "breathe",
-        "frames": 22,
-        "duration_ms": 1800,
-        "webp_bytes": 43146
+        "file": "Spine render of agent.bytes / Standing_1",
+        "local_render": "tools/spine-renders/clerk/standing.webp",
+        "frames": 41,
+        "duration_ms": 1650,
+        "webp_bytes": 110184
       },
       "walk": {
-        "file": "File:Enchanted Employee Moving Animation.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AEnchanted_Employee_Moving_Animation.gif",
-        "frames": 22,
-        "duration_ms": 900,
-        "webp_bytes": 48524
+        "file": "Spine render of agent.bytes / Walk_Default_01",
+        "local_render": "tools/spine-renders/clerk/walk.webp",
+        "frames": 25,
+        "duration_ms": 990,
+        "webp_bytes": 72854
       },
       "attack": {
-        "file": "File:Enchanted Employee Moving Animation.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AEnchanted_Employee_Moving_Animation.gif",
-        "animated_in_code": "lunge",
+        "file": "Spine render of agent.bytes / Attack_Knife_01",
+        "local_render": "tools/spine-renders/clerk/knife.webp",
         "frames": 12,
         "duration_ms": 500,
-        "webp_bytes": 26642
+        "webp_bytes": 35116
       },
       "dead": {
-        "file": "File:Enchanted Employee Moving Animation.gif",
-        "source_page": "https://lobotomycorporation.wiki.gg/wiki/File%3AEnchanted_Employee_Moving_Animation.gif",
-        "animated_in_code": "collapse",
-        "frames": 24,
-        "duration_ms": 1000,
-        "webp_bytes": 51818
+        "file": "Spine render of agent.bytes / Dead_01",
+        "local_render": "tools/spine-renders/clerk/dead.webp",
+        "frames": 12,
+        "duration_ms": 495,
+        "webp_bytes": 35154
       }
-    }
+    },
+    "scale": 0.19133,
+    "idle_first": 461
   }
 }

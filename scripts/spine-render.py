@@ -3,6 +3,9 @@
 
     python scripts/spine-render.py SKELETON.bytes OUT_DIR [ANIM[=NAME] ...] [--hide SLOT,SLOT] [--show SLOT=ATTACHMENT,...] [--fps 30]
 
+ANIM may chain animations into one clip with + and play a part backwards with a trailing ~,
+e.g. "Level2_Change~+Dead=dead" (shrink back from stage 2, then die).
+
 SKELETON.bytes is the Spine JSON (the game ships it as .bytes); X.atlas.bytes and the
 texture it names must sit next to it. Every animation (or only the listed ones) is
 rendered with the official Spine 3.6 web runtime in headless Chrome, cropped to what
@@ -55,17 +58,24 @@ async ({atlasText, skelText, images, hide, show}) => {
 """
 
 FRAMES = r"""
-async ({anim, fps}) => {
+async ({parts, fps}) => {
   const {gl, canvas, data, renderer, hide, show} = window.__s;
   const skel = new spine.Skeleton(data);
   const state = new spine.AnimationState(new spine.AnimationStateData(data));
-  const animation = data.findAnimation(anim);
-  const n = Math.max(1, Math.round(animation.duration * fps));
+  // Every frame of every part, in play order: [animation name, time].
+  const times = [];
+  for (const {name, reverse} of parts) {
+    const d = data.findAnimation(name).duration;
+    const k = Math.max(1, Math.round(d * fps));
+    for (let j = 0; j < k; j++) times.push([name, Math.min(d, (reverse ? k - 1 - j : j) / fps)]);
+  }
+  const n = times.length;
   const pose = (i) => {
+    const [name, t] = times[Math.min(i, n - 1)];
     skel.setToSetupPose();
     state.clearTracks();
-    const entry = state.setAnimation(0, anim, false);
-    entry.trackTime = Math.min(animation.duration, i / fps);
+    const entry = state.setAnimation(0, name, false);
+    entry.trackTime = t;
     state.apply(skel);
     for (const s of skel.slots) {
       if (hide.includes(s.data.name)) s.setAttachment(null);
@@ -76,7 +86,7 @@ async ({anim, fps}) => {
   // Bounds over every frame, so the whole clip shares one canvas.
   let minX = 1e9, minY = 1e9, maxX = -1e9, maxY = -1e9;
   const off = new spine.Vector2(), size = new spine.Vector2();
-  for (let i = 0; i <= n; i++) {
+  for (let i = 0; i < n; i++) {
     pose(i);
     skel.getBounds(off, size, []);
     if (!isFinite(off.x) || size.x <= 0) continue;
@@ -153,8 +163,9 @@ def main() -> int:
         a.out.mkdir(parents=True, exist_ok=True)
         for item in wanted:
             anim, _, name = item.partition("=")
-            name = name or anim
-            r = page.evaluate(FRAMES, {"anim": anim, "fps": a.fps})
+            name = name or anim.replace("~", "-rev").replace("+", "_")
+            parts = [{"name": x.rstrip("~"), "reverse": x.endswith("~")} for x in anim.split("+")]
+            r = page.evaluate(FRAMES, {"parts": parts, "fps": a.fps})
             frames = [Image.open(io.BytesIO(base64.b64decode(u.split(",", 1)[1]))).convert("RGBA") for u in r["frames"]]
             ms = round(1000 / a.fps)
             frames[0].save(a.out / f"{name}.webp", "WEBP", save_all=True, append_images=frames[1:],
